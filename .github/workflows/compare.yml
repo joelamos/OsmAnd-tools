@@ -2,7 +2,7 @@ name: Compare maps
 on:
   push:
     branches: [multi-value-routes-evidence]
-    paths: [.github/workflows/compare.yml]
+    paths: [.github/workflows/compare.yml, scripts/versions.sh]
 permissions: {}
 jobs:
   build:

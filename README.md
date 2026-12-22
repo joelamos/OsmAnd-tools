@@ -27,7 +27,9 @@ Opened with the code the apps use when a route is tapped or found by search:
 
 The maps that OsmAnd publishes for these states don't have the two trails either ([`published.txt`](results/published.txt)).
 
-Upstream writes a relation with several modes only if it also has `colour` or `osmc:symbol`: a rule for those tags then loads its members. It gets one route object, with the first mode in the list.
+A tap on such a trail lists both routes, as for two relations.
+
+Upstream writes a relation with several modes only if it also has a tag such as `operator`, `colour` or `osmc:symbol`: a rule for that tag then loads its members. It gets one route object, with the first mode in the list.
 
 ## Complete maps compared
 
@@ -41,8 +43,8 @@ Upstream writes a relation with several modes only if it also has `colour` or `o
 <!-- /maps -->
 
 - *Lists*: route relations with several modes, or with several networks for their mode. *Not in upstream* and *not in patch*: those for which the apps find no route.
-- *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or a route object of a relation with lists, or a low-zoom line that touched such a way.
-- *Differ from separate relations*: differences between the map of this extract and the map of the same extract with one relation per mode.
+- *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or a route object of a relation with lists, or a low-zoom line that is only divided in another way (see below).
+- *Differ from separate relations*: unexplained differences between the map of this extract and the map of the same extract with one relation per mode.
 
 ## Cost
 
@@ -59,7 +61,9 @@ Seconds and memory are medians with the range. Each runner made the maps of both
 
 ## Tests
 
-[`tests.txt`](results/tests.txt): all tests of the four Java modules pass with and without the change. On upstream's code, 17 of the 45 new test cases fail.
+[`tests.txt`](results/tests.txt): all tests of the four Java modules pass with and without the change. On upstream's code, @@NEWFAIL@@ of the 76 new test cases fail.
+
+Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need different `route_id`s, because the apps join all geometry with the same `route_id` and `route_type`. [`two_modes.sh`](scripts/two_modes.sh) makes small maps with such routes and opens them ([results](results/two-modes/opened.txt)). A route with a name and `ref` opens at twice its length there, with one relation and with two: the apps also join routes that share both. This only happens to lines of a few points, because the apps remove most repeated points.
 
 ## How the comparison works
 
@@ -71,14 +75,26 @@ Seconds and memory are medians with the range. Each runner made the maps of both
 | patch | this change | as downloaded |
 | separate | this change | every relation with lists rewritten as one relation per mode by [`split_relations.py`](scripts/split_relations.py) |
 
-The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The two English regions are cut with OsmAnd's boundaries.
+The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The two English regions are cut with OsmAnd's boundaries. One map of all of Bavaria or England is more than a 16 GB runner can make: Java ran out of memory with a 10 GB heap, upstream and patch alike.
 
 [`ObfCompare.java`](scripts/ObfCompare.java) decodes every map object at every zoom level, every POI and every road, with all tags, names and coordinates, and lists those that aren't in both files. Address and transport sections are compared byte for byte.
 
-- **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists.
-- **patch and separate**: nothing may differ, apart from relation ids and the ids generated for route objects.
+- **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists. Below zoom 13 OsmAnd joins touching ways with equal tags into one line, and a way that gets route tags no longer joins its neighbours. Such lines must be covered completely by lines of the other map with the same main tags and zooms, within the 3 pixels that OsmAnd simplifies lines by. Their other tags may only differ in that one of the lines has fewer, because joined lines keep only the names they have in common. Only an upstream line may have uncovered parts, and only along a way of a relation with lists.
+- **patch and separate**: nothing may differ, apart from relation ids and the ids generated for route objects. [`explain_separate.py`](scripts/explain_separate.py) accepts one exception, the first of the limits below.
 
-`split_relations.py` was written from the tagging rules and doesn't use the code under test. [`OpenRoutes.java`](scripts/OpenRoutes.java) opens every one of these routes with `TravelObfGpxBuilder` from OsmAnd-shared.
+`split_relations.py` was written from the tagging rules and doesn't use the code under test. It splits relations with `type=route` that have several modes, or several networks of which OsmAnd ranks at least one. Superroutes with lists stay as they are in all three maps, because the change doesn't cover them. The unit test has cases that real data may not have, such as empty and repeated values.
+
+[`OpenRoutes.java`](scripts/OpenRoutes.java) opens every one of these routes with `TravelObfGpxBuilder` from OsmAnd-shared, and lists the routes at that place with `TravelObfHelper`.
+
+A value counts as it would alone. OsmAnd ignores `route=xyz`, but it writes any route whose value starts or ends with a mode it knows, such as `nordic_walking` (or `xyzfoot`), and that stays the same in a list.
+
+## Limits
+
+- OsmAnd loads the members of a relation if a rule matches one of its tags. There is none for `route=inline_skates`, `canoe`, `snowmobile` or `nordic_walking`, so OsmAnd leaves such a route out unless the relation has another matching tag, such as `operator`. In `bicycle;inline_skates` the first mode loads the members, so both routes are written. Of about 1,000 relations with several modes worldwide (22 December 2026), 9 get a route this way that a separate relation wouldn't.
+- With a single mode and only networks that OsmAnd doesn't rank, `network` stays as it is, with any repeated values. There is nothing to split, and bus and road networks don't change.
+- Every mode has its own `route_id`: `O123`, `O0123`, `O00123`. The apps read them all as relation 123 and keep the zeros when they save a track. The separate converter from GPX files to OBF (`OsmGpxWriteContext`) reads the number and writes `O123` for each.
+- A superroute refers to its members as `O123`, so it links to the first mode of a member with lists.
+- Not tested: a map of the whole planet, and relations that are completed through Overpass at the border of a map.
 
 Two things in upstream needed care, in both versions alike:
 

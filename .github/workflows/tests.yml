@@ -3,7 +3,7 @@ name: Test suites
 on:
   push:
     branches: [multi-value-routes-evidence]
-    paths: [.github/workflows/tests.yml]
+    paths: [.github/workflows/tests.yml, scripts/versions.sh]
 permissions: {}
 jobs:
   test:

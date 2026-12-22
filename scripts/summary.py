@@ -18,10 +18,13 @@ for f in sorted(glob.glob(d + '/results-*/*/comparison.txt'), key=lambda f: -int
     t, r = open(f).read(), os.path.dirname(f)
     n = {k: int(re.search(k + r' objects: \d+, (\d+)', t)[1]) for k in ('map', 'poi', 'road')}
     lines = sum(1 for _ in gzip.open(r + '/upstream-patch.gz'))
-    same = sum(1 for _ in gzip.open(r + '/lists-separate.gz'))
+    same = re.findall(r'NOT EXPLAINED: (\d+)', t)[1]
+    more = re.search(r', (\d+) have more;', t)[1]
+    if more != '0':
+        print(os.path.basename(r) + ': relations with more routes than separate relations: ' + more, file=sys.stderr)
     missing = {v: sum('not found' in x for x in open(r + '/opened-%s.txt' % v)) for v in ('base', 'patch')}
     rels = json.load(open(r + '/relations.json'))
-    print('| %s | %s | %d | %d | %d | %s | %s | %d |' % (os.path.basename(r), ' | '.join('{:,}'.format(n[k]) for k in ('map', 'poi', 'road')),
+    print('| %s | %s | %d | %d | %d | %s | %s | %s |' % (os.path.basename(r), ' | '.join('{:,}'.format(n[k]) for k in ('map', 'poi', 'road')),
           len(rels), missing['base'], missing['patch'], '{:,}'.format(lines), re.search(r'NOT EXPLAINED: (\d+)', t)[1], same))
 print()
 runs = collections.defaultdict(lambda: collections.defaultdict(list))

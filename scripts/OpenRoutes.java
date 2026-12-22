@@ -38,15 +38,17 @@ public class OpenRoutes {
 			ResultMatcher<Amenity> matcher = new ResultMatcher<>() {
 				public boolean publish(Amenity a) {
 					if (a.isRouteTrack() && osmId(a.getRouteId()) == osmId(routeId)) {
-						byType.putIfAbsent(a.getSubType() + " " + new TravelGpx(a).activityType, a);
+						byType.putIfAbsent(a.getSubType() + " " + new TravelGpx(a).activityType + "\t" + a.getRouteId(), a);
 					}
 					return false;
 				}
 				public boolean isCancelled() { return false; }
 			};
 			int max = Integer.MAX_VALUE;
-			// the modes of relation 123 are O123, O0123, O00123...
-			for (String id = routeId; id.length() < routeId.length() + 5; id = "O0" + id.substring(1)) {
+			// the modes of relation 123 are O123, O0123, O00123... until one isn't found
+			int found = -1;
+			for (String id = routeId; found < byType.size(); id = "O0" + id.substring(1)) {
+				found = byType.size();
 				repo.searchPoiByName(SearchRequest.Companion.buildSearchPoiRequest(0, 0, id, 0, max, 0, max,
 						TravelObfGpxBuilder.Companion.getSearchFilter("route_track"), matcher, null));
 			}
@@ -72,7 +74,7 @@ public class OpenRoutes {
 					}
 				}
 				Collections.sort(tapped);
-				System.out.printf("%s | %s | %s | %s | %.1f km, %d segments, %d points | tap: %s%n", routeId, route.getTitle(), e.getKey(),
+				System.out.printf("%s | %s | %s | %s | %.1f km, %d segments, %d points | tap: %s%n", e.getValue().getRouteId(), route.getTitle(), e.getKey().split("\t")[0],
 						network(e.getValue()), meters / 1000, segments, points, String.join(", ", tapped));
 			}
 			if (byType.isEmpty()) {

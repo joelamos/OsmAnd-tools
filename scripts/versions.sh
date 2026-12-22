@@ -1,6 +1,6 @@
 # the commits compared here
 BASE=5c5826f47561f573d3b4d8a67d408ef520a6d0cf      # osmandapp/OsmAnd-tools master
-PATCH=5c54f831e3675606a3b17f160a3cce8b89957746
+PATCH=7ac04288a4439af4d0c6eb0a7f599549e77d8418
 ANDROID=270c468e1dfb461a752533d226dd10446fb1b314   # osmandapp/OsmAnd master
 RESOURCES=ea843b98e2c27edf4a2d69383871e95afa90eb79 # osmandapp/OsmAnd-resources master
 MISC=3fa7f2334740b3de68cd604725ebd02dc114d205      # osmandapp/OsmAnd-misc master, for the boundaries of its maps of England

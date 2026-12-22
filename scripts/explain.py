@@ -2,8 +2,8 @@
 
 Below zoom 13 OsmAnd joins touching ways with equal tags into one line. A way that gets the tags of a route no longer
 joins its neighbours, so their line is cut there, and the pieces can join in another order. Such a line counts as explained
-if lines of the same kind and zooms in the other file cover it completely. Names may be missing, because joined lines keep
-only the names they have in common. Only a line of the first file may have parts that are not covered, and only along a way
+if lines with the same main tags and zooms in the other file cover it completely. Of all other tags, one of the two lines
+may have fewer, because joined lines keep only the names they have in common. Only a line of the first file may have parts that are not covered, and only along a way
 that belongs to a relation with lists.
 
 explain.py relations.json differences.gz [-show relation_id]
@@ -90,7 +90,7 @@ for line in unexplained:
         zooms, pts, tagset = geo.split(' ')[0], points(geo), set(t.split('|'))
         # OsmAnd leaves out points up to 3 pixels from the line, and rounds coordinates to 32
         limit = (3 << 24 - int(zooms.split('-')[1])) + 64
-        # joined lines keep only the names they have in common
+        # joined lines keep only the names they have in common; names and other tags can't be told apart here
         cover = [v for k, v in others['+' if line[0] == '-' else '-', main_tags(t), zooms].items()
                  if tagset <= set(k.split('|')) or tagset >= set(k.split('|'))]
         if line[0] == '-':

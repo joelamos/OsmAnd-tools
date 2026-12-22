@@ -4,7 +4,7 @@ name: Compare maps of districts
 on:
   push:
     branches: [multi-value-routes-evidence]
-    paths: [.github/workflows/districts.yml]
+    paths: [.github/workflows/districts.yml, scripts/versions.sh]
 permissions: {}
 jobs:
   build:

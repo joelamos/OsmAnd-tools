@@ -7,7 +7,7 @@ on:
 permissions:
   actions: read
 env:
-  MAPS_RUN: 51041511748
+  MAPS_RUN: 51098333945
 jobs:
   render:
     runs-on: ubuntu-24.04
@@ -41,7 +41,8 @@ jobs:
           mkdir first; mv images first/; mv first/images first/1
           evidence/scripts/render.sh patch ${{ matrix.region }}-patch
           for i in images/*; do cmp "$i" "first/1/$(basename "$i")" && echo "$i: same in both runs"; done
-          rm -r images; mv first/1 images
+          evidence/scripts/render_time.sh ${{ matrix.region }}
+          rm -r images; mv first/1 images; cp render-times.txt images/
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "images-${{ matrix.region }}", path: images, retention-days: 30}

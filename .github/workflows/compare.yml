@@ -1,0 +1,90 @@
+name: Compare maps
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/compare.yml]
+permissions: {}
+env:
+  HEAP: 10g
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - &evidence
+        run: |
+          git clone -q --depth 1 -b multi-value-routes-evidence https://github.com/joelamos/OsmAnd-tools.git evidence
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work && tar -C work -cf builds.tar dist-base dist-patch
+      - uses: actions/upload-artifact@v4
+        with: {name: builds, path: builds.tar, retention-days: 7}
+
+  extract:
+    runs-on: ubuntu-24.04-arm
+    strategy: &regions
+      fail-fast: false
+      matrix:
+        region: &list
+          - north-america/us/utah
+          - north-america/us/new-hampshire
+    steps:
+      - *evidence
+      - &cache
+        uses: actions/cache@v4
+        with:
+          path: extracts
+          key: extract-261221-${{ matrix.region }}
+      - run: evidence/scripts/extract.sh ${{ matrix.region }}
+
+  generate:
+    needs: [build, extract]
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        region: *list
+        version: [base, patch, separate]
+    steps:
+      - *evidence
+      - *cache
+      - uses: actions/download-artifact@v4
+        with: {name: builds}
+      - run: tar -xf builds.tar && rm builds.tar && df -h . && free -m
+      - name: Split the relations with lists into separate relations
+        if: matrix.version == 'separate'
+        run: |
+          pip install -q --break-system-packages osmium==4.4.0
+          n=$(basename ${{ matrix.region }}).osm.pbf
+          mv extracts/$n extracts/mixed-$n
+          mkdir out
+          python3 evidence/scripts/split_relations.py extracts/mixed-$n extracts/$n -list out/relations.json
+      - run: |
+          mkdir -p out
+          d=dist-patch; [ ${{ matrix.version }} != base ] || d=dist-base
+          evidence/scripts/gen.sh $d extracts/$(basename ${{ matrix.region }}).osm.pbf gen | tee out/generation.txt
+          gzip -c gen/gen.log > out/gen.log.gz
+          mv gen/*.obf out/map.obf
+      - id: name
+        run: echo "name=$(basename ${{ matrix.region }})-${{ matrix.version }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: {name: "map-${{ steps.name.outputs.name }}", path: out, retention-days: 7, compression-level: 0}
+
+  compare:
+    needs: generate
+    if: always()
+    runs-on: ubuntu-24.04-arm
+    strategy: *regions
+    env:
+      HEAP: 13g
+    steps:
+      - *evidence
+      - run: echo "R=$(basename ${{ matrix.region }})" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v4
+        with: {name: builds}
+      - run: tar -xf builds.tar && rm builds.tar
+      - uses: actions/download-artifact@v4
+        with: {pattern: "map-${{ env.R }}-*", path: maps}
+      - run: evidence/scripts/compare.sh dist-patch maps/map-$R results/$R
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: "results-${{ env.R }}", path: results, retention-days: 30}

@@ -1,0 +1,36 @@
+name: Test suites
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/tests.yml]
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [base, patch, base-with-new-test]
+        module: [OsmAndMapCreatorUtilities, OsmAndMapCreator, OsmAndServerUtilities, OsmAndServer]
+        exclude:
+          - {version: base-with-new-test, module: OsmAndMapCreator}
+          - {version: base-with-new-test, module: OsmAndServerUtilities}
+          - {version: base-with-new-test, module: OsmAndServer}
+    steps:
+      - run: |
+          git clone -q --depth 1 -b multi-value-routes-evidence https://github.com/joelamos/OsmAnd-tools.git evidence
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - run: evidence/scripts/setup.sh work
+      - name: Add the new test to upstream's code
+        if: matrix.version == 'base-with-new-test'
+        run: |
+          t=java-tools/OsmAndMapCreatorUtilities/src/test/java/net/osmand/obf/preparation/RouteRelationModesTest.java
+          cp work/tools-patch/$t work/tools-base/$t
+      - run: |
+          v=${{ matrix.version }}; cd work/tools-${v%-with*}/java-tools
+          ./gradlew --no-daemon :${{ matrix.module }}:test
+          mkdir -p "$GITHUB_WORKSPACE/out"; cp -r ${{ matrix.module }}/build/test-results/test/*.xml "$GITHUB_WORKSPACE/out"
+      - run: python3 evidence/scripts/test_results.py out
+      - uses: actions/upload-artifact@v4
+        with: {name: "tests-${{ matrix.version }}-${{ matrix.module }}", path: out, retention-days: 14}

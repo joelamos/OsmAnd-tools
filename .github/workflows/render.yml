@@ -1,5 +1,5 @@
 name: Render
-# Draw the two trails with OsmAnd's own renderer, from the maps of a run of compare.yml
+# Draw the two trails with the renderer of the OsmAnd apps, from the maps of a run of compare.yml
 on:
   push:
     branches: [multi-value-routes-evidence]

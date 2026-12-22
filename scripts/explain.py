@@ -1,4 +1,5 @@
-"""Check that every difference found by ObfCompare belongs to a relation with lists.
+"""Check that every difference found by ObfCompare belongs to a relation with lists: one of its route objects, or a way or
+node that is a member of it.
 
 Below zoom 13 OsmAnd joins touching ways with equal tags into one line. A way that gets the tags of a route no longer
 joins its neighbours, so their line is cut there, and the pieces can join in another order. Such a line counts as explained
@@ -14,7 +15,8 @@ import json
 import sys
 
 rels = {r['id']: r for r in json.load(open(sys.argv[1]))}
-ways = {w: r['id'] for r in rels.values() for w in r['ways']}
+ways = {w for r in rels.values() for w in r['ways']}
+nodes = {n for r in rels.values() for n in r['nodes']}
 show = int(sys.argv[4]) if len(sys.argv) > 4 else None
 count, unexplained, changed, tags = collections.Counter(), [], collections.defaultdict(dict), collections.Counter()
 for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
@@ -26,9 +28,9 @@ for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
         if show and int(route[0]) == show and kind == 'map':
             print(sign, geo.split(' ')[0], ' '.join(x for x in t if x.split('=')[0] in ('main:route_type', 'route_activity_type', 'network', 'ref', 'shield_text')))
     else:
-        # the OSM id is in the upper bits
-        way = int(id_) >> {'map': 7, 'road': 6, 'poi': 1}[kind] if id_ != 'route' else None
-        what, ok = kind + ' way', way in ways
+        # the OSM id is in the upper bits, and the last bit is 0 for a node
+        node, osm = id_ != 'route' and int(id_) % 2 == 0, int(id_) >> {'map': 7, 'road': 6, 'poi': 1}[kind] if id_ != 'route' else None
+        what, ok = kind + (' node' if node else ' way'), osm in (nodes if node else ways)
         changed[(kind, id_, geo)].setdefault(sign, set()).update(t)
     count[sign + what] += 1
     if not ok:
@@ -78,14 +80,14 @@ drawn, others = Lines(), collections.defaultdict(lambda: collections.defaultdict
 wanted = {(main_tags(t), geo.split(' ')[0]) for _, _, t, geo in (line.rstrip('\n').split('\t') for line in unexplained)}
 for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
     kind, id_, t, geo = line[1:].rstrip('\n').split('\t')
-    if kind == 'map' and id_ != 'route' and int(id_) >> 7 in ways and ' area' not in geo:
+    if kind == 'map' and id_ != 'route' and int(id_) % 2 and int(id_) >> 7 in ways and ' area' not in geo:
         drawn.add(points(geo))
     if low_zoom_line(kind, geo) and (main_tags(t), geo.split(' ')[0]) in wanted:
         others[line[0], main_tags(t), geo.split(' ')[0]][t].add(points(geo))
 cut, rest = [], []
 for line in unexplained:
     kind, _, t, geo = line[1:].rstrip('\n').split('\t')
-    ok = low_zoom_line(kind, geo) and 'route_id=' not in t
+    ok = low_zoom_line(kind, geo) and len(points(geo)) > 1 and 'route_id=' not in t
     if ok:
         zooms, pts, tagset = geo.split(' ')[0], points(geo), set(t.split('|'))
         # OsmAnd leaves out points up to 3 pixels from the line, and rounds coordinates to 32
@@ -105,7 +107,7 @@ for line in unexplained:
 unexplained = rest
 only = sum(1 for c in changed.values() if len(c) == 1)
 print(dict(count))
-print('ways with a changed object:', len({(k, i) for k, i, g in changed}), '| objects without a counterpart of the same geometry:', only)
+print('ways and nodes with a changed object:', len({(k, i) for k, i, g in changed}), '| objects without a counterpart of the same geometry:', only)
 for k, n in sorted(tags.items(), key=lambda x: (x[0][0], x[0][2], x[0][1])):
     print('%6d %s %s%s=%s' % (n, *k))
 print('low-zoom lines divided in another way, of the same kind in the same places:', len(cut))

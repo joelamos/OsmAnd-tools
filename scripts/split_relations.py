@@ -63,6 +63,7 @@ class Ids(osmium.SimpleHandler):
         if parts:
             self.found.append(dict(id=r.id, route=r.tags['route'], network=r.tags.get('network'), name=r.tags.get('name'),
                                    ways=sorted({m.ref for m in r.members if m.type == 'w'}),
+                                   nodes=sorted({m.ref for m in r.members if m.type == 'n'}),
                                    separate=[]))
 
 

@@ -43,7 +43,7 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 <!-- /maps -->
 
 - *Lists*: route relations with several modes, or with several networks for their mode. *Not in upstream* and *not in patch*: those for which the apps find no route.
-- *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or a route object of a relation with lists, or a low-zoom line that is only divided in another way (see below).
+- *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or node or a route object of a relation with lists, or a low-zoom line that is only divided in another way (see below).
 - *Differ from separate relations*: differences between the map of this extract and the map of the same extract with one relation per mode.
 
 ## Cost

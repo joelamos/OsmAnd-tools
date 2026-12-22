@@ -89,7 +89,7 @@ The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The tw
 A value counts as it would alone, also in two cases that may surprise:
 
 - OsmAnd writes any route whose value starts or ends with a mode it knows, such as `nordic_walking` or `xyzfoot`.
-- It loads the members of a relation only if a rule matches one of its tags. There is none for `inline_skates`, `canoe`, `snowmobile` or `nordic_walking`, so OsmAnd leaves such a route out unless the relation has another matching tag, such as `operator`. In `bicycle;inline_skates` without `operator`, only the cycling route is written.
+- It loads the members of a relation only if a rule matches one of its tags. There is none for `inline_skates`, `canoe`, `snowmobile` or `nordic_walking`, so OsmAnd leaves such a route out unless the relation has another matching tag, such as `operator` or `place`. In `bicycle;inline_skates` without such a tag, only the cycling route is written.
 
 ## Limits
 

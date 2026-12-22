@@ -1,0 +1,28 @@
+name: Published maps
+# What OsmAnd's own maps, as downloaded by the app, have for the two trails
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/published.yml]
+permissions: {}
+jobs:
+  published:
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {map: Us_new-hampshire_northamerica_2.obf, routes: O7300836}
+          - {map: Us_utah_northamerica_2.obf, routes: O10657432}
+    steps:
+      - run: |
+          git clone -q --depth 1 -b multi-value-routes-evidence https://github.com/joelamos/OsmAnd-tools.git evidence
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work
+      - run: |
+          curl -sSfL --retry 5 -o map.zip "https://download.osmand.net/download?standard=yes&file=${{ matrix.map }}.zip"
+          unzip -l map.zip; unzip -q map.zip; ls -la *.obf
+      - run: |
+          evidence/scripts/run.sh work/dist-base OpenRoutes.java ${{ matrix.map }} ${{ matrix.routes }} 2>/dev/null
+          echo "Route objects with this id:"; evidence/scripts/run.sh work/dist-base Dump.java ${{ matrix.map }} "route_id=${{ matrix.routes }}|" 2>/dev/null | wc -l
+          echo "Route objects of all routes:"; evidence/scripts/run.sh work/dist-base Dump.java ${{ matrix.map }} "|route_id=O" 2>/dev/null | cut -f1 | sort | uniq -c

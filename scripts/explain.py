@@ -20,8 +20,8 @@ for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
         if show and int(route[0]) == show and kind == 'map':
             print(sign, geo.split(' ')[0], ' '.join(x for x in t if x.split('=')[0] in ('main:route_type', 'route_activity_type', 'network', 'ref', 'shield_text')))
     else:
-        # OsmAnd keeps the OSM id in the upper bits; map objects use one more bit than roads
-        way = int(id_) >> (7 if kind == 'map' else 6) if id_ != 'route' else None
+        # the OSM id is in the upper bits
+        way = int(id_) >> {'map': 7, 'road': 6, 'poi': 1}[kind] if id_ != 'route' else None
         what, ok = kind + ' way', way in ways
         changed[(kind, id_, geo)].setdefault(sign, set()).update(t)
     count[sign + what] += 1

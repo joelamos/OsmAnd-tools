@@ -5,6 +5,7 @@ import net.osmand.shared.data.Amenity;
 import net.osmand.shared.data.KLatLon;
 import net.osmand.shared.gpx.GpxFile;
 import net.osmand.shared.gpx.primitives.*;
+import net.osmand.shared.osm.MapPoiTypes;
 import net.osmand.shared.travel.*;
 import net.osmand.shared.util.KMapUtils;
 
@@ -16,6 +17,10 @@ import net.osmand.shared.util.KMapUtils;
  */
 public class OpenRoutes {
 	public static void main(String[] args) throws Exception {
+		net.osmand.shared.util.PlatformUtil.INSTANCE.initialize(new net.osmand.obf.ToolsOsmAndContextImpl());
+		MapPoiTypes types = new MapPoiTypes(null);
+		types.initFromString(new String(net.osmand.osm.MapPoiTypes.class.getResourceAsStream("poi_types.xml").readAllBytes(), "UTF-8"));
+		MapPoiTypes.Companion.setDefault(types);
 		BinaryMapIndexReader reader = new BinaryMapIndexReader(args[0]);
 		AmenityIndexRepository repo = new BinaryAmenityIndexRepository(args[0], () -> reader);
 		TravelObfContext context = new TravelObfContext() {
@@ -55,11 +60,21 @@ public class OpenRoutes {
 					}
 				}
 				System.out.printf("%s | %s | %s | %s | %.1f km, %d segments, %d points%n", routeId, route.getTitle(), e.getKey(),
-						e.getValue().getAdditionalInfo("network"), meters / 1000, segments, points);
+						network(e.getValue()), meters / 1000, segments, points);
 			}
 			if (byType.isEmpty()) {
 				System.out.println(routeId + " | not found");
 			}
 		}
+	}
+
+	static String network(Amenity a) {
+		List<String> res = new ArrayList<>();
+		for (String key : a.getAdditionalInfoKeys()) {
+			if (key.startsWith("network")) {
+				res.add(key.contains("_") ? key.substring(8) : a.getAdditionalInfo(key));
+			}
+		}
+		return res.isEmpty() ? "no network" : String.join(", ", res);
 	}
 }

@@ -1,0 +1,723 @@
+[
+ {
+  "id": 7300836,
+  "route": "foot;bicycle",
+  "network": "rcn;rwn",
+  "name": "Concord - Lake Sunapee Rail Trail",
+  "ways": [
+   358544040,
+   358557712,
+   471349186,
+   494958545,
+   497489732,
+   512985031,
+   512988795,
+   512998794,
+   823919317,
+   823919598,
+   945227579,
+   989721857,
+   1227358095,
+   1227358096,
+   1227358097,
+   1227358098,
+   1227358099,
+   1227358100,
+   1236167403,
+   1236167404,
+   1237070896
+  ],
+  "separate": [
+   [
+    "bicycle",
+    "rcn",
+    7300836
+   ],
+   [
+    "foot",
+    "rwn",
+    7300837
+   ]
+  ]
+ },
+ {
+  "id": 11687986,
+  "route": "hiking;mtb",
+  "network": "lwn",
+  "name": "Bobcat Trail",
+  "ways": [
+   220551352
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    11687986
+   ],
+   [
+    "mtb",
+    null,
+    11687992
+   ]
+  ]
+ },
+ {
+  "id": 11687987,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Chipmunk Trail",
+  "ways": [
+   220551336,
+   288578192,
+   853003936,
+   853003937,
+   853003942,
+   853003943
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    11687987
+   ],
+   [
+    "mtb",
+    "lcn",
+    11687993
+   ]
+  ]
+ },
+ {
+  "id": 11687988,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Broken Boulder Trail",
+  "ways": [
+   220551346,
+   220551349,
+   229677474,
+   853007998,
+   1080853079,
+   1080853080
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    11687988
+   ],
+   [
+    "mtb",
+    "lcn",
+    11687994
+   ]
+  ]
+ },
+ {
+  "id": 11687989,
+  "route": "hiking;mtb",
+  "network": "lwn",
+  "name": "Hall Mountain Marsh Trail",
+  "ways": [
+   292748720,
+   377897338,
+   976135277
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    11687989
+   ],
+   [
+    "mtb",
+    null,
+    11687995
+   ]
+  ]
+ },
+ {
+  "id": 11687991,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Bear Hill Trail",
+  "ways": [
+   220548752,
+   238196261,
+   643233258,
+   643233259,
+   853003956
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    11687991
+   ],
+   [
+    "mtb",
+    "lcn",
+    11687996
+   ]
+  ]
+ },
+ {
+  "id": 13014127,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Knowlton Trail",
+  "ways": [
+   963508748
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13014127
+   ],
+   [
+    "mtb",
+    "lcn",
+    13014128
+   ]
+  ]
+ },
+ {
+  "id": 13124672,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Alp d'Huez Trail",
+  "ways": [
+   245552919
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124672
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124680
+   ]
+  ]
+ },
+ {
+  "id": 13124673,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Bear Brook Lower Trail",
+  "ways": [
+   292748716
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124673
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124681
+   ]
+  ]
+ },
+ {
+  "id": 13124674,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Bear Brook Upper Trail",
+  "ways": [
+   247358967,
+   247358978
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124674
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124682
+   ]
+  ]
+ },
+ {
+  "id": 13124677,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Camp Trail",
+  "ways": [
+   220551350,
+   234447814,
+   247358963,
+   292815928,
+   292815936,
+   292815937,
+   976122785,
+   976122786,
+   976122787,
+   976122788
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124677
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124683
+   ]
+  ]
+ },
+ {
+  "id": 13124678,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Carr Ridge Trail",
+  "ways": [
+   234447810,
+   247358971
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124678
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124684
+   ]
+  ]
+ },
+ {
+  "id": 13124905,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Deer Trail",
+  "ways": [
+   976135270
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124905
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124914
+   ]
+  ]
+ },
+ {
+  "id": 13124906,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Down and Back Trail",
+  "ways": [
+   609826212
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124906
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124915
+   ]
+  ]
+ },
+ {
+  "id": 13124907,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Ferret Trail",
+  "ways": [
+   220551341,
+   247358968,
+   247358975,
+   779792282
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124907
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124916
+   ]
+  ]
+ },
+ {
+  "id": 13124911,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Hemlock Trail",
+  "ways": [
+   220548758,
+   234447811,
+   234447812,
+   234447813,
+   292748717,
+   361216571,
+   1080853087,
+   1080853088
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124911
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124917
+   ]
+  ]
+ },
+ {
+  "id": 13124913,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Lane Trail",
+  "ways": [
+   204416278,
+   247358958,
+   247358965
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13124913
+   ],
+   [
+    "mtb",
+    "lcn",
+    13124918
+   ]
+  ]
+ },
+ {
+  "id": 13125074,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Little Bear Trail",
+  "ways": [
+   220551348,
+   220551353,
+   247358974,
+   247358980,
+   976122783
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125074
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125087
+   ]
+  ]
+ },
+ {
+  "id": 13125079,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "One-Mile Trail",
+  "ways": [
+   245552917,
+   247358972,
+   247358984,
+   247358987,
+   997727773,
+   997727774
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125079
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125088
+   ]
+  ]
+ },
+ {
+  "id": 13125080,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Old South Road",
+  "ways": [
+   220548759,
+   699947044,
+   976148611,
+   1080853085,
+   1080853086
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125080
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125089
+   ]
+  ]
+ },
+ {
+  "id": 13125081,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Pitch Pine Trail",
+  "ways": [
+   220551335,
+   234447815,
+   247358962,
+   292815927,
+   292815928,
+   976122787,
+   976122788,
+   976148613,
+   976148614,
+   976148615
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125081
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125090
+   ]
+  ]
+ },
+ {
+  "id": 13125082,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Salt Lick Trail",
+  "ways": [
+   220551344,
+   220551345,
+   997568724,
+   997568726,
+   997568727
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125082
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125091
+   ]
+  ]
+ },
+ {
+  "id": 13125083,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Sentinel Pine Trail",
+  "ways": [
+   247357889,
+   247358959,
+   247358966,
+   292961016,
+   292961020
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125083
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125092
+   ]
+  ]
+ },
+ {
+  "id": 13125086,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Wild Cat",
+  "ways": [
+   245552913,
+   361344028,
+   414776936
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125086
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125093
+   ]
+  ]
+ },
+ {
+  "id": 13125111,
+  "route": "hiking;mtb",
+  "network": "lwn;lcn",
+  "name": "Porcupine",
+  "ways": [
+   374895645
+  ],
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    13125111
+   ],
+   [
+    "mtb",
+    "lcn",
+    13125112
+   ]
+  ]
+ },
+ {
+  "id": 17155052,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Jolly Rand Trail",
+  "ways": [
+   543993897,
+   1246695917,
+   1246753731,
+   1246753732,
+   1570193921,
+   1570193928,
+   1570193929,
+   1570193930,
+   1570193931,
+   1570193932,
+   1570193933,
+   1570193935,
+   1570193936,
+   1570193937,
+   1570193938,
+   1570193939,
+   1570193940,
+   1570193941,
+   1570193942,
+   1570193943,
+   1570193944
+  ],
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    17155052
+   ],
+   [
+    "hiking",
+    null,
+    17155053
+   ]
+  ]
+ },
+ {
+  "id": 17193081,
+  "route": "bicycle;hiking",
+  "network": "lwn",
+  "name": "Blue Trail",
+  "ways": [
+   563864982
+  ],
+  "separate": [
+   [
+    "bicycle",
+    null,
+    17193081
+   ],
+   [
+    "hiking",
+    "lwn",
+    17193084
+   ]
+  ]
+ },
+ {
+  "id": 17193082,
+  "route": "bicycle;hiking",
+  "network": "lwn",
+  "name": "Pennell Path",
+  "ways": [
+   563864979,
+   1246753697
+  ],
+  "separate": [
+   [
+    "bicycle",
+    null,
+    17193082
+   ],
+   [
+    "hiking",
+    "lwn",
+    17193085
+   ]
+  ]
+ },
+ {
+  "id": 17193083,
+  "route": "bicycle;hiking",
+  "network": "lwn",
+  "name": "Red Trail",
+  "ways": [
+   563864984
+  ],
+  "separate": [
+   [
+    "bicycle",
+    null,
+    17193083
+   ],
+   [
+    "hiking",
+    "lwn",
+    17193086
+   ]
+  ]
+ }
+]

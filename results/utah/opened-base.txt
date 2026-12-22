@@ -1,0 +1,59 @@
+O913495 | not found
+O3393260 | Red Canyon Rim Trail | routes_foot hiking | lwn | 9.3 km, 2 segments, 191 points
+O9721663 | Whiptail | routes_cycling road_cycling | lcn | 4.2 km, 1 segments, 153 points
+O10657432 | not found
+O11206922 | Red Hills Parkway | routes_foot walking | lwn | 5.4 km, 1 segments, 151 points
+O11207094 | SR-18 Bike Path | routes_cycling road_cycling | lcn | 11.9 km, 1 segments, 193 points
+O11277056 | Pipeline Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 132 points
+O11277112 | Cinch Trail | routes_foot walking | lwn | 1.7 km, 1 segments, 177 points
+O11277113 | Mule Shoe Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 271 points
+O11277114 | Mule Ear Trail | routes_foot hiking | lwn | 4.8 km, 1 segments, 428 points
+O11277132 | Connector Trail | routes_foot walking | lwn | 1.9 km, 1 segments, 148 points
+O11277187 | Cutler's Twist | routes_foot hiking | lwn | 2.4 km, 1 segments, 251 points
+O11277300 | North River Trail | routes_foot walking | lwn | 2.4 km, 1 segments, 131 points
+O11277322 | Bicentennial Trail | routes_foot hiking | lwn | 2.8 km, 1 segments, 146 points
+O11277323 | Cutler Creek Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 74 points
+O11277331 | Bicentennial Middle Trail | routes_foot hiking | lwn | 1.4 km, 1 segments, 115 points
+O11545878 | not found
+O11553279 | not found
+O11643841 | not found
+O11700173 | not found
+O11701127 | not found
+O11704328 | not found
+O11704351 | not found
+O11704408 | not found
+O11721467 | not found
+O11721468 | not found
+O11806681 | not found
+O11806682 | not found
+O11806683 | not found
+O11806684 | not found
+O11806686 | not found
+O11806687 | not found
+O11842117 | not found
+O11842118 | not found
+O11875212 | not found
+O11875213 | not found
+O11875214 | not found
+O11875215 | not found
+O11875234 | not found
+O11983879 | not found
+O12006402 | not found
+O12006420 | not found
+O12021556 | not found
+O12021949 | not found
+O12021975 | not found
+O12297145 | not found
+O12312815 | not found
+O12312928 | not found
+O12313581 | not found
+O12340763 | not found
+O12384367 | not found
+O12384424 | not found
+O12418363 | not found
+O12797455 | not found
+O13278640 | not found
+O16129090 | not found
+O18232311 | not found
+O18907608 | not found
+O19376748 | not found

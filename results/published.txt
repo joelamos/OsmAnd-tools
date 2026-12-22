@@ -1,0 +1,9 @@
+Us_new-hampshire_northamerica_2.obf, dated 2026-12-01, 190196200 bytes
+O7300836 | not found
+route objects with this id: 0
+route objects of all routes: 3737 in the map section, 1368 POIs
+
+Us_utah_northamerica_2.obf, dated 2026-12-01, 445283495 bytes
+O10657432 | not found
+route objects with this id: 0
+route objects of all routes: 3688 in the map section, 1937 POIs

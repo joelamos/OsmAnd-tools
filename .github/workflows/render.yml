@@ -37,6 +37,11 @@ jobs:
           done
           ls -la images; grep -iE "error|fail" eyepiece.log | sort | uniq -c | head -20
           for i in images/*-patch-*; do cmp "$i" "${i/-patch-/-separate-}" && echo "$i: same as with separate relations"; done
+          # does the renderer draw the same map the same way twice?
+          mkdir first; mv images first/; mv first/images first/1
+          evidence/scripts/render.sh patch ${{ matrix.region }}-patch
+          for i in images/*; do cmp "$i" "first/1/$(basename "$i")" && echo "$i: same in both runs"; done
+          rm -r images; mv first/1 images
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "images-${{ matrix.region }}", path: images, retention-days: 30}

@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch East-midlands.obf seconds=1288.0 rss_mb=10852 heap_mb=8814 bytes=362190331 swap_mb=0
+2 base East-midlands.obf seconds=1302.4 rss_mb=10880 heap_mb=8879 bytes=361747886 swap_mb=0
+3 separate East-midlands.obf seconds=1308.3 rss_mb=10906 heap_mb=8956 bytes=362193383 swap_mb=0

@@ -1,0 +1,35 @@
+O50288 | not found
+O50289 | not found
+O50290 | not found
+O68812 | Five Pits Trail | routes_cycling road_cycling | lcn | 15.5 km, 8 segments, 412 points | tap: horse_riding, road_cycling, walking
+O68813 | Five Pits Trail | routes_foot walking | lwn | 15.5 km, 8 segments, 412 points | tap: horse_riding, road_cycling, walking
+O68814 | Five Pits Trail | routes_other horse_riding | no network | 15.5 km, 8 segments, 412 points | tap: horse_riding, road_cycling, walking
+O68824 | Silverhill Trail | routes_cycling road_cycling | no network | 6.2 km, 2 segments, 93 points | tap: horse_riding, road_cycling, walking
+O68825 | Silverhill Trail | routes_foot walking | lwn | 6.2 km, 2 segments, 93 points | tap: horse_riding, road_cycling, walking
+O68826 | Silverhill Trail | routes_other horse_riding | no network | 6.2 km, 2 segments, 93 points | tap: horse_riding, road_cycling, walking
+O165133 | Skegby Trail | routes_cycling road_cycling | lcn | 2.5 km, 1 segments, 33 points | tap: horse_riding, road_cycling, road_cycling, walking
+O165134 | Skegby Trail | routes_foot walking | lwn | 2.5 km, 1 segments, 33 points | tap: horse_riding, road_cycling, road_cycling, walking
+O165136 | Skegby Trail | routes_other horse_riding | no network | 2.5 km, 1 segments, 33 points | tap: horse_riding, road_cycling, road_cycling, walking
+O166070 | River Trent Greenway | routes_cycling road_cycling | no network | 1.4 km, 1 segments, 16 points | tap: road_cycling, walking
+O166071 | River Trent Greenway | routes_foot walking | no network | 1.4 km, 1 segments, 16 points | tap: road_cycling, walking
+O916331 | Nutbrook Trail | routes_cycling road_cycling | no network | 10.9 km, 2 segments, 324 points | tap: horse_riding, road_cycling, walking
+O916332 | Nutbrook Trail | routes_foot walking | no network | 10.9 km, 2 segments, 324 points | tap: horse_riding, road_cycling, walking
+O916333 | Nutbrook Trail | routes_other horse_riding | no network | 10.9 km, 2 segments, 324 points | tap: horse_riding, road_cycling, walking
+O2171491 | The Mansfield Way | routes_cycling road_cycling | no network | 2.6 km, 1 segments, 50 points | tap: horse_riding, road_cycling, walking
+O2171492 | The Mansfield Way | routes_foot walking | no network | 2.6 km, 1 segments, 50 points | tap: horse_riding, road_cycling, walking
+O2171493 | The Mansfield Way | routes_other horse_riding | no network | 2.6 km, 1 segments, 50 points | tap: horse_riding, road_cycling, walking
+O7336638 | not found
+O7336639 | not found
+O7581768 | Archaeological Way | routes_cycling road_cycling | lcn | 9.2 km, 2 segments, 330 points | tap: hiking, horse_riding, road_cycling, road_running
+O7581769 | Archaeological Way | routes_foot hiking | lwn | 9.2 km, 2 segments, 330 points | tap: hiking, horse_riding, road_cycling, road_running
+O7581770 | Archaeological Way | routes_other horse_riding | no network | 9.2 km, 2 segments, 330 points | tap: hiking, horse_riding, road_cycling, road_running
+O7581771 | Archaeological Way | routes_foot road_running | no network | 9.2 km, 2 segments, 330 points | tap: hiking, horse_riding, road_cycling, road_running
+O7779651 | not found
+O7779652 | not found
+O7779653 | not found
+O7779694 | Link Trail | routes_cycling road_cycling | lcn | 1.6 km, 1 segments, 34 points | tap: horse_riding, road_cycling, walking
+O7779695 | Link Trail | routes_foot walking | lwn | 1.6 km, 1 segments, 34 points | tap: horse_riding, road_cycling, walking
+O7779696 | Link Trail | routes_other horse_riding | no network | 1.6 km, 1 segments, 34 points | tap: horse_riding, road_cycling, walking
+O19027945 | Sett Valley Trail | routes_cycling road_cycling | no network | 3.9 km, 1 segments, 103 points | tap: horse_riding, road_cycling, road_cycling, walking
+O19027946 | Sett Valley Trail | routes_foot walking | no network | 3.9 km, 1 segments, 103 points | tap: horse_riding, road_cycling, road_cycling, walking
+O19027947 | Sett Valley Trail | routes_other horse_riding | no network | 3.9 km, 1 segments, 103 points | tap: horse_riding, road_cycling, road_cycling, walking

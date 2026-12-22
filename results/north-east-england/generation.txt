@@ -2,3 +2,13 @@ runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
 1 base North-east-england.obf seconds=555.4 rss_mb=7373 heap_mb=4884 bytes=195493052 swap_mb=0
 2 patch North-east-england.obf seconds=580.9 rss_mb=7704 heap_mb=4225 bytes=195748887 swap_mb=0
 3 separate North-east-england.obf seconds=586.3 rss_mb=7300 heap_mb=4840 bytes=195751237 swap_mb=0
+runner 2: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch North-east-england.obf seconds=569.0 rss_mb=7106 heap_mb=4032 bytes=195748887 swap_mb=0
+2 base North-east-england.obf seconds=581.5 rss_mb=7541 heap_mb=3686 bytes=195493052 swap_mb=0
+3 base North-east-england.obf seconds=562.6 rss_mb=7542 heap_mb=4154 bytes=195493052 swap_mb=0
+4 patch North-east-england.obf seconds=580.9 rss_mb=7571 heap_mb=3969 bytes=195748887 swap_mb=0
+runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base North-east-england.obf seconds=568.5 rss_mb=7436 heap_mb=3992 bytes=195493052 swap_mb=0
+2 patch North-east-england.obf seconds=562.0 rss_mb=7513 heap_mb=3981 bytes=195748887 swap_mb=0
+3 patch North-east-england.obf seconds=566.4 rss_mb=7108 heap_mb=4175 bytes=195748887 swap_mb=0
+4 base North-east-england.obf seconds=564.0 rss_mb=7046 heap_mb=4289 bytes=195493052 swap_mb=0

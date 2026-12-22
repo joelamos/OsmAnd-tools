@@ -1,0 +1,14 @@
+O1968097 | Prospect Canal Shared Path | routes_cycling road_cycling | rcn | 17.5 km, 1 segments, 502 points | tap: road_cycling, walking
+O01968097 | Prospect Canal Shared Path | routes_foot walking | rhn | 17.5 km, 1 segments, 502 points | tap: road_cycling, walking
+O2347837 | not found
+O002347838 | Bicentennial National Trail - NSW section | routes_cycling mountain_biking | ncn | 1186.6 km, 22 segments, 17599 points | tap: hiking, horse_riding, mountain_biking
+O2347838 | Bicentennial National Trail - NSW section | routes_foot hiking | nwn | 1186.6 km, 22 segments, 17599 points | tap: hiking, horse_riding, mountain_biking
+O02347838 | Bicentennial National Trail - NSW section | routes_other horse_riding | nhn | 1186.6 km, 22 segments, 17599 points | tap: hiking, horse_riding, mountain_biking
+O2347839 | not found
+O3391145 | not found
+O06330965 | Lake Jindabyne Foreshore Trail | routes_cycling mountain_biking | lcn | 10.2 km, 3 segments, 571 points | tap: mountain_biking, road_cycling
+O6330965 | Lake Jindabyne Foreshore Trail | routes_cycling road_cycling | lcn | 10.2 km, 3 segments, 571 points | tap: mountain_biking, road_cycling
+O15924729 | Parramatta Light Rail Trail | routes_cycling road_cycling | rcn | 5.8 km, 1 segments, 141 points | tap: hiking, road_cycling
+O015924729 | Parramatta Light Rail Trail | routes_foot hiking | rhn | 5.8 km, 1 segments, 141 points | tap: hiking, road_cycling
+O17834860 | Great Blue Mountains Trail | routes_cycling road_cycling | rcn,rwn | 45.7 km, 7 segments, 1399 points | tap: road_cycling, walking
+O017834860 | Great Blue Mountains Trail | routes_foot walking | rcn,rwn | 45.7 km, 7 segments, 1399 points | tap: road_cycling, walking

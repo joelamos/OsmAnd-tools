@@ -40,7 +40,10 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 | Region | Map objects | POIs | Roads | Lists | Not in upstream | Not in patch | Differ from upstream | Unexplained | Differ from separate relations |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | michigan | 9,669,751 | 824,820 | 2,288,988 | 99 | 18 | 0 | 5,987 | 0 | 0 |
+| slovakia | 8,291,126 | 819,447 | 1,241,064 | 0 | 0 | 0 | 0 | 0 | 0 |
 | oberbayern | 7,117,106 | 739,958 | 1,126,978 | 3 | 3 | 0 | 2,916 | 0 | 0 |
+| new-south-wales | 7,073,471 | 1,087,077 | 1,337,361 | 8 | 6 | 3 | 10,272 | 0 | 0 |
+| east-midlands | 5,336,358 | 438,732 | 798,792 | 12 | 11 | 3 | 5,652 | 0 | 0 |
 | utah | 4,090,222 | 413,534 | 835,340 | 59 | 45 | 0 | 11,955 | 0 | 0 |
 | schwaben | 3,592,612 | 324,052 | 650,576 | 1 | 1 | 0 | 28 | 0 | 0 |
 | unterfranken | 2,791,164 | 268,549 | 413,363 | 3 | 0 | 0 | 535 | 0 | 0 |
@@ -55,7 +58,7 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 - *Lists*: route relations with several modes, or with several networks for their mode. *Not in upstream* and *not in patch*: those for which the apps find no route.
 - *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or node or a route object of a relation with lists, or a low-zoom line that is only divided in another way (see below).
-- *Not in patch*: these are incomplete in the extract, and OsmAnd leaves out any route relation with missing members.
+- *Not in patch*: these are incomplete in the extract, or have no ways as members. OsmAnd leaves out any such route relation, with lists or without.
 - *Differ from separate relations*: differences between the map of this extract and the map of the same extract with one relation per mode.
 
 ## Cost
@@ -64,9 +67,11 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 | Region | Runs each | Upstream | Patch | Patch / upstream, per runner | Peak memory, upstream | Peak memory, patch | File size |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| slovakia | 2 | 2782 (2773–2791) s | 2800 (2777–2823) s | +0.1%, +1.1% | 10.7 (10.6–10.7) GB | 10.7 (10.7–10.7) GB | 741.0 → 741.0 MB (+0.00%) |
 | michigan | 4 | 2643 (2601–2676) s | 2653 (2600–2688) s | +0.1%, +0.5% | 10.7 (10.6–10.7) GB | 10.7 (10.6–10.7) GB | 680.4 → 680.8 MB (+0.05%) |
-| new-south-wales | 1 | 1960 s | 1948 s | -0.6% | 10.7 GB | 10.7 GB | 644.8 → 645.9 MB (+0.18%) |
+| new-south-wales | 2 | 2296 (1960–2631) s | 2299 (1948–2650) s | +0.7%, -0.6% | 10.7 (10.7–10.7) GB | 10.7 (10.7–10.7) GB | 644.8 → 645.9 MB (+0.18%) |
 | oberbayern | 2 | 1987 (1594–2379) s | 2002 (1627–2378) s | +2.0%, -0.0% | 10.7 (10.7–10.7) GB | 10.7 (10.7–10.7) GB | 583.3 → 583.4 MB (+0.03%) |
+| east-midlands | 1 | 1302 s | 1288 s | -1.1% | 10.6 GB | 10.6 GB | 361.7 → 362.2 MB (+0.12%) |
 | utah | 4 | 1029 (856–1215) s | 1036 (863–1211) s | +0.2%, +0.7% | 10.6 (10.6–10.6) GB | 10.6 (10.5–10.6) GB | 353.8 → 355.0 MB (+0.35%) |
 | schwaben | 1 | 925 s | 938 s | +1.4% | 10.6 GB | 10.6 GB | 283.6 → 283.6 MB (-0.00%) |
 | unterfranken | 1 | 500 s | 495 s | -1.0% | 10.6 GB | 10.6 GB | 234.1 → 234.1 MB (+0.01%) |
@@ -74,7 +79,7 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 | oberfranken | 1 | 681 s | 680 s | -0.1% | 10.6 GB | 8.8 GB | 218.6 → 218.6 MB (+0.00%) |
 | niederbayern | 1 | 679 s | 682 s | +0.4% | 7.4 GB | 8.4 GB | 208.5 → 208.5 MB (+0.00%) |
 | oberpfalz | 1 | 655 s | 657 s | +0.2% | 7.6 GB | 9.4 GB | 203.2 → 203.2 MB (+0.00%) |
-| north-east-england | 1 | 555 s | 581 s | +4.6% | 7.2 GB | 7.5 GB | 195.5 → 195.7 MB (+0.13%) |
+| north-east-england | 5 | 564 (555–582) s | 569 (562–581) s | +4.6%, +0.5%, -0.4% | 7.3 (6.9–7.4) GB | 7.3 (6.9–7.5) GB | 195.5 → 195.7 MB (+0.13%) |
 | new-hampshire | 4 | 426 (419–429) s | 424 (419–434) s | -0.2%, +0.5% | 7.5 (6.3–7.8) GB | 7.8 (7.0–8.5) GB | 139.8 → 139.9 MB (+0.07%) |
 
 <!-- /cost -->

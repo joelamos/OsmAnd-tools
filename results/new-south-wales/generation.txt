@@ -1,0 +1,8 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base New-south-wales.obf seconds=2631.2 rss_mb=10935 heap_mb=10233 bytes=644750877 swap_mb=0
+2 patch New-south-wales.obf seconds=2649.7 rss_mb=10935 heap_mb=10240 bytes=645927543 swap_mb=0
+runner 2: Neoverse-V3, 4 cores, 15941 MB, heap 10g
+1 patch New-south-wales.obf seconds=1947.6 rss_mb=10926 heap_mb=9225 bytes=645927543 swap_mb=0
+2 base New-south-wales.obf seconds=1960.2 rss_mb=10946 heap_mb=9432 bytes=644750877 swap_mb=0
+runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 separate New-south-wales.obf seconds=2810.3 rss_mb=10941 heap_mb=10239 bytes=645934352 swap_mb=0

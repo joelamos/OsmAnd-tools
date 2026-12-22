@@ -57,17 +57,17 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 <!-- /cost -->
 
-Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit, which Java fills before it collects garbage, so it says little about small differences.
+Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit (13 GB for Niedersachsen, where 10 GB isn't enough for upstream or the patch), which Java fills before it collects garbage, so it says little about small differences.
 
 ## Tests
 
-[`tests.txt`](results/tests.txt): all tests of the four Java modules pass with and without the change. On upstream's code, @@NEWFAIL@@ of the @@NEWTESTS@@ new test cases fail.
+[`tests.txt`](results/tests.txt): all tests of the four Java modules pass with and without the change. On upstream's code, 66 of the 252 new test results fail.
 
 Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need different `route_id`s, because the apps join all geometry with the same `route_id` and `route_type`. [`two_modes.sh`](scripts/two_modes.sh) makes small maps with such routes and opens them ([results](results/two-modes/opened.txt)). A route with a name and `ref` opens at twice its length there, with one relation and with two: the apps also join routes that share both. This only happens to lines of a few points, because the apps remove most repeated points.
 
 ## How the comparison works
 
-[`compare.yml`](.github/workflows/compare.yml) and [`districts.yml`](.github/workflows/districts.yml) make three complete maps (map, address, POI, transport and routing) of each region:
+[`compare.yml`](.github/workflows/compare.yml), [`niedersachsen.yml`](.github/workflows/niedersachsen.yml) and [`districts.yml`](.github/workflows/districts.yml) make three complete maps (map, address, POI, transport and routing) of each region:
 
 | Map | Code | Extract |
 | --- | --- | --- |

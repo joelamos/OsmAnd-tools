@@ -5,6 +5,7 @@ on:
     inputs:
       region: {type: string, required: true}
       runs: {type: string, required: true} # JSON list: the maps each runner makes, in this order
+      heap: {type: string, default: 10g}
 permissions: {}
 jobs:
   maps:
@@ -15,7 +16,7 @@ jobs:
       matrix:
         order: ${{ fromJSON(inputs.runs) }}
     env:
-      HEAP: 10g
+      HEAP: ${{ inputs.heap }}
     steps:
       - &evidence
         run: |

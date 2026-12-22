@@ -1,0 +1,33 @@
+name: Compare the map of Niedersachsen
+# with a larger heap: 10 GB, as for the other maps, isn't enough for this state
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/niedersachsen.yml, scripts/versions.sh]
+permissions: {}
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - &evidence
+        run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/wrapper
+            ~/.gradle/caches/modules-2
+          key: gradle-build
+      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work && tar -C work -cf builds.tar dist-base dist-patch fixed-order
+      - uses: actions/upload-artifact@v4
+        with: {name: builds, path: builds.tar, retention-days: 7}
+
+  region:
+    needs: build
+    name: europe/germany/niedersachsen
+    uses: ./.github/workflows/region.yml
+    with:
+      region: europe/germany/niedersachsen
+      runs: '["base patch", "patch base", "separate"]'
+      heap: 13g

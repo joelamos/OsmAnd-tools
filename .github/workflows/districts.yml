@@ -1,5 +1,6 @@
 name: Compare maps of districts
-# All of Bavaria and two regions of England, divided as in OsmAnd's own maps
+# All of Bavaria and two regions of England, divided as in OsmAnd's own maps. A 16 GB runner can't make one map of all of
+# Bavaria or England: Java runs out of memory with a heap of 10 GB, upstream and patch alike.
 on:
   push:
     branches: [multi-value-routes-evidence]

@@ -17,7 +17,7 @@ WN = ['iwn', 'nwn', 'rwn', 'lwn']
 
 
 def values(text):
-    return [v.strip() for v in (text or '').split(';') if v.strip()]
+    return list(dict.fromkeys(v.strip() for v in (text or '').split(';') if v.strip()))
 
 
 def split(tags):

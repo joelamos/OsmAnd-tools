@@ -11,7 +11,8 @@ import net.osmand.shared.util.KMapUtils;
 
 /**
  * Opens routes the way the app does when one is tapped or found by search: the POI gives the route its type and tags, and
- * TravelObfGpxBuilder reads the track from the map section and builds the GPX file.
+ * TravelObfGpxBuilder reads the track from the map section and builds the GPX file. TravelObfHelper lists the routes under a
+ * tap on the map; the last column has those with the same name as the route.
  *
  * OpenRoutes file.obf O10657432 [O...]
  */
@@ -30,11 +31,13 @@ public class OpenRoutes {
 			public KLatLon getMapLocation() { return null; }
 			public String getAppVersion() { return "test"; }
 		};
+		TravelObfHelper helper = new TravelObfHelper(context, TravelBookmarks.Companion.getNONE());
+		Set<String> allTypes = Set.of("hiking", "bicycle", "mtb", "horse", "running", "ski", "canoe", "fitness_trail", "inline_skates");
 		for (String routeId : Arrays.asList(args).subList(1, args.length)) {
 			Map<String, Amenity> byType = new TreeMap<>();
 			ResultMatcher<Amenity> matcher = new ResultMatcher<>() {
 				public boolean publish(Amenity a) {
-					if (routeId.equals(a.getRouteId()) && a.isRouteTrack()) {
+					if (a.isRouteTrack() && osmId(a.getRouteId()) == osmId(routeId)) {
 						byType.putIfAbsent(a.getSubType() + " " + new TravelGpx(a).activityType, a);
 					}
 					return false;
@@ -42,8 +45,11 @@ public class OpenRoutes {
 				public boolean isCancelled() { return false; }
 			};
 			int max = Integer.MAX_VALUE;
-			repo.searchPoiByName(SearchRequest.Companion.buildSearchPoiRequest(0, 0, routeId, 0, max, 0, max,
-					TravelObfGpxBuilder.Companion.getSearchFilter("route_track"), matcher, null));
+			// the modes of relation 123 are O123, O0123, O00123...
+			for (String id = routeId; id.length() < routeId.length() + 5; id = "O0" + id.substring(1)) {
+				repo.searchPoiByName(SearchRequest.Companion.buildSearchPoiRequest(0, 0, id, 0, max, 0, max,
+						TravelObfGpxBuilder.Companion.getSearchFilter("route_track"), matcher, null));
+			}
 			for (Map.Entry<String, Amenity> e : byType.entrySet()) {
 				TravelGpx route = new TravelGpx(e.getValue());
 				GpxFile gpx = new TravelObfGpxBuilder(context).buildGpxFile(List.of(repo), route, () -> false);
@@ -59,13 +65,24 @@ public class OpenRoutes {
 						}
 					}
 				}
-				System.out.printf("%s | %s | %s | %s | %.1f km, %d segments, %d points%n", routeId, route.getTitle(), e.getKey(),
-						network(e.getValue()), meters / 1000, segments, points);
+				List<String> tapped = new ArrayList<>();
+				for (TravelGpx t : helper.searchTravelGpxByRouteTypes(e.getValue().getLocation(), allTypes, null)) {
+					if (Objects.equals(t.getTitle(), route.getTitle())) {
+						tapped.add(String.valueOf(t.activityType));
+					}
+				}
+				Collections.sort(tapped);
+				System.out.printf("%s | %s | %s | %s | %.1f km, %d segments, %d points | tap: %s%n", routeId, route.getTitle(), e.getKey(),
+						network(e.getValue()), meters / 1000, segments, points, String.join(", ", tapped));
 			}
 			if (byType.isEmpty()) {
 				System.out.println(routeId + " | not found");
 			}
 		}
+	}
+
+	static long osmId(String routeId) {
+		return ObfConstants.INSTANCE.getOsmIdFromPrefixedRouteId(routeId);
 	}
 
 	static String network(Amenity a) {

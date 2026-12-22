@@ -15,11 +15,12 @@ import net.osmand.data.Amenity;
 /**
  * Decodes every map object, POI and routing object of two OBF files and lists the ones that differ.
  * Tags are sorted, because their stored order depends on how often each tag occurs in the file.
- * Address and transport sections are compared as raw bytes.
+ * Address and transport sections are compared as raw bytes. Fails if they differ, and with -separate if anything differs.
  *
- * ObfCompare [-separate] a.obf b.obf differences.gz
+ * ObfCompare [-separate [-transport-split]] a.obf b.obf differences.gz
  * -separate: b was built from an extract in which relations with lists were split (split_relations.py).
  *            Ids of the split relations and ids generated for route objects are left out of the comparison.
+ * -transport-split: relations of buses or trains were split too, so the transport section may differ.
  */
 public class ObfCompare {
 	static boolean separate;
@@ -27,6 +28,7 @@ public class ObfCompare {
 	public static void main(String[] args) throws Exception {
 		List<String> a = new ArrayList<>(Arrays.asList(args));
 		separate = a.remove("-separate");
+		boolean transportSplit = a.remove("-transport-split");
 		TLongIntHashMap first = new TLongIntHashMap(), second = new TLongIntHashMap();
 		long[] c1 = new long[3], c2 = new long[3];
 		scan(a.get(0), c1, s -> count(first, s));
@@ -41,8 +43,14 @@ public class ObfCompare {
 			scan(a.get(1), new long[3], s -> only("+", s, first, out, stat));
 		}
 		System.out.println("only in first (-) or second (+): " + stat);
+		boolean equal = true;
 		for (String part : new String[]{"address", "transport"}) {
-			System.out.println(part + " bytes equal: " + bytes(a.get(0), part).equals(bytes(a.get(1), part)) + " " + bytes(a.get(0), part));
+			boolean same = bytes(a.get(0), part).equals(bytes(a.get(1), part));
+			System.out.println(part + " bytes equal: " + same + " " + bytes(a.get(0), part));
+			equal &= same || transportSplit && part.equals("transport");
+		}
+		if (separate && !stat.isEmpty() || !equal) {
+			System.exit(1);
 		}
 	}
 

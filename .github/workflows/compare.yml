@@ -22,6 +22,17 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: builds, path: builds.tar, retention-days: 7}
 
+  two-modes: # of one route_type
+    needs: build
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - *evidence
+      - uses: actions/download-artifact@v4
+        with: {name: builds}
+      - run: tar -xf builds.tar && rm builds.tar && evidence/scripts/two_modes.sh . results/two-modes
+      - uses: actions/upload-artifact@v4
+        with: {name: results-two-modes, path: results, retention-days: 30}
+
   extract:
     runs-on: ubuntu-24.04-arm
     strategy:
@@ -29,15 +40,13 @@ jobs:
       max-parallel: 3
       matrix:
         region:
-          - europe/germany/bayern
-          - europe/united-kingdom/england
+          - north-america/us/new-hampshire
+          - north-america/us/utah
           - europe/germany/niedersachsen
-          - north-america/us/new-york
           - north-america/us/michigan
           - australia-oceania/australia/new-south-wales
           - europe/slovakia
-          - north-america/us/utah
-          - north-america/us/new-hampshire
+          - north-america/us/new-york
     steps:
       - *evidence
       - uses: actions/cache@v4
@@ -59,19 +68,15 @@ jobs:
             runs: '["base patch patch base", "patch base base patch", "separate"]'
           - region: north-america/us/utah
             runs: '["base patch patch base", "patch base base patch", "separate"]'
-          - region: europe/germany/bayern
+          - region: europe/germany/niedersachsen
             runs: '["base patch", "patch base", "separate"]'
-          - region: europe/united-kingdom/england # too large for two maps in one job
-            runs: '["base", "patch", "separate"]'
           - region: north-america/us/michigan
             runs: '["base patch patch base", "patch base base patch", "separate"]'
           - region: australia-oceania/australia/new-south-wales # a trail of 1,200 km with three modes
             runs: '["base patch", "patch base", "separate"]'
-          - region: europe/germany/niedersachsen
+          - region: europe/slovakia
             runs: '["base patch", "patch base", "separate"]'
           - region: north-america/us/new-york
-            runs: '["base patch", "patch base", "separate"]'
-          - region: europe/slovakia
             runs: '["base patch", "patch base", "separate"]'
     uses: ./.github/workflows/region.yml
     with:

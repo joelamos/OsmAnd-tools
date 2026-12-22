@@ -1,8 +1,10 @@
 """Check that every difference found by ObfCompare belongs to a relation with lists.
 
 Below zoom 13 OsmAnd joins touching ways with equal tags into one line. A way that gets the tags of a route no longer
-joins its neighbours, so their line is cut there, and the pieces can join in another order. Such lines count as explained
-if they touch the end of a way that belongs to a relation with lists, or a line that is explained this way.
+joins its neighbours, so their line is cut there, and the pieces can join in another order. Such a line counts as explained
+if lines of the same kind and zooms in the other file cover it completely. Names may be missing, because joined lines keep
+only the names they have in common. Only a line of the first file may have parts that are not covered, and only along a way
+that belongs to a relation with lists.
 
 explain.py relations.json differences.gz [-show relation_id]
 """
@@ -36,34 +38,77 @@ for (kind, id_, geo), c in changed.items():
         for x in c.get(sign, set()) - c.get(other, set()):
             k, _, v = x.partition('=')
             tags[(kind, sign, k, v if k in ('network',) or k.endswith('_network') else '*')] += 1
-# low-zoom lines that touch a changed way, directly or through each other
+# Low-zoom lines: the same kinds of line must be in the same places in both files, except along the changed ways
+CELL = 1 << 16
+
+
 def points(geo):
-    return [tuple(int(x) for x in p.split(',')) for p in geo.split('[')[0].split(' ')[1:]]
-def near(p):
-    x, y = p[0] // 64, p[1] // 64
-    return [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
-touched = {(p[0] // 64, p[1] // 64) for kind, id_, geo in changed if kind == 'map' and int(id_) >> 7 in ways
-           for p in (points(geo)[0], points(geo)[-1])}
-cut, rest, more = [], unexplained, True
-while more:
-    more, left = False, []
-    for line in rest:
-        kind, _, t, geo = line[1:].rstrip('\n').split('\t')
-        if kind == 'map' and 'route_id=' not in t and int(geo.split(' ')[0].split('-')[1]) < 13 and ' area' not in geo \
-                and any(c in touched for p in points(geo) for c in near(p)):
-            touched.update((p[0] // 64, p[1] // 64) for p in (points(geo)[0], points(geo)[-1]))
-            cut.append(line)
-            more = True
-        else:
-            left.append(line)
-    rest = left
+    return [tuple(int(x) for x in p.split(',')) for p in geo.split('[')[0].split(' ')[1:] if p[0].isdigit()]
+
+
+class Lines:
+    """Finds out if a point is near one of the lines."""
+    def __init__(self):
+        self.cells = collections.defaultdict(list)
+
+    def add(self, pts):
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            for x in range((min(ax, bx) - CELL // 2) // CELL, (max(ax, bx) + CELL // 2) // CELL + 1):
+                for y in range((min(ay, by) - CELL // 2) // CELL, (max(ay, by) + CELL // 2) // CELL + 1):
+                    self.cells[x, y].append((ax, ay, bx, by))
+
+    def near(self, x, y, limit):
+        for ax, ay, bx, by in self.cells.get((x // CELL, y // CELL), ()):
+            dx, dy = bx - ax, by - ay
+            f = max(0, min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy))) if dx or dy else 0
+            if (ax + f * dx - x) ** 2 + (ay + f * dy - y) ** 2 <= limit ** 2:
+                return True
+        return False
+
+
+def low_zoom_line(kind, geo):
+    return kind == 'map' and ' area' not in geo and int(geo.split(' ')[0].split('-')[1]) < 13
+
+
+def main_tags(t):
+    return '|'.join(x for x in t.split('|') if x.startswith('main:'))
+
+
+drawn, others = Lines(), collections.defaultdict(lambda: collections.defaultdict(Lines))
+wanted = {(main_tags(t), geo.split(' ')[0]) for _, _, t, geo in (line.rstrip('\n').split('\t') for line in unexplained)}
+for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
+    kind, id_, t, geo = line[1:].rstrip('\n').split('\t')
+    if kind == 'map' and id_ != 'route' and int(id_) >> 7 in ways and ' area' not in geo:
+        drawn.add(points(geo))
+    if low_zoom_line(kind, geo) and (main_tags(t), geo.split(' ')[0]) in wanted:
+        others[line[0], main_tags(t), geo.split(' ')[0]][t].add(points(geo))
+cut, rest = [], []
+for line in unexplained:
+    kind, _, t, geo = line[1:].rstrip('\n').split('\t')
+    ok = low_zoom_line(kind, geo) and 'route_id=' not in t
+    if ok:
+        zooms, pts, tagset = geo.split(' ')[0], points(geo), set(t.split('|'))
+        # OsmAnd leaves out points up to 3 pixels from the line, and rounds coordinates to 32
+        limit = (3 << 24 - int(zooms.split('-')[1])) + 64
+        # joined lines keep only the names they have in common
+        cover = [v for k, v in others['+' if line[0] == '-' else '-', main_tags(t), zooms].items()
+                 if tagset <= set(k.split('|')) or tagset >= set(k.split('|'))]
+        if line[0] == '-':
+            cover.append(drawn)
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            n = max(abs(bx - ax), abs(by - ay)) // limit + 1
+            for i in range(n + 1):
+                x, y = int(ax + (bx - ax) * i / n), int(ay + (by - ay) * i / n)
+                if not any(c.near(x, y, limit) for c in cover):
+                    ok = False
+    (cut if ok else rest).append(line)
 unexplained = rest
 only = sum(1 for c in changed.values() if len(c) == 1)
 print(dict(count))
 print('ways with a changed object:', len({(k, i) for k, i, g in changed}), '| objects without a counterpart of the same geometry:', only)
 for k, n in sorted(tags.items(), key=lambda x: (x[0][0], x[0][2], x[0][1])):
     print('%6d %s %s%s=%s' % (n, *k))
-print('low-zoom lines cut at such a way:', len(cut))
+print('low-zoom lines divided in another way, of the same kind in the same places:', len(cut))
 print('NOT EXPLAINED:', len(unexplained))
 for u in unexplained[:20]:
     print('  ', u[:400].rstrip())

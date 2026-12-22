@@ -29,6 +29,8 @@ The maps that OsmAnd publishes for these states don't have the two trails either
 
 A tap on such a trail lists both routes, as for two relations.
 
+[`render.yml`](.github/workflows/render.yml) also drew the maps with separate relations. Six of eight pictures are identical to those with lists, byte for byte. In the other two, both of Utah, only names and shields that compete for the same place differ. The renderer places those of one view differently each time, even with the same map.
+
 Upstream writes a relation with several modes only if it also has a tag such as `operator`, `colour` or `osmc:symbol`: a rule for that tag then loads its members. It gets one route object, with the first mode in the list.
 
 ## Complete maps compared
@@ -58,6 +60,8 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 <!-- /cost -->
 
 Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit, which Java fills before it collects garbage, so it says little about small differences.
+
+Drawing takes as long as before. [`render_time.sh`](scripts/render_time.sh) drew four views of each trail six times with either map: about 2.0 s for Utah ([times](results/utah/render-times.txt)) and 2.2 s for New Hampshire ([times](results/new-hampshire/render-times.txt)), with medians at most 0.02 s apart, less than the spread of either.
 
 ## Tests
 

@@ -35,7 +35,7 @@ jobs:
         with: {name: builds}
       - run: tar -xf builds.tar && rm builds.tar && df -h . && pip install -q --break-system-packages osmium==4.4.0
       - if: inputs.swap != ''
-        run: sudo fallocate -l ${{ inputs.swap }} /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile && free -m
+        run: f=/more-swap; sudo fallocate -l ${{ inputs.swap }} $f && sudo chmod 600 $f && sudo mkswap $f && sudo swapon $f && free -m # /swapfile is in use
       - run: evidence/scripts/maps.sh . extracts/$R.osm.pbf out "${{ matrix.order }}"
       - uses: actions/upload-artifact@v4
         if: always()

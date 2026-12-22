@@ -1,0 +1,29 @@
+Run 51041512029, tests / failed / skipped per module
+base, OsmAndMapCreator: 21 tests, 0 failed, 6 skipped
+base, OsmAndMapCreatorUtilities: 455 tests, 0 failed, 2 skipped
+base, OsmAndServer: 139 tests, 0 failed, 15 skipped
+base, OsmAndServerUtilities: 44 tests, 0 failed, 0 skipped
+base-with-new-test, OsmAndMapCreatorUtilities: 500 tests, 17 failed, 2 skipped
+patch, OsmAndMapCreator: 21 tests, 0 failed, 6 skipped
+patch, OsmAndMapCreatorUtilities: 500 tests, 0 failed, 2 skipped
+patch, OsmAndServer: 139 tests, 0 failed, 15 skipped
+patch, OsmAndServerUtilities: 44 tests, 0 failed, 0 skipped
+
+Failures of the new test on upstream's code:
+FAILED RouteRelationModesTest memberWayAndRouteObjectsHaveTheNetworkOfTheirMode[bicycle;foot + rcn;rwn]
+FAILED RouteRelationModesTest memberWayAndRouteObjectsHaveTheNetworkOfTheirMode[foot;bicycle + rcn;rwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[ hiking ; mtb; + lwn; lcn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[bicycle + lcn;ncn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[bicycle + rcn;rwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[bicycle;foot + rcn;rwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[bicycle;hiking + Wascana Trails]
+FAILED RouteRelationModesTest sameAsSeparateRelations[bicycle;mtb + lcn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[bicycle_road;hiking;xyz + rwn;xrcn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[foot;bicycle + rcn;rwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[foot;hiking;hiking + rwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[hiking;foot + rwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[hiking;horse + lwn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[hiking;mtb + lcn]
+FAILED RouteRelationModesTest sameAsSeparateRelations[hiking;road + lwn;US:NF]
+FAILED RouteRelationModesTest sameAsSeparateRelations[mtb;hiking + null]
+FAILED RouteRelationModesTest sameAsSeparateRelations[running;hiking + lwn]

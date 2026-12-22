@@ -1,0 +1,82 @@
+name: Compare maps of districts
+# All of Bavaria and two regions of England, divided as in OsmAnd's own maps
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/districts.yml]
+permissions: {}
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - &evidence
+        run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/wrapper
+            ~/.gradle/caches/modules-2
+          key: gradle-build
+      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work && tar -C work -cf builds.tar dist-base dist-patch fixed-order
+      - uses: actions/upload-artifact@v4
+        with: {name: builds, path: builds.tar, retention-days: 7}
+
+  extract:
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        region:
+          - europe/germany/bayern/oberbayern
+          - europe/germany/bayern/schwaben
+          - europe/germany/bayern/unterfranken
+          - europe/germany/bayern/mittelfranken
+          - europe/germany/bayern/niederbayern
+          - europe/germany/bayern/oberfranken
+          - europe/germany/bayern/oberpfalz
+          - europe/united-kingdom/england/north-east-england
+          - europe/united-kingdom/england/east-midlands
+    steps:
+      - *evidence
+      - uses: actions/cache@v4
+        with:
+          path: extracts
+          key: extract-261221-${{ matrix.region }}
+      - if: contains(matrix.region, '/england/')
+        run: sudo apt-get update -q && sudo apt-get install -yq osmium-tool > /dev/null
+      - run: evidence/scripts/extract.sh ${{ matrix.region }}
+
+  region:
+    needs: [build, extract]
+    if: always() && needs.build.result == 'success'
+    name: ${{ matrix.region }}
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - region: europe/germany/bayern/oberbayern
+            runs: '["base patch", "patch base", "separate"]'
+          - region: europe/germany/bayern/schwaben
+            runs: '["base patch separate"]'
+          - region: europe/germany/bayern/unterfranken
+            runs: '["patch base separate"]'
+          - region: europe/germany/bayern/mittelfranken
+            runs: '["base patch separate"]'
+          - region: europe/germany/bayern/niederbayern
+            runs: '["patch base separate"]'
+          - region: europe/germany/bayern/oberfranken
+            runs: '["base patch separate"]'
+          - region: europe/germany/bayern/oberpfalz
+            runs: '["patch base separate"]'
+          - region: europe/united-kingdom/england/north-east-england
+            runs: '["base patch separate"]'
+          - region: europe/united-kingdom/england/east-midlands
+            runs: '["patch base separate"]'
+    uses: ./.github/workflows/region.yml
+    with:
+      region: ${{ matrix.region }}
+      runs: ${{ matrix.runs }}

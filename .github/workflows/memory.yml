@@ -1,0 +1,37 @@
+name: Memory needed
+# With a heap of 13 GB, Java ran out of memory for Niedersachsen with the patch, and just not with upstream: how much more
+# memory does the patch need?
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/memory.yml, scripts/live_heap.sh]
+permissions:
+  actions: read
+env:
+  RUN: 51104503435
+jobs:
+  live:
+    name: ${{ matrix.region }} (${{ matrix.version }})
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [europe/germany/niedersachsen, north-america/us/utah]
+        version: [base, patch]
+    steps:
+      - run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+          echo "R=$(basename ${{ matrix.region }})" >> "$GITHUB_ENV"
+      - uses: actions/cache/restore@v4
+        with:
+          path: extracts
+          key: extract-261221-${{ matrix.region }}
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with: {name: builds, run-id: "${{ env.RUN }}", github-token: "${{ github.token }}"}
+      - run: tar -xf builds.tar && rm builds.tar && HEAP=14g evidence/scripts/live_heap.sh dist-${{ matrix.version }} extracts/$R.osm.pbf live/${{ matrix.version }}.txt
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: "live-${{ env.R }}-${{ matrix.version }}", path: live, retention-days: 30}

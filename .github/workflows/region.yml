@@ -6,6 +6,7 @@ on:
       region: {type: string, required: true}
       runs: {type: string, required: true} # JSON list: the maps each runner makes, in this order
       heap: {type: string, default: 10g}
+      swap: {type: string, default: ''} # size of a swap file; the times then mean nothing
 permissions: {}
 jobs:
   maps:
@@ -33,6 +34,8 @@ jobs:
         uses: actions/download-artifact@v4
         with: {name: builds}
       - run: tar -xf builds.tar && rm builds.tar && df -h . && pip install -q --break-system-packages osmium==4.4.0
+      - if: inputs.swap != ''
+        run: sudo fallocate -l ${{ inputs.swap }} /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile && free -m
       - run: evidence/scripts/maps.sh . extracts/$R.osm.pbf out "${{ matrix.order }}"
       - uses: actions/upload-artifact@v4
         if: always()

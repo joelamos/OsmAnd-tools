@@ -35,12 +35,12 @@ for f in sorted(glob.glob(d + '/times-*/generation.txt')):
         runs[region][version].append(v)
         pair[version].append(float(v['seconds']))
         if v['swap_mb'] != '0':
-            swap.append(f)
+            swap.append(region)
     if pair['base'] and pair['patch']:
         runs[region]['ratio'].append(statistics.mean(pair['patch']) / statistics.mean(pair['base']))
 print('| Region | Runs each | Upstream | Patch | Patch / upstream, per runner | Peak memory, upstream | Peak memory, patch | File size |')
 print('| --- | ' + '---: | ' * 7)
-for region, r in sorted(runs.items(), key=lambda x: -int(x[1]['base'][0]['bytes'])):
+for region, r in sorted(((k, r) for k, r in runs.items() if k not in swap), key=lambda x: -int(x[1]['base'][0]['bytes'])):
     def col(v, k, div=1, digits=0):
         x = [float(i[k]) / div for i in r[v]]
         return '%.*f' % (digits, statistics.median(x)) + (' (%.*f–%.*f)' % (digits, min(x), digits, max(x)) if len(x) > 1 else '')
@@ -48,4 +48,4 @@ for region, r in sorted(runs.items(), key=lambda x: -int(x[1]['base'][0]['bytes'
     print('| %s | %d | %s s | %s s | %s | %s GB | %s GB | %s → %s MB (%+.2f%%) |' % (region, len(r['base']), col('base', 'seconds'), col('patch', 'seconds'),
           ', '.join('%+.1f%%' % (100 * (x - 1)) for x in r['ratio']) or 'different runners', col('base', 'rss_mb', 1024, 1),
           col('patch', 'rss_mb', 1024, 1), '%.1f' % (b / 1e6), '%.1f' % (p / 1e6), 100 * (p - b) / b))
-print('\nRuns that swapped:', swap or 'none')
+print('\nNot in this table, because their runners swapped:', ', '.join(sorted(set(swap))) or 'none')

@@ -57,7 +57,7 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 <!-- /cost -->
 
-Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit (13 GB for Niedersachsen, where 10 GB isn't enough for upstream or the patch), which Java fills before it collects garbage, so it says little about small differences.
+Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit, which Java fills before it collects garbage, so it says little about small differences.
 
 ## Tests
 
@@ -75,7 +75,7 @@ Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need di
 | patch | this change | as downloaded |
 | separate | this change | every relation with lists rewritten as one relation per mode by [`split_relations.py`](scripts/split_relations.py) |
 
-The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The two English regions are cut with OsmAnd's boundaries. One map of all of Bavaria or England is more than a 16 GB runner can make: Java ran out of memory with a 10 GB heap, upstream and patch alike.
+The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The map of Niedersachsen needs more than the 16 GB of these runners, so it was made with a swap file and its times aren't listed. The two English regions are cut with OsmAnd's boundaries. One map of all of Bavaria or England is more than a 16 GB runner can make: Java ran out of memory with a 10 GB heap, upstream and patch alike.
 
 [`ObfCompare.java`](scripts/ObfCompare.java) decodes every map object at every zoom level, every POI and every road, with all tags, names and coordinates, and lists those that aren't in both files. Address and transport sections are compared byte for byte.
 

@@ -1,0 +1,42 @@
+name: Render
+# Draw the two trails with OsmAnd's own renderer, from the maps of a run of compare.yml
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/render.yml, scripts/views.sh]
+permissions:
+  actions: read
+env:
+  MAPS_RUN: 51041511748
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [new-hampshire, utah]
+    steps:
+      - run: git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: maps-${{ matrix.region }}-*
+          path: maps
+          merge-multiple: true
+          run-id: ${{ env.MAPS_RUN }}
+          github-token: ${{ github.token }}
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends libegl1 libegl-mesa0 libgl1-mesa-dri \
+            libglu1-mesa libglx0 libopengl0 libfontconfig1 libice6 libsm6 libxext6 libxrender1 libx11-6 > /dev/null
+          curl -sSfL --retry 5 -o eyepiece https://builder.osmand.net/binaries/amd64-linux-clang/eyepiece_standalone
+          chmod +x eyepiece; sha256sum eyepiece; ls -la maps
+      - run: |
+          export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe EGL_PLATFORM=surfaceless
+          for v in base patch separate; do
+            mkdir $v; mv maps/$v.obf $v/
+            evidence/scripts/render.sh $v ${{ matrix.region }}-$v || { tail -60 eyepiece.log; exit 1; }
+          done
+          ls -la images; grep -iE "error|fail" eyepiece.log | sort | uniq -c | head -20
+          for i in images/*-patch-*; do cmp "$i" "${i/-patch-/-separate-}" && echo "$i: same as with separate relations"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "images-${{ matrix.region }}", path: images, retention-days: 30}

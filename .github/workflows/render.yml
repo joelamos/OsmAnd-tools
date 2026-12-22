@@ -41,8 +41,9 @@ jobs:
           mkdir first; mv images first/; mv first/images first/1
           evidence/scripts/render.sh patch ${{ matrix.region }}-patch
           for i in images/*; do cmp "$i" "first/1/$(basename "$i")" && echo "$i: same in both runs"; done
+          mv first/1 drawn
           evidence/scripts/render_time.sh ${{ matrix.region }}
-          rm -r images; mv first/1 images; cp render-times.txt images/
+          cp render-times.txt drawn/
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: "images-${{ matrix.region }}", path: images, retention-days: 30}
+        with: {name: "images-${{ matrix.region }}", path: drawn, retention-days: 30}

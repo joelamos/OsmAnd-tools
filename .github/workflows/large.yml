@@ -1,10 +1,11 @@
-name: Compare the map of Niedersachsen
-# with a larger heap and a second swap file: Java runs out of memory with a heap of 10 GB, as for the other maps, and with 13 GB
-# in the last step. The times of these runs mean nothing, only the maps count.
+name: Compare the largest maps
+# with a larger heap and a second swap file: these two states need more memory than the 16 GB of a runner. Java runs out of
+# memory with a heap of 10 GB, as for the other maps, and for Niedersachsen also with 13 GB, in the last step.
+# The times of these runs mean nothing, only the maps count.
 on:
   push:
     branches: [multi-value-routes-evidence]
-    paths: [.github/workflows/niedersachsen.yml, scripts/versions.sh]
+    paths: [.github/workflows/large.yml, scripts/versions.sh]
 permissions: {}
 jobs:
   build:
@@ -26,10 +27,14 @@ jobs:
 
   region:
     needs: build
-    name: europe/germany/niedersachsen
+    name: ${{ matrix.region }}
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [europe/germany/niedersachsen, north-america/us/new-york]
     uses: ./.github/workflows/region.yml
     with:
-      region: europe/germany/niedersachsen
+      region: ${{ matrix.region }}
       runs: '["base", "patch", "separate"]'
       heap: 18g
       swap: 20G

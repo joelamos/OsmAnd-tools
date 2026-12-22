@@ -71,7 +71,7 @@ Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need di
 
 ## How the comparison works
 
-[`compare.yml`](.github/workflows/compare.yml), [`niedersachsen.yml`](.github/workflows/niedersachsen.yml) and [`districts.yml`](.github/workflows/districts.yml) make three complete maps (map, address, POI, transport and routing) of each region:
+[`compare.yml`](.github/workflows/compare.yml), [`large.yml`](.github/workflows/large.yml) and [`districts.yml`](.github/workflows/districts.yml) make three complete maps (map, address, POI, transport and routing) of each region:
 
 | Map | Code | Extract |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need di
 | patch | this change | as downloaded |
 | separate | this change | every relation with lists rewritten as one relation per mode by [`split_relations.py`](scripts/split_relations.py) |
 
-The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The map of Niedersachsen needs more than the 16 GB of these runners, so it was made with a swap file and its times aren't listed. The two English regions are cut with OsmAnd's boundaries. One map of all of Bavaria or England is more than a 16 GB runner can make: Java ran out of memory with a 10 GB heap, upstream and patch alike.
+The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The maps of Niedersachsen and New York need more than the 16 GB of these runners, so they were made with a swap file and their times aren't listed. The two English regions are cut with OsmAnd's boundaries. One map of all of Bavaria or England is more than a 16 GB runner can make: Java ran out of memory with a 10 GB heap, upstream and patch alike.
 
 [`ObfCompare.java`](scripts/ObfCompare.java) decodes every map object at every zoom level, every POI and every road, with all tags, names and coordinates, and lists those that aren't in both files. Address and transport sections are compared byte for byte.
 

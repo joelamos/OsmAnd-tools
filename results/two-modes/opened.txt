@@ -1,0 +1,65 @@
+== upstream
+O1000 | not found
+O2000 | not found
+O3000 | not found
+O4000 | not found
+O5000 | not found
+O6000 | not found
+O7000 | not found
+O8000 | not found
+O9000 | not found
+O10000 | not found
+== patch
+O01000 | bicycle;mtb without ref | routes_cycling mountain_biking | lcn | 0.4 km, 1 segments, 2 points | tap: mountain_biking, road_cycling
+O1000 | bicycle;mtb without ref | routes_cycling road_cycling | lcn | 0.4 km, 1 segments, 2 points | tap: mountain_biking, road_cycling
+O2000 | hiking;running without ref | routes_foot hiking | rwn | 0.4 km, 1 segments, 2 points | tap: hiking, road_running
+O02000 | hiking;running without ref | routes_foot road_running | no network | 0.4 km, 1 segments, 2 points | tap: hiking, road_running
+O3000 | bicycle;foot without ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O03000 | bicycle;foot without ref | routes_foot walking | rwn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O0004000 | bicycle;mtb;foot;horse;running;canoe without ref | routes_cycling mountain_biking | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O4000 | bicycle;mtb;foot;horse;running;canoe without ref | routes_cycling road_cycling | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O00004000 | bicycle;mtb;foot;horse;running;canoe without ref | routes_foot road_running | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O04000 | bicycle;mtb;foot;horse;running;canoe without ref | routes_foot walking | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O004000 | bicycle;mtb;foot;horse;running;canoe without ref | routes_other horse_riding | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O5000 | bicycle;inline_skates without ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling
+O06000 | bicycle;mtb with ref | routes_cycling mountain_biking | lcn | 0.8 km, 1 segments, 3 points | tap: mountain_biking, road_cycling
+O6000 | bicycle;mtb with ref | routes_cycling road_cycling | lcn | 0.8 km, 1 segments, 3 points | tap: mountain_biking, road_cycling
+O7000 | hiking;running with ref | routes_foot hiking | rwn | 0.8 km, 1 segments, 3 points | tap: hiking, road_running
+O07000 | hiking;running with ref | routes_foot road_running | no network | 0.8 km, 1 segments, 3 points | tap: hiking, road_running
+O8000 | bicycle;foot with ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O08000 | bicycle;foot with ref | routes_foot walking | rwn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O0009000 | bicycle;mtb;foot;horse;running;canoe with ref | routes_cycling mountain_biking | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O9000 | bicycle;mtb;foot;horse;running;canoe with ref | routes_cycling road_cycling | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O00009000 | bicycle;mtb;foot;horse;running;canoe with ref | routes_foot road_running | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O09000 | bicycle;mtb;foot;horse;running;canoe with ref | routes_foot walking | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O009000 | bicycle;mtb;foot;horse;running;canoe with ref | routes_other horse_riding | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O10000 | bicycle;inline_skates with ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling
+== separate
+O1000 | bicycle;mtb without ref | routes_cycling road_cycling | lcn | 0.4 km, 1 segments, 2 points | tap: mountain_biking, road_cycling
+O1001 | bicycle;mtb without ref | routes_cycling mountain_biking | lcn | 0.4 km, 1 segments, 2 points | tap: mountain_biking, road_cycling
+O2000 | hiking;running without ref | routes_foot hiking | rwn | 0.4 km, 1 segments, 2 points | tap: hiking, road_running
+O2001 | hiking;running without ref | routes_foot road_running | no network | 0.4 km, 1 segments, 2 points | tap: hiking, road_running
+O3000 | bicycle;foot without ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O3001 | bicycle;foot without ref | routes_foot walking | rwn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O4000 | bicycle;mtb;foot;horse;running;canoe without ref | routes_cycling road_cycling | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O4001 | not found
+O4002 | bicycle;mtb;foot;horse;running;canoe without ref | routes_foot walking | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O4003 | bicycle;mtb;foot;horse;running;canoe without ref | routes_other horse_riding | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O4004 | bicycle;mtb;foot;horse;running;canoe without ref | routes_cycling mountain_biking | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O4005 | bicycle;mtb;foot;horse;running;canoe without ref | routes_foot road_running | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O5000 | bicycle;inline_skates without ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling
+O5001 | not found
+O6000 | bicycle;mtb with ref | routes_cycling road_cycling | lcn | 0.8 km, 1 segments, 3 points | tap: mountain_biking, road_cycling
+O6001 | bicycle;mtb with ref | routes_cycling mountain_biking | lcn | 0.8 km, 1 segments, 3 points | tap: mountain_biking, road_cycling
+O7000 | hiking;running with ref | routes_foot hiking | rwn | 0.8 km, 1 segments, 3 points | tap: hiking, road_running
+O7001 | hiking;running with ref | routes_foot road_running | no network | 0.8 km, 1 segments, 3 points | tap: hiking, road_running
+O8000 | bicycle;foot with ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O8001 | bicycle;foot with ref | routes_foot walking | rwn | 0.4 km, 1 segments, 2 points | tap: road_cycling, walking
+O9000 | bicycle;mtb;foot;horse;running;canoe with ref | routes_cycling road_cycling | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O9001 | not found
+O9002 | bicycle;mtb;foot;horse;running;canoe with ref | routes_foot walking | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O9003 | bicycle;mtb;foot;horse;running;canoe with ref | routes_other horse_riding | no network | 0.4 km, 1 segments, 2 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O9004 | bicycle;mtb;foot;horse;running;canoe with ref | routes_cycling mountain_biking | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O9005 | bicycle;mtb;foot;horse;running;canoe with ref | routes_foot road_running | no network | 0.8 km, 1 segments, 3 points | tap: horse_riding, mountain_biking, road_cycling, road_running, walking
+O10000 | bicycle;inline_skates with ref | routes_cycling road_cycling | rcn | 0.4 km, 1 segments, 2 points | tap: road_cycling
+O10001 | not found

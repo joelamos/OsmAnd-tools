@@ -15,7 +15,7 @@ import net.osmand.data.Amenity;
 /**
  * Decodes every map object, POI and routing object of two OBF files and lists the ones that differ.
  * Tags are sorted, because their stored order depends on how often each tag occurs in the file.
- * Address and transport sections are compared as raw bytes. Fails if they differ.
+ * Address and transport sections are compared as raw bytes. Fails if they differ, and with -separate if anything differs.
  *
  * ObfCompare [-separate [-transport-split]] a.obf b.obf differences.gz
  * -separate: b was built from an extract in which relations with lists were split (split_relations.py).
@@ -51,7 +51,7 @@ public class ObfCompare {
 			System.out.println(part + " bytes equal: " + same + " " + bytes(a.get(0), part));
 			equal &= same || transportSplit && part.equals("transport");
 		}
-		if (!equal) {
+		if (separate && !stat.isEmpty() || !equal) {
 			System.exit(1);
 		}
 	}

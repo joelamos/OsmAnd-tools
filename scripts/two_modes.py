@@ -5,8 +5,8 @@ two_modes.py <dir>
 OsmAnd's apps open a route with all geometry that has its route_id and route_type. bicycle;mtb and hiking;running have the
 same route_type, so their two modes need different route_ids. The path is a short straight line, because the apps notice
 most of the repeated points of a longer one. Every route is there with a name only, and with name and ref: the apps also
-join routes that have the same name and ref. OsmAnd writes canoe and inline_skates only if something else in the relation
-makes it load the members, such as the bicycle mode here.
+join routes that have the same name and ref. OsmAnd has no rule that loads the members of a relation for canoe and
+inline_skates, so it leaves these two out, alone and in a list, unless the relation has a tag such as operator.
 """
 import sys
 

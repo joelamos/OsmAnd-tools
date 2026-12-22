@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch Oberpfalz.obf seconds=656.6 rss_mb=9650 heap_mb=5464 bytes=203216516 swap_mb=0
+2 base Oberpfalz.obf seconds=655.4 rss_mb=7825 heap_mb=5220 bytes=203216516 swap_mb=0
+3 separate Oberpfalz.obf seconds=644.6 rss_mb=8186 heap_mb=4853 bytes=203216516 swap_mb=0

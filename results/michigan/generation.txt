@@ -1,0 +1,12 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base Michigan.obf seconds=2675.6 rss_mb=10924 heap_mb=9700 bytes=680420388 swap_mb=0
+2 patch Michigan.obf seconds=2688.1 rss_mb=10886 heap_mb=9416 bytes=680766891 swap_mb=0
+3 patch Michigan.obf seconds=2656.8 rss_mb=10927 heap_mb=9673 bytes=680766891 swap_mb=0
+4 base Michigan.obf seconds=2664.2 rss_mb=10901 heap_mb=9533 bytes=680420388 swap_mb=0
+runner 2: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch Michigan.obf seconds=2648.6 rss_mb=10924 heap_mb=9382 bytes=680766891 swap_mb=0
+2 base Michigan.obf seconds=2600.6 rss_mb=10949 heap_mb=9684 bytes=680420388 swap_mb=0
+3 base Michigan.obf seconds=2622.6 rss_mb=10921 heap_mb=9376 bytes=680420388 swap_mb=0
+4 patch Michigan.obf seconds=2599.8 rss_mb=10907 heap_mb=9769 bytes=680766891 swap_mb=0
+runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 separate Michigan.obf seconds=2831.0 rss_mb=10898 heap_mb=9396 bytes=680768349 swap_mb=0

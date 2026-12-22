@@ -1,126 +1,126 @@
-O913495 | Centennial Trail | routes_cycling road_cycling | no network | 45.9 km, 7 segments, 2060 points
-O913497 | Centennial Trail | routes_foot walking | no network | 46.0 km, 7 segments, 2060 points
-O3393260 | Red Canyon Rim Trail | routes_foot hiking | lwn | 9.3 km, 2 segments, 191 points
-O3393262 | Red Canyon Rim Trail | routes_cycling mountain_biking | no network | 9.3 km, 2 segments, 191 points
-O9721663 | Whiptail | routes_cycling road_cycling | lcn | 4.2 km, 1 segments, 153 points
-O9721664 | Whiptail | routes_foot walking | no network | 4.2 km, 1 segments, 153 points
-O10657432 | Bonneville Shoreline Trail | routes_cycling road_cycling | rcn | 433.9 km, 49 segments, 22526 points
-O10657433 | Bonneville Shoreline Trail | routes_foot walking | rwn | 433.9 km, 49 segments, 22526 points
-O11206922 | Red Hills Parkway | routes_cycling road_cycling | no network | 5.4 km, 1 segments, 151 points
-O11206925 | Red Hills Parkway | routes_foot walking | lwn | 5.4 km, 1 segments, 151 points
-O11207094 | SR-18 Bike Path | routes_cycling road_cycling | lcn | 11.9 km, 1 segments, 193 points
-O11207104 | SR-18 Bike Path | routes_foot walking | no network | 11.9 km, 1 segments, 193 points
-O11277056 | Pipeline Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 132 points
-O11277057 | Pipeline Trail | routes_cycling mountain_biking | no network | 1.4 km, 1 segments, 132 points
-O11277112 | Cinch Trail | routes_foot walking | lwn | 1.7 km, 1 segments, 177 points
-O11277115 | Cinch Trail | routes_cycling mountain_biking | no network | 1.7 km, 1 segments, 177 points
-O11277113 | Mule Shoe Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 271 points
-O11277116 | Mule Shoe Trail | routes_cycling mountain_biking | no network | 2.3 km, 1 segments, 271 points
-O11277114 | Mule Ear Trail | routes_foot hiking | lwn | 4.8 km, 1 segments, 428 points
-O11277117 | Mule Ear Trail | routes_cycling mountain_biking | no network | 4.8 km, 1 segments, 428 points
-O11277132 | Connector Trail | routes_foot walking | lwn | 1.9 km, 1 segments, 148 points
-O11277133 | Connector Trail | routes_cycling mountain_biking | no network | 1.9 km, 1 segments, 148 points
-O11277187 | Cutler's Twist | routes_foot hiking | lwn | 2.4 km, 1 segments, 251 points
-O11277188 | Cutler's Twist | routes_cycling mountain_biking | no network | 2.4 km, 1 segments, 251 points
-O11277300 | North River Trail | routes_foot walking | lwn | 2.4 km, 1 segments, 131 points
-O11277301 | North River Trail | routes_cycling mountain_biking | no network | 2.4 km, 1 segments, 131 points
-O11277322 | Bicentennial Trail | routes_foot hiking | lwn | 2.8 km, 1 segments, 146 points
-O11277324 | Bicentennial Trail | routes_cycling mountain_biking | no network | 2.8 km, 1 segments, 146 points
-O11277323 | Cutler Creek Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 74 points
-O11277325 | Cutler Creek Trail | routes_cycling mountain_biking | no network | 1.4 km, 1 segments, 74 points
-O11277331 | Bicentennial Middle Trail | routes_foot hiking | lwn | 1.4 km, 1 segments, 115 points
-O11277332 | Bicentennial Middle Trail | routes_cycling mountain_biking | no network | 1.4 km, 1 segments, 115 points
-O11545878 | Bonneville Shoreline Trail - Weber | routes_cycling road_cycling | no network | 42.3 km, 4 segments, 3261 points
-O11545879 | Bonneville Shoreline Trail - Weber | routes_foot walking | no network | 42.3 km, 4 segments, 3261 points
-O11553279 | Bonneville Shoreline Trail - Box Elder | routes_cycling road_cycling | no network | 37.8 km, 3 segments, 1737 points
-O11553280 | Bonneville Shoreline Trail - Box Elder | routes_foot walking | no network | 37.8 km, 3 segments, 1737 points
-O11643841 | SR-193 Trail | routes_cycling road_cycling | no network | 5.8 km, 1 segments, 70 points
-O11643842 | SR-193 Trail | routes_foot walking | no network | 5.8 km, 1 segments, 70 points
-O11700173 | Crosstown Trail | routes_cycling road_cycling | no network | 3.9 km, 2 segments, 112 points
-O11700174 | Crosstown Trail | routes_foot walking | no network | 3.9 km, 2 segments, 112 points
-O11701127 | Utah Lake Shoreline Trail | routes_cycling road_cycling | no network | 12.9 km, 3 segments, 367 points
-O11701128 | Utah Lake Shoreline Trail | routes_foot walking | no network | 12.9 km, 3 segments, 367 points
-O11704328 | Bonneville Shoreline Trail - Davis | routes_cycling road_cycling | no network | 70.0 km, 13 segments, 3741 points
-O11704329 | Bonneville Shoreline Trail - Davis | routes_foot walking | no network | 70.0 km, 13 segments, 3741 points
-O11704351 | Bonneville Shoreline Trail - Salt Lake | routes_cycling road_cycling | no network | 113.1 km, 15 segments, 7857 points
-O11704352 | Bonneville Shoreline Trail - Salt Lake | routes_foot walking | no network | 113.1 km, 15 segments, 7857 points
-O11704408 | Bonneville Shoreline Trail - Utah | routes_cycling road_cycling | no network | 48.2 km, 4 segments, 3083 points
-O11704409 | Bonneville Shoreline Trail - Utah | routes_foot walking | no network | 48.2 km, 4 segments, 3083 points
-O11721467 | Millennium Trail | routes_cycling road_cycling | no network | 16.2 km, 2 segments, 537 points
-O11721469 | Millennium Trail | routes_foot walking | no network | 16.2 km, 2 segments, 537 points
-O11721468 | Olympic Parkway Trail | routes_cycling road_cycling | no network | 5.8 km, 1 segments, 199 points
-O11721470 | Olympic Parkway Trail | routes_foot walking | no network | 5.8 km, 1 segments, 199 points
-O11806681 | Icebox Canyon Trail | routes_cycling road_cycling | no network | 1.5 km, 1 segments, 103 points
-O11806688 | Icebox Canyon Trail | routes_foot walking | no network | 1.5 km, 1 segments, 103 points
-O11806682 | Upper Wheeler Creek Trail | routes_cycling road_cycling | no network | 6.3 km, 1 segments, 497 points
-O11806689 | Upper Wheeler Creek Trail | routes_foot walking | no network | 6.3 km, 1 segments, 497 points
-O11806683 | Middle Fork Wheeler Creek Trail | routes_cycling road_cycling | no network | 2.8 km, 1 segments, 185 points
-O11806690 | Middle Fork Wheeler Creek Trail | routes_foot walking | no network | 2.8 km, 1 segments, 185 points
-O11806684 | East Fork Wheeler Creek Trail | routes_cycling road_cycling | no network | 5.2 km, 1 segments, 397 points
-O11806691 | East Fork Wheeler Creek Trail | routes_foot walking | no network | 5.2 km, 1 segments, 397 points
-O11806686 | Intermodal Hub Trail | routes_cycling road_cycling | no network | 1.1 km, 1 segments, 39 points
-O11806692 | Intermodal Hub Trail | routes_foot walking | no network | 1.1 km, 1 segments, 39 points
-O11806687 | 21st Street Pond Trail | routes_cycling road_cycling | no network | 1.7 km, 1 segments, 65 points
-O11806693 | 21st Street Pond Trail | routes_foot walking | no network | 1.7 km, 1 segments, 65 points
-O11842117 | Ogden Canyon Overlook Trail | routes_cycling road_cycling | no network | 4.4 km, 2 segments, 227 points
-O11842119 | Ogden Canyon Overlook Trail | routes_foot walking | no network | 4.4 km, 2 segments, 227 points
-O11842118 | Sardine Creek Trail | routes_cycling road_cycling | no network | 7.1 km, 1 segments, 460 points
-O11842120 | Sardine Creek Trail | routes_foot walking | no network | 7.1 km, 1 segments, 460 points
-O11875212 | North Skyline Trail | routes_cycling road_cycling | no network | 16.2 km, 1 segments, 862 points
-O11875216 | North Skyline Trail | routes_foot walking | no network | 16.2 km, 1 segments, 862 points
-O11875217 | North Skyline Trail | routes_other horse_riding | no network | 16.2 km, 1 segments, 862 points
+O913495 | Centennial Trail | routes_cycling road_cycling | no network | 45.9 km, 7 segments, 2060 points | tap: road_cycling, walking
+O913497 | Centennial Trail | routes_foot walking | no network | 46.0 km, 7 segments, 2060 points | tap: road_cycling, walking
+O3393260 | Red Canyon Rim Trail | routes_foot hiking | lwn | 9.3 km, 2 segments, 191 points | tap: hiking, mountain_biking
+O3393262 | Red Canyon Rim Trail | routes_cycling mountain_biking | no network | 9.3 km, 2 segments, 191 points | tap: hiking, mountain_biking
+O9721663 | Whiptail | routes_cycling road_cycling | lcn | 4.2 km, 1 segments, 153 points | tap: road_cycling, walking
+O9721664 | Whiptail | routes_foot walking | no network | 4.2 km, 1 segments, 153 points | tap: road_cycling, walking
+O10657432 | Bonneville Shoreline Trail | routes_cycling road_cycling | rcn | 433.9 km, 49 segments, 22526 points | tap: road_cycling, walking
+O10657433 | Bonneville Shoreline Trail | routes_foot walking | rwn | 433.9 km, 49 segments, 22526 points | tap: road_cycling, walking
+O11206922 | Red Hills Parkway | routes_cycling road_cycling | no network | 5.4 km, 1 segments, 151 points | tap: road_cycling, walking
+O11206925 | Red Hills Parkway | routes_foot walking | lwn | 5.4 km, 1 segments, 151 points | tap: road_cycling, walking
+O11207094 | SR-18 Bike Path | routes_cycling road_cycling | lcn | 11.9 km, 1 segments, 193 points | tap: road_cycling, walking
+O11207104 | SR-18 Bike Path | routes_foot walking | no network | 11.9 km, 1 segments, 193 points | tap: road_cycling, walking
+O11277056 | Pipeline Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 132 points | tap: mountain_biking, walking
+O11277057 | Pipeline Trail | routes_cycling mountain_biking | no network | 1.4 km, 1 segments, 132 points | tap: mountain_biking, walking
+O11277112 | Cinch Trail | routes_foot walking | lwn | 1.7 km, 1 segments, 177 points | tap: mountain_biking, walking
+O11277115 | Cinch Trail | routes_cycling mountain_biking | no network | 1.7 km, 1 segments, 177 points | tap: mountain_biking, walking
+O11277113 | Mule Shoe Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 271 points | tap: hiking, mountain_biking
+O11277116 | Mule Shoe Trail | routes_cycling mountain_biking | no network | 2.3 km, 1 segments, 271 points | tap: hiking, mountain_biking
+O11277114 | Mule Ear Trail | routes_foot hiking | lwn | 4.8 km, 1 segments, 428 points | tap: hiking, mountain_biking
+O11277117 | Mule Ear Trail | routes_cycling mountain_biking | no network | 4.8 km, 1 segments, 428 points | tap: hiking, mountain_biking
+O11277132 | Connector Trail | routes_foot walking | lwn | 1.9 km, 1 segments, 148 points | tap: mountain_biking, walking
+O11277133 | Connector Trail | routes_cycling mountain_biking | no network | 1.9 km, 1 segments, 148 points | tap: mountain_biking, walking
+O11277187 | Cutler's Twist | routes_foot hiking | lwn | 2.4 km, 1 segments, 251 points | tap: hiking, mountain_biking
+O11277188 | Cutler's Twist | routes_cycling mountain_biking | no network | 2.4 km, 1 segments, 251 points | tap: hiking, mountain_biking
+O11277300 | North River Trail | routes_foot walking | lwn | 2.4 km, 1 segments, 131 points | tap: mountain_biking, walking
+O11277301 | North River Trail | routes_cycling mountain_biking | no network | 2.4 km, 1 segments, 131 points | tap: mountain_biking, walking
+O11277322 | Bicentennial Trail | routes_foot hiking | lwn | 2.8 km, 1 segments, 146 points | tap: hiking, mountain_biking
+O11277324 | Bicentennial Trail | routes_cycling mountain_biking | no network | 2.8 km, 1 segments, 146 points | tap: hiking, mountain_biking
+O11277323 | Cutler Creek Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 74 points | tap: mountain_biking, walking
+O11277325 | Cutler Creek Trail | routes_cycling mountain_biking | no network | 1.4 km, 1 segments, 74 points | tap: mountain_biking, walking
+O11277331 | Bicentennial Middle Trail | routes_foot hiking | lwn | 1.4 km, 1 segments, 115 points | tap: hiking, mountain_biking
+O11277332 | Bicentennial Middle Trail | routes_cycling mountain_biking | no network | 1.4 km, 1 segments, 115 points | tap: hiking, mountain_biking
+O11545878 | Bonneville Shoreline Trail - Weber | routes_cycling road_cycling | no network | 42.3 km, 4 segments, 3261 points | tap: road_cycling, walking
+O11545879 | Bonneville Shoreline Trail - Weber | routes_foot walking | no network | 42.3 km, 4 segments, 3261 points | tap: road_cycling, walking
+O11553279 | Bonneville Shoreline Trail - Box Elder | routes_cycling road_cycling | no network | 37.8 km, 3 segments, 1737 points | tap: road_cycling, walking
+O11553280 | Bonneville Shoreline Trail - Box Elder | routes_foot walking | no network | 37.8 km, 3 segments, 1737 points | tap: road_cycling, walking
+O11643841 | SR-193 Trail | routes_cycling road_cycling | no network | 5.8 km, 1 segments, 70 points | tap: road_cycling, walking
+O11643842 | SR-193 Trail | routes_foot walking | no network | 5.8 km, 1 segments, 70 points | tap: road_cycling, walking
+O11700173 | Crosstown Trail | routes_cycling road_cycling | no network | 3.9 km, 2 segments, 112 points | tap: road_cycling, walking
+O11700174 | Crosstown Trail | routes_foot walking | no network | 3.9 km, 2 segments, 112 points | tap: road_cycling, walking
+O11701127 | Utah Lake Shoreline Trail | routes_cycling road_cycling | no network | 12.9 km, 3 segments, 367 points | tap: road_cycling, walking
+O11701128 | Utah Lake Shoreline Trail | routes_foot walking | no network | 12.9 km, 3 segments, 367 points | tap: road_cycling, walking
+O11704328 | Bonneville Shoreline Trail - Davis | routes_cycling road_cycling | no network | 70.0 km, 13 segments, 3741 points | tap: road_cycling, walking
+O11704329 | Bonneville Shoreline Trail - Davis | routes_foot walking | no network | 70.0 km, 13 segments, 3741 points | tap: road_cycling, walking
+O11704351 | Bonneville Shoreline Trail - Salt Lake | routes_cycling road_cycling | no network | 113.1 km, 15 segments, 7857 points | tap: road_cycling, walking
+O11704352 | Bonneville Shoreline Trail - Salt Lake | routes_foot walking | no network | 113.1 km, 15 segments, 7857 points | tap: road_cycling, walking
+O11704408 | Bonneville Shoreline Trail - Utah | routes_cycling road_cycling | no network | 48.2 km, 4 segments, 3083 points | tap: road_cycling, walking
+O11704409 | Bonneville Shoreline Trail - Utah | routes_foot walking | no network | 48.2 km, 4 segments, 3083 points | tap: road_cycling, walking
+O11721467 | Millennium Trail | routes_cycling road_cycling | no network | 16.2 km, 2 segments, 537 points | tap: road_cycling, walking
+O11721469 | Millennium Trail | routes_foot walking | no network | 16.2 km, 2 segments, 537 points | tap: road_cycling, walking
+O11721468 | Olympic Parkway Trail | routes_cycling road_cycling | no network | 5.8 km, 1 segments, 199 points | tap: road_cycling, walking
+O11721470 | Olympic Parkway Trail | routes_foot walking | no network | 5.8 km, 1 segments, 199 points | tap: road_cycling, walking
+O11806681 | Icebox Canyon Trail | routes_cycling road_cycling | no network | 1.5 km, 1 segments, 103 points | tap: road_cycling, walking
+O11806688 | Icebox Canyon Trail | routes_foot walking | no network | 1.5 km, 1 segments, 103 points | tap: road_cycling, walking
+O11806682 | Upper Wheeler Creek Trail | routes_cycling road_cycling | no network | 6.3 km, 1 segments, 497 points | tap: road_cycling, walking
+O11806689 | Upper Wheeler Creek Trail | routes_foot walking | no network | 6.3 km, 1 segments, 497 points | tap: road_cycling, walking
+O11806683 | Middle Fork Wheeler Creek Trail | routes_cycling road_cycling | no network | 2.8 km, 1 segments, 185 points | tap: road_cycling, walking
+O11806690 | Middle Fork Wheeler Creek Trail | routes_foot walking | no network | 2.8 km, 1 segments, 185 points | tap: road_cycling, walking
+O11806684 | East Fork Wheeler Creek Trail | routes_cycling road_cycling | no network | 5.2 km, 1 segments, 397 points | tap: road_cycling, walking
+O11806691 | East Fork Wheeler Creek Trail | routes_foot walking | no network | 5.2 km, 1 segments, 397 points | tap: road_cycling, walking
+O11806686 | Intermodal Hub Trail | routes_cycling road_cycling | no network | 1.1 km, 1 segments, 39 points | tap: road_cycling, walking
+O11806692 | Intermodal Hub Trail | routes_foot walking | no network | 1.1 km, 1 segments, 39 points | tap: road_cycling, walking
+O11806687 | 21st Street Pond Trail | routes_cycling road_cycling | no network | 1.7 km, 1 segments, 65 points | tap: road_cycling, walking
+O11806693 | 21st Street Pond Trail | routes_foot walking | no network | 1.7 km, 1 segments, 65 points | tap: road_cycling, walking
+O11842117 | Ogden Canyon Overlook Trail | routes_cycling road_cycling | no network | 4.4 km, 2 segments, 227 points | tap: road_cycling, walking
+O11842119 | Ogden Canyon Overlook Trail | routes_foot walking | no network | 4.4 km, 2 segments, 227 points | tap: road_cycling, walking
+O11842118 | Sardine Creek Trail | routes_cycling road_cycling | no network | 7.1 km, 1 segments, 460 points | tap: road_cycling, walking
+O11842120 | Sardine Creek Trail | routes_foot walking | no network | 7.1 km, 1 segments, 460 points | tap: road_cycling, walking
+O11875212 | North Skyline Trail | routes_cycling road_cycling | no network | 16.2 km, 1 segments, 862 points | tap: horse_riding, road_cycling, walking
+O11875216 | North Skyline Trail | routes_foot walking | no network | 16.2 km, 1 segments, 862 points | tap: horse_riding, road_cycling, walking
+O11875217 | North Skyline Trail | routes_other horse_riding | no network | 16.2 km, 1 segments, 862 points | tap: horse_riding, road_cycling, walking
 O11875218 | not found
-O11875213 | Lewis Peak Trail | routes_cycling road_cycling | no network | 5.3 km, 1 segments, 263 points
-O11875219 | Lewis Peak Trail | routes_foot walking | no network | 5.3 km, 1 segments, 263 points
-O11875220 | Lewis Peak Trail | routes_other horse_riding | no network | 5.3 km, 1 segments, 263 points
+O11875213 | Lewis Peak Trail | routes_cycling road_cycling | no network | 5.3 km, 1 segments, 263 points | tap: horse_riding, road_cycling, walking
+O11875219 | Lewis Peak Trail | routes_foot walking | no network | 5.3 km, 1 segments, 263 points | tap: horse_riding, road_cycling, walking
+O11875220 | Lewis Peak Trail | routes_other horse_riding | no network | 5.3 km, 1 segments, 263 points | tap: horse_riding, road_cycling, walking
 O11875221 | not found
-O11875214 | South Skyline Trail | routes_cycling road_cycling | no network | 15.2 km, 1 segments, 769 points
-O11875222 | South Skyline Trail | routes_foot walking | no network | 15.2 km, 1 segments, 769 points
-O11875223 | South Skyline Trail | routes_other horse_riding | no network | 15.2 km, 1 segments, 769 points
+O11875214 | South Skyline Trail | routes_cycling road_cycling | no network | 15.2 km, 1 segments, 769 points | tap: horse_riding, road_cycling, walking
+O11875222 | South Skyline Trail | routes_foot walking | no network | 15.2 km, 1 segments, 769 points | tap: horse_riding, road_cycling, walking
+O11875223 | South Skyline Trail | routes_other horse_riding | no network | 15.2 km, 1 segments, 769 points | tap: horse_riding, road_cycling, walking
 O11875224 | not found
-O11875215 | Skyline Trail | routes_cycling road_cycling | no network | 31.5 km, 1 segments, 1637 points
-O11875225 | Skyline Trail | routes_foot walking | no network | 31.5 km, 1 segments, 1637 points
-O11875226 | Skyline Trail | routes_other horse_riding | no network | 31.5 km, 1 segments, 1637 points
+O11875215 | Skyline Trail | routes_cycling road_cycling | no network | 31.5 km, 1 segments, 1637 points | tap: horse_riding, road_cycling, walking
+O11875225 | Skyline Trail | routes_foot walking | no network | 31.5 km, 1 segments, 1637 points | tap: horse_riding, road_cycling, walking
+O11875226 | Skyline Trail | routes_other horse_riding | no network | 31.5 km, 1 segments, 1637 points | tap: horse_riding, road_cycling, walking
 O11875227 | not found
-O11875234 | Coldwater Canyon Trail | routes_cycling road_cycling | no network | 2.2 km, 1 segments, 86 points
-O11875235 | Coldwater Canyon Trail | routes_foot walking | no network | 2.2 km, 1 segments, 86 points
-O11983879 | Kingfisher Wetland Trail | routes_cycling road_cycling | no network | 1.1 km, 1 segments, 61 points
-O11983880 | Kingfisher Wetland Trail | routes_foot walking | no network | 1.1 km, 1 segments, 61 points
-O12006402 | Buffalo Ranch Trail | routes_cycling road_cycling | no network | 7.3 km, 11 segments, 250 points
-O12006403 | Buffalo Ranch Trail | routes_foot walking | no network | 7.3 km, 11 segments, 250 points
-O12006420 | Haight Creek Trail | routes_cycling road_cycling | no network | 2.5 km, 4 segments, 137 points
-O12006421 | Haight Creek Trail | routes_foot walking | no network | 2.5 km, 4 segments, 137 points
-O12021556 | Bair Creek Trail | routes_cycling road_cycling | no network | 2.6 km, 1 segments, 123 points
-O12021557 | Bair Creek Trail | routes_foot walking | no network | 2.6 km, 1 segments, 123 points
-O12021949 | Bonneville Shoreline Trail - Cache | routes_cycling road_cycling | no network | 19.3 km, 2 segments, 431 points
-O12021950 | Bonneville Shoreline Trail - Cache | routes_foot walking | no network | 19.3 km, 2 segments, 431 points
-O12021975 | North Ogden Canyon Trail | routes_cycling road_cycling | no network | 4.0 km, 1 segments, 144 points
-O12021976 | North Ogden Canyon Trail | routes_foot walking | no network | 4.0 km, 1 segments, 144 points
-O12297145 | Kays Creek Parkway | routes_cycling road_cycling | no network | 9.4 km, 9 segments, 423 points
-O12297146 | Kays Creek Parkway | routes_foot walking | no network | 9.4 km, 9 segments, 423 points
-O12312815 | Mae's Way | routes_cycling road_cycling | no network | 2.6 km, 1 segments, 85 points
-O12312816 | Mae's Way | routes_foot walking | no network | 2.6 km, 1 segments, 85 points
-O12312928 | McGriff Canal Trail | routes_cycling road_cycling | no network | 8.2 km, 2 segments, 236 points
-O12312929 | McGriff Canal Trail | routes_foot walking | no network | 8.2 km, 2 segments, 236 points
-O12313581 | Weber Pathways Rail Trail | routes_cycling road_cycling | no network | 16.5 km, 1 segments, 55 points
-O12313582 | Weber Pathways Rail Trail | routes_foot walking | no network | 16.5 km, 1 segments, 55 points
-O12340763 | Hooper Slough Trail | routes_cycling road_cycling | no network | 6.6 km, 9 segments, 218 points
-O12340764 | Hooper Slough Trail | routes_foot walking | no network | 6.6 km, 9 segments, 218 points
-O12384367 | Bluff Trail | routes_cycling road_cycling | no network | 14.6 km, 5 segments, 326 points
-O12384368 | Bluff Trail | routes_foot walking | no network | 14.6 km, 5 segments, 326 points
-O12384424 | Syracuse Trail | routes_cycling road_cycling | no network | 4.0 km, 1 segments, 55 points
-O12384425 | Syracuse Trail | routes_foot walking | no network | 4.0 km, 1 segments, 55 points
-O12418363 | Howard Slough Trail | routes_cycling road_cycling | no network | 2.8 km, 3 segments, 121 points
-O12418364 | Howard Slough Trail | routes_foot walking | no network | 2.8 km, 3 segments, 121 points
-O12797455 | Church Loop Trail | routes_cycling road_cycling | no network | 0.9 km, 1 segments, 89 points
-O12797456 | Church Loop Trail | routes_foot walking | no network | 0.9 km, 1 segments, 89 points
-O13278640 | Traildemic | routes_foot hiking | no network | 2.5 km, 1 segments, 195 points
-O13278643 | Traildemic | routes_cycling mountain_biking | no network | 2.5 km, 1 segments, 195 points
-O16129090 | Clinton Canal Trail | routes_cycling road_cycling | no network | 4.9 km, 8 segments, 80 points
-O16129091 | Clinton Canal Trail | routes_foot walking | no network | 4.9 km, 8 segments, 80 points
-O18232311 | SR-177 Trail | routes_cycling road_cycling | no network | 32.0 km, 14 segments, 758 points
-O18232312 | SR-177 Trail | routes_foot walking | no network | 32.0 km, 14 segments, 758 points
-O18907608 | South Ogden Nature Trail | routes_cycling road_cycling | no network | 2.6 km, 4 segments, 103 points
-O18907609 | South Ogden Nature Trail | routes_foot walking | no network | 2.6 km, 4 segments, 103 points
-O19376748 | Mantua Reservoir | routes_cycling road_cycling | no network | 6.7 km, 2 segments, 141 points
-O19376749 | Mantua Reservoir | routes_foot walking | no network | 6.7 km, 2 segments, 141 points
+O11875234 | Coldwater Canyon Trail | routes_cycling road_cycling | no network | 2.2 km, 1 segments, 86 points | tap: road_cycling, walking
+O11875235 | Coldwater Canyon Trail | routes_foot walking | no network | 2.2 km, 1 segments, 86 points | tap: road_cycling, walking
+O11983879 | Kingfisher Wetland Trail | routes_cycling road_cycling | no network | 1.1 km, 1 segments, 61 points | tap: road_cycling, walking
+O11983880 | Kingfisher Wetland Trail | routes_foot walking | no network | 1.1 km, 1 segments, 61 points | tap: road_cycling, walking
+O12006402 | Buffalo Ranch Trail | routes_cycling road_cycling | no network | 7.3 km, 11 segments, 250 points | tap: road_cycling, walking
+O12006403 | Buffalo Ranch Trail | routes_foot walking | no network | 7.3 km, 11 segments, 250 points | tap: road_cycling, walking
+O12006420 | Haight Creek Trail | routes_cycling road_cycling | no network | 2.5 km, 4 segments, 137 points | tap: road_cycling, walking
+O12006421 | Haight Creek Trail | routes_foot walking | no network | 2.5 km, 4 segments, 137 points | tap: road_cycling, walking
+O12021556 | Bair Creek Trail | routes_cycling road_cycling | no network | 2.6 km, 1 segments, 123 points | tap: road_cycling, walking
+O12021557 | Bair Creek Trail | routes_foot walking | no network | 2.6 km, 1 segments, 123 points | tap: road_cycling, walking
+O12021949 | Bonneville Shoreline Trail - Cache | routes_cycling road_cycling | no network | 19.3 km, 2 segments, 431 points | tap: road_cycling, walking
+O12021950 | Bonneville Shoreline Trail - Cache | routes_foot walking | no network | 19.3 km, 2 segments, 431 points | tap: road_cycling, walking
+O12021975 | North Ogden Canyon Trail | routes_cycling road_cycling | no network | 4.0 km, 1 segments, 144 points | tap: road_cycling, walking
+O12021976 | North Ogden Canyon Trail | routes_foot walking | no network | 4.0 km, 1 segments, 144 points | tap: road_cycling, walking
+O12297145 | Kays Creek Parkway | routes_cycling road_cycling | no network | 9.4 km, 9 segments, 423 points | tap: road_cycling, walking
+O12297146 | Kays Creek Parkway | routes_foot walking | no network | 9.4 km, 9 segments, 423 points | tap: road_cycling, walking
+O12312815 | Mae's Way | routes_cycling road_cycling | no network | 2.6 km, 1 segments, 85 points | tap: road_cycling, walking
+O12312816 | Mae's Way | routes_foot walking | no network | 2.6 km, 1 segments, 85 points | tap: road_cycling, walking
+O12312928 | McGriff Canal Trail | routes_cycling road_cycling | no network | 8.2 km, 2 segments, 236 points | tap: road_cycling, walking
+O12312929 | McGriff Canal Trail | routes_foot walking | no network | 8.2 km, 2 segments, 236 points | tap: road_cycling, walking
+O12313581 | Weber Pathways Rail Trail | routes_cycling road_cycling | no network | 16.5 km, 1 segments, 55 points | tap: road_cycling, walking
+O12313582 | Weber Pathways Rail Trail | routes_foot walking | no network | 16.5 km, 1 segments, 55 points | tap: road_cycling, walking
+O12340763 | Hooper Slough Trail | routes_cycling road_cycling | no network | 6.6 km, 9 segments, 218 points | tap: road_cycling, walking
+O12340764 | Hooper Slough Trail | routes_foot walking | no network | 6.6 km, 9 segments, 218 points | tap: road_cycling, walking
+O12384367 | Bluff Trail | routes_cycling road_cycling | no network | 14.6 km, 5 segments, 326 points | tap: road_cycling, walking
+O12384368 | Bluff Trail | routes_foot walking | no network | 14.6 km, 5 segments, 326 points | tap: road_cycling, walking
+O12384424 | Syracuse Trail | routes_cycling road_cycling | no network | 4.0 km, 1 segments, 55 points | tap: road_cycling, walking
+O12384425 | Syracuse Trail | routes_foot walking | no network | 4.0 km, 1 segments, 55 points | tap: road_cycling, walking
+O12418363 | Howard Slough Trail | routes_cycling road_cycling | no network | 2.8 km, 3 segments, 121 points | tap: road_cycling, walking
+O12418364 | Howard Slough Trail | routes_foot walking | no network | 2.8 km, 3 segments, 121 points | tap: road_cycling, walking
+O12797455 | Church Loop Trail | routes_cycling road_cycling | no network | 0.9 km, 1 segments, 89 points | tap: road_cycling, walking
+O12797456 | Church Loop Trail | routes_foot walking | no network | 0.9 km, 1 segments, 89 points | tap: road_cycling, walking
+O13278640 | Traildemic | routes_foot hiking | no network | 2.5 km, 1 segments, 195 points | tap: hiking, mountain_biking
+O13278643 | Traildemic | routes_cycling mountain_biking | no network | 2.5 km, 1 segments, 195 points | tap: hiking, mountain_biking
+O16129090 | Clinton Canal Trail | routes_cycling road_cycling | no network | 4.9 km, 8 segments, 80 points | tap: road_cycling, walking
+O16129091 | Clinton Canal Trail | routes_foot walking | no network | 4.9 km, 8 segments, 80 points | tap: road_cycling, walking
+O18232311 | SR-177 Trail | routes_cycling road_cycling | no network | 32.0 km, 14 segments, 758 points | tap: road_cycling, walking
+O18232312 | SR-177 Trail | routes_foot walking | no network | 32.0 km, 14 segments, 758 points | tap: road_cycling, walking
+O18907608 | South Ogden Nature Trail | routes_cycling road_cycling | no network | 2.6 km, 4 segments, 103 points | tap: road_cycling, walking
+O18907609 | South Ogden Nature Trail | routes_foot walking | no network | 2.6 km, 4 segments, 103 points | tap: road_cycling, walking
+O19376748 | Mantua Reservoir | routes_cycling road_cycling | no network | 6.7 km, 2 segments, 141 points | tap: road_cycling, walking
+O19376749 | Mantua Reservoir | routes_foot walking | no network | 6.7 km, 2 segments, 141 points | tap: road_cycling, walking

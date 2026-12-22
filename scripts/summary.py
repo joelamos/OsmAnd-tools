@@ -40,7 +40,7 @@ for f in sorted(glob.glob(d + '/times-*/generation.txt')):
         runs[region]['ratio'].append(statistics.mean(pair['patch']) / statistics.mean(pair['base']))
 print('| Region | Runs each | Upstream | Patch | Patch / upstream, per runner | Peak memory, upstream | Peak memory, patch | File size |')
 print('| --- | ' + '---: | ' * 7)
-for region, r in sorted(((k, r) for k, r in runs.items() if k not in swap), key=lambda x: -int(x[1]['base'][0]['bytes'])):
+for region, r in sorted(((k, r) for k, r in runs.items() if k not in swap and r['base'] and r['patch']), key=lambda x: -int(x[1]['base'][0]['bytes'])):
     def col(v, k, div=1, digits=0):
         x = [float(i[k]) / div for i in r[v]]
         return '%.*f' % (digits, statistics.median(x)) + (' (%.*f–%.*f)' % (digits, min(x), digits, max(x)) if len(x) > 1 else '')

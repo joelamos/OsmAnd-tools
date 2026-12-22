@@ -1,19 +1,19 @@
 O913495 | not found
-O3393260 | Red Canyon Rim Trail | routes_foot hiking | lwn | 9.3 km, 2 segments, 191 points
-O9721663 | Whiptail | routes_cycling road_cycling | lcn | 4.2 km, 1 segments, 153 points
+O3393260 | Red Canyon Rim Trail | routes_foot hiking | lwn | 9.3 km, 2 segments, 191 points | tap: hiking
+O9721663 | Whiptail | routes_cycling road_cycling | lcn | 4.2 km, 1 segments, 153 points | tap: road_cycling
 O10657432 | not found
-O11206922 | Red Hills Parkway | routes_foot walking | lwn | 5.4 km, 1 segments, 151 points
-O11207094 | SR-18 Bike Path | routes_cycling road_cycling | lcn | 11.9 km, 1 segments, 193 points
-O11277056 | Pipeline Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 132 points
-O11277112 | Cinch Trail | routes_foot walking | lwn | 1.7 km, 1 segments, 177 points
-O11277113 | Mule Shoe Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 271 points
-O11277114 | Mule Ear Trail | routes_foot hiking | lwn | 4.8 km, 1 segments, 428 points
-O11277132 | Connector Trail | routes_foot walking | lwn | 1.9 km, 1 segments, 148 points
-O11277187 | Cutler's Twist | routes_foot hiking | lwn | 2.4 km, 1 segments, 251 points
-O11277300 | North River Trail | routes_foot walking | lwn | 2.4 km, 1 segments, 131 points
-O11277322 | Bicentennial Trail | routes_foot hiking | lwn | 2.8 km, 1 segments, 146 points
-O11277323 | Cutler Creek Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 74 points
-O11277331 | Bicentennial Middle Trail | routes_foot hiking | lwn | 1.4 km, 1 segments, 115 points
+O11206922 | Red Hills Parkway | routes_foot walking | lwn | 5.4 km, 1 segments, 151 points | tap: walking
+O11207094 | SR-18 Bike Path | routes_cycling road_cycling | lcn | 11.9 km, 1 segments, 193 points | tap: road_cycling
+O11277056 | Pipeline Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 132 points | tap: walking
+O11277112 | Cinch Trail | routes_foot walking | lwn | 1.7 km, 1 segments, 177 points | tap: walking
+O11277113 | Mule Shoe Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 271 points | tap: hiking
+O11277114 | Mule Ear Trail | routes_foot hiking | lwn | 4.8 km, 1 segments, 428 points | tap: hiking
+O11277132 | Connector Trail | routes_foot walking | lwn | 1.9 km, 1 segments, 148 points | tap: walking
+O11277187 | Cutler's Twist | routes_foot hiking | lwn | 2.4 km, 1 segments, 251 points | tap: hiking
+O11277300 | North River Trail | routes_foot walking | lwn | 2.4 km, 1 segments, 131 points | tap: walking
+O11277322 | Bicentennial Trail | routes_foot hiking | lwn | 2.8 km, 1 segments, 146 points | tap: hiking
+O11277323 | Cutler Creek Trail | routes_foot walking | lwn | 1.4 km, 1 segments, 74 points | tap: walking
+O11277331 | Bicentennial Middle Trail | routes_foot hiking | lwn | 1.4 km, 1 segments, 115 points | tap: hiking
 O11545878 | not found
 O11553279 | not found
 O11643841 | not found

@@ -1,12 +1,12 @@
-runner 1: Neoverse-V3, 4 cores, 15941 MB, heap 10g
-1 base New-hampshire.obf seconds=311.8 rss_mb=8566 heap_mb=5034 bytes=139799710 swap_mb=0
-2 patch New-hampshire.obf seconds=307.8 rss_mb=7474 heap_mb=4221 bytes=139900925 swap_mb=0
-3 patch New-hampshire.obf seconds=305.2 rss_mb=8001 heap_mb=4549 bytes=139900925 swap_mb=0
-4 base New-hampshire.obf seconds=308.3 rss_mb=8669 heap_mb=5620 bytes=139799710 swap_mb=0
-runner 2: Neoverse-V3, 4 cores, 15941 MB, heap 10g
-1 patch New-hampshire.obf seconds=306.4 rss_mb=8142 heap_mb=5028 bytes=139900925 swap_mb=0
-2 base New-hampshire.obf seconds=304.2 rss_mb=7752 heap_mb=5198 bytes=139799710 swap_mb=0
-3 base New-hampshire.obf seconds=305.3 rss_mb=7034 heap_mb=3971 bytes=139799710 swap_mb=0
-4 patch New-hampshire.obf seconds=303.1 rss_mb=7048 heap_mb=3960 bytes=139900925 swap_mb=0
-runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 10g
-1 separate New-hampshire.obf seconds=420.5 rss_mb=7985 heap_mb=5077 bytes=139902916 swap_mb=0
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base New-hampshire.obf seconds=422.3 rss_mb=7798 heap_mb=4864 bytes=139799710 swap_mb=0
+2 patch New-hampshire.obf seconds=419.1 rss_mb=8289 heap_mb=5245 bytes=139902811 swap_mb=0
+3 patch New-hampshire.obf seconds=420.2 rss_mb=7189 heap_mb=4482 bytes=139902811 swap_mb=0
+4 base New-hampshire.obf seconds=419.0 rss_mb=7936 heap_mb=4636 bytes=139799710 swap_mb=0
+runner 2: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch New-hampshire.obf seconds=434.2 rss_mb=7743 heap_mb=4856 bytes=139902811 swap_mb=0
+2 base New-hampshire.obf seconds=428.9 rss_mb=6484 heap_mb=3733 bytes=139799710 swap_mb=0
+3 base New-hampshire.obf seconds=429.3 rss_mb=7565 heap_mb=4551 bytes=139799710 swap_mb=0
+4 patch New-hampshire.obf seconds=428.3 rss_mb=8705 heap_mb=5471 bytes=139902811 swap_mb=0
+runner 3: Neoverse-V3, 4 cores, 15941 MB, heap 10g
+1 separate New-hampshire.obf seconds=318.7 rss_mb=7057 heap_mb=3967 bytes=139902916 swap_mb=0

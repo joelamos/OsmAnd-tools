@@ -1,0 +1,4 @@
+runner 1: Neoverse-V3, 4 cores, 15941 MB, heap 10g
+1 patch Unterfranken.obf seconds=495.3 rss_mb=10826 heap_mb=7012 bytes=234098248 swap_mb=0
+2 base Unterfranken.obf seconds=500.3 rss_mb=10835 heap_mb=7115 bytes=234080537 swap_mb=0
+3 separate Unterfranken.obf seconds=493.6 rss_mb=8122 heap_mb=4922 bytes=234098215 swap_mb=0

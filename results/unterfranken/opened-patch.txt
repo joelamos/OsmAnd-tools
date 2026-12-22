@@ -1,0 +1,4 @@
+O285671 | Crosslaufstrecke TV Goldbach | routes_foot hiking | no network | 10.0 km, 1 segments, 243 points | tap: hiking, road_running
+O0285671 | Crosslaufstrecke TV Goldbach | routes_foot road_running | no network | 10.0 km, 1 segments, 243 points | tap: hiking, road_running
+O17882023 | Hösbacher Kreuzweg | routes_foot hiking | lwn | 1.3 km, 1 segments, 34 points | tap: hiking
+O17882024 | Kreuzweg Haibach | routes_foot hiking | no network | 0.5 km, 1 segments, 17 points | tap: hiking

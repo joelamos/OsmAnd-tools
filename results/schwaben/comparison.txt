@@ -1,0 +1,66 @@
+== Upstream and patch, same extract
+map objects: 3592600, 3592612
+poi objects: 324050, 324052
+road objects: 650576, 650576
+only in first (-) or second (+): {+map=18, +poi=2, +road=1, -map=6, -road=1}
+address bytes equal: true AddressRegion 28086618 b834af904de2f2dd
+transport bytes equal: true TransportIndex 5219939 52b67c7bbf29a81c
+{'-map node': 3, '-map way': 3, '-road way': 1, '+map node': 9, '+map way': 3, '+map route': 6, '+poi route': 2, '+road way': 1}
+ways and nodes with a changed object: 5 | objects without a counterpart of the same geometry: 6
+    12 map +bicycle_name=*
+     3 map -bicycle_name=*
+    12 map +bicycle_osmc_text=*
+     3 map -bicycle_osmc_text=*
+     9 map +bicycle_osmc_textcolor=*
+    12 map +hiking_route_name=*
+     3 map -hiking_route_name=*
+     3 map +information=*
+     9 map +main:route_bicycle=*
+     9 map +main:route_hiking=*
+     6 map +name=*
+     9 map +osmc_background=*
+     9 map +osmc_stub_name=*
+     9 map +route_bicycle_1=*
+     9 map +route_bicycle_1_name=*
+     9 map +route_bicycle_1_osmc_background=*
+     9 map +route_bicycle_1_osmc_stub_name=*
+     9 map +route_bicycle_1_osmc_text=*
+     9 map +route_bicycle_1_osmc_textcolor=*
+     3 map +route_bicycle_3=*
+     3 map +route_bicycle_3_name=*
+     3 map +route_bicycle_3_osmc_background=*
+     3 map +route_bicycle_3_osmc_stub_name=*
+     3 map +route_bicycle_3_osmc_text=*
+     3 map +route_bicycle_3_osmc_textcolor=*
+     9 map +route_hiking_1=*
+     9 map +route_hiking_1_name=*
+     3 map +route_hiking_2=*
+     3 map +route_hiking_2_name=*
+     1 road +route_bicycle_3=*
+     1 road +route_bicycle_3_name=*
+     1 road +route_bicycle_3_osmc_background=*
+     1 road +route_bicycle_3_osmc_stub_name=*
+     1 road +route_bicycle_3_osmc_text=*
+     1 road +route_bicycle_3_osmc_textcolor=*
+     1 road +route_bicycle_3_relation_id=*
+     1 road +route_hiking_2=*
+     1 road +route_hiking_2_name=*
+     1 road +route_hiking_2_relation_id=*
+     1 road +route_hiking_2_roundtrip=*
+low-zoom lines divided in another way, of the same kind in the same places: 0
+POIs with another street: 0
+NOT EXPLAINED: 0
+
+== Patch, extract with lists and extract with separate relations
+map objects: 3592612, 3592612
+poi objects: 324052, 324052
+road objects: 650576, 650576
+only in first (-) or second (+): {}
+address bytes equal: true AddressRegion 28086618 b834af904de2f2dd
+transport bytes equal: true TransportIndex 5219939 52b67c7bbf29a81c
+
+== Routes opened with TravelObfGpxBuilder
+base: 1 of 1 relations with lists not found, 0 routes opened
+patch: 0 of 1 relations with lists not found, 2 routes opened
+patch and separate: same routes, networks and lengths
+Exit status: 0

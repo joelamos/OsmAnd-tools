@@ -1,0 +1,2733 @@
+[
+ {
+  "id": 272055,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Macomb Orchard Trail",
+  "ways": [
+   24952456,
+   24952494,
+   30195304,
+   54223131,
+   64143421,
+   64143425,
+   64143426,
+   64143429,
+   64143436,
+   172032242,
+   172032252,
+   203830833,
+   203830834,
+   203831748,
+   203831749,
+   203832181,
+   203832182,
+   203832183,
+   203832184,
+   478096815,
+   975774484,
+   975774485,
+   1071083184,
+   1071083185,
+   1071083186,
+   1071083187,
+   1071083188,
+   1071083189,
+   1071083190,
+   1071083191,
+   1071083192,
+   1228694280,
+   1228694281,
+   1228694283,
+   1228694324,
+   1228694325,
+   1228694326,
+   1228694327,
+   1347123135,
+   1347123136
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    272055
+   ],
+   [
+    "hiking",
+    "lwn",
+    272056
+   ]
+  ]
+ },
+ {
+  "id": 272077,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Polly Ann Trail",
+  "ways": [
+   8692237,
+   93953135,
+   93953141,
+   93953155,
+   93953159,
+   204409371,
+   204409372,
+   246745061,
+   405683841,
+   405683843,
+   405683846,
+   405683847,
+   405684797,
+   405684798,
+   1093988530,
+   1093991762,
+   1093991763,
+   1093991769,
+   1093991770,
+   1093991771,
+   1093991772,
+   1093991773,
+   1093991774,
+   1163134232,
+   1365890495,
+   1371183310,
+   1371183311,
+   1371183322,
+   1371183323,
+   1371237436,
+   1371237437,
+   1393425981,
+   1393425983,
+   1434513316,
+   1445852967,
+   1445852968,
+   1493446698,
+   1493446699,
+   1574201992,
+   1574201993
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    272077
+   ],
+   [
+    "hiking",
+    "lwn",
+    272078
+   ]
+  ]
+ },
+ {
+  "id": 272097,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Paint Creek Trail",
+  "ways": [
+   8694541,
+   44483697,
+   44486131,
+   44486132,
+   55204966,
+   55204999,
+   55205030,
+   55205041,
+   61240486,
+   61240498,
+   61240517,
+   61240556,
+   61240566,
+   61240586,
+   107920705,
+   107920739,
+   400819061,
+   456866267,
+   456866268,
+   456866269,
+   456866270,
+   809846695,
+   809846696,
+   809846701,
+   809846702,
+   817899013,
+   1014055725,
+   1014055726,
+   1069676491,
+   1069676492,
+   1173135482,
+   1259768686,
+   1393425984,
+   1531276625,
+   1531276626,
+   1531531073,
+   1531531098,
+   1531531100,
+   1531531101,
+   1531531102,
+   1531533977,
+   1531534543,
+   1531534544,
+   1531534545,
+   1531534546
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    272097
+   ],
+   [
+    "hiking",
+    "lwn",
+    272098
+   ]
+  ]
+ },
+ {
+  "id": 272100,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Clinton River Trail",
+  "ways": [
+   8670253,
+   8680540,
+   8688520,
+   8694252,
+   8699302,
+   8707999,
+   40819343,
+   40819345,
+   40820571,
+   44816366,
+   44816373,
+   53435736,
+   53435817,
+   53435894,
+   54223055,
+   116391432,
+   116391489,
+   145835669,
+   170829935,
+   203832355,
+   203832829,
+   203832830,
+   245358865,
+   278419403,
+   373712983,
+   495812678,
+   514833221,
+   514833222,
+   550527845,
+   557510910,
+   591677852,
+   591677853,
+   604773800,
+   604773802,
+   604773803,
+   604773804,
+   699762541,
+   699762542,
+   699762543,
+   699762544,
+   745153977,
+   745153978,
+   745153979,
+   745153980,
+   745153984,
+   745153985,
+   745153999,
+   745154004,
+   745154005,
+   745154007,
+   745154008,
+   745154009,
+   745154011,
+   776351128,
+   880889776,
+   883641919,
+   883641920,
+   926239772,
+   926243404,
+   926243405,
+   936458291,
+   936458292,
+   936515046,
+   936744870,
+   936763729,
+   936780920,
+   936780921,
+   936780922,
+   936790239,
+   1075907097,
+   1075907101,
+   1075907132,
+   1078343770,
+   1093206742,
+   1093206743,
+   1093274019,
+   1093274020,
+   1126417993,
+   1182618584,
+   1182618585,
+   1226975728,
+   1226975729,
+   1226976442,
+   1226976443,
+   1241972374,
+   1241972375,
+   1266625635,
+   1292986330,
+   1301835241,
+   1302282349,
+   1319254628,
+   1319257488,
+   1319261964,
+   1337202732,
+   1337202733,
+   1356988387,
+   1356988394,
+   1393425985,
+   1447287622,
+   1462094664,
+   1462098346,
+   1462098347,
+   1462098350,
+   1462098351,
+   1465728132,
+   1465728133,
+   1465728138,
+   1465728139,
+   1465728143,
+   1465728144,
+   1465728149,
+   1465728150,
+   1465728151,
+   1465728152,
+   1465728153,
+   1465728154,
+   1465728155,
+   1465728156,
+   1465728184,
+   1465728185,
+   1465728797,
+   1465728798,
+   1466070180,
+   1466070181,
+   1493158633,
+   1511033586,
+   1530222396,
+   1530222397,
+   1530222398,
+   1530222399,
+   1555339995,
+   1555339996,
+   1555339999,
+   1555340001,
+   1555340002,
+   1555340004,
+   1555340007,
+   1555340008,
+   1555340009,
+   1555340010,
+   1555340011,
+   1562594076,
+   1562594078,
+   1562989519,
+   1562989523,
+   1562989524,
+   1567309273
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    272100
+   ],
+   [
+    "hiking",
+    "lwn",
+    272101
+   ]
+  ]
+ },
+ {
+  "id": 7114492,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Rochester River Walk",
+  "ways": [
+   44483686,
+   44483688,
+   44483692,
+   44483705,
+   1531276639,
+   1531276640,
+   1531524064,
+   1531524065,
+   1531524067,
+   1531524068,
+   1531533978
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    7114492
+   ],
+   [
+    "hiking",
+    "lwn",
+    7114493
+   ]
+  ]
+ },
+ {
+  "id": 12290079,
+  "route": "foot;running;bicycle",
+  "network": "lwn",
+  "name": "Mackinac Island Inner Loop",
+  "ways": [
+   17874594,
+   17874599,
+   17876420,
+   17876814,
+   216966456,
+   1307157127
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    12290079
+   ],
+   [
+    "foot",
+    "lwn",
+    12290080
+   ],
+   [
+    "running",
+    null,
+    12290081
+   ]
+  ]
+ },
+ {
+  "id": 15687950,
+  "route": "hiking;ski",
+  "network": null,
+  "name": "Great Sand Bay Loop",
+  "ways": [
+   1156831581
+  ],
+  "nodes": {
+   "4213647147": [
+    47.4460923,
+    -88.2152686
+   ],
+   "10757787197": [
+    47.4456372,
+    -88.2151586
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15687950
+   ],
+   [
+    "ski",
+    null,
+    15687955
+   ]
+  ]
+ },
+ {
+  "id": 15687951,
+  "route": "hiking;ski",
+  "network": null,
+  "name": "Clark's Sand Bay Trail",
+  "ways": [
+   1156831580
+  ],
+  "nodes": {
+   "10757787637": [
+    47.4470028,
+    -88.2091379
+   ],
+   "10757787686": [
+    47.4522146,
+    -88.1892968
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15687951
+   ],
+   [
+    "ski",
+    null,
+    15687956
+   ]
+  ]
+ },
+ {
+  "id": 15687952,
+  "route": "hiking;ski",
+  "network": null,
+  "name": "Dorothy & Fritz Carlton Loop",
+  "ways": [
+   1156831584
+  ],
+  "nodes": {
+   "10757787686": [
+    47.4522146,
+    -88.1892968
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15687952
+   ],
+   [
+    "ski",
+    null,
+    15687957
+   ]
+  ]
+ },
+ {
+  "id": 15687953,
+  "route": "hiking;ski",
+  "network": null,
+  "name": "Shadow's Shortcut",
+  "ways": [
+   1156831583
+  ],
+  "nodes": {
+   "10757787701": [
+    47.4490556,
+    -88.1863945
+   ],
+   "10757787738": [
+    47.451398,
+    -88.1792718
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15687953
+   ],
+   [
+    "ski",
+    null,
+    15687958
+   ]
+  ]
+ },
+ {
+  "id": 15687954,
+  "route": "hiking;ski",
+  "network": null,
+  "name": "Wellhead Loop",
+  "ways": [
+   1156831586,
+   1158307021,
+   1163492887,
+   1163492889,
+   1163492890,
+   1444076724
+  ],
+  "nodes": {
+   "10757787786": [
+    47.4503452,
+    -88.1766489
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15687954
+   ],
+   [
+    "ski",
+    null,
+    15687959
+   ]
+  ]
+ },
+ {
+  "id": 15754605,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Seneca Lake Trail",
+  "ways": [
+   1164751891,
+   1164751894
+  ],
+  "nodes": {
+   "10832853045": [
+    47.3160825,
+    -88.376116
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15754605
+   ],
+   [
+    "mtb",
+    null,
+    15754606
+   ]
+  ]
+ },
+ {
+  "id": 15800635,
+  "route": "hiking;ski",
+  "network": null,
+  "name": "Dorothy & Fritz Carlton Loop (Excursion)",
+  "ways": [
+   1156831585
+  ],
+  "nodes": {
+   "10757787738": [
+    47.451398,
+    -88.1792718
+   ],
+   "184803833": [
+    47.4516484,
+    -88.1742785
+   ]
+  },
+  "separate": [
+   [
+    "hiking",
+    null,
+    15800635
+   ],
+   [
+    "ski",
+    null,
+    15800636
+   ]
+  ]
+ },
+ {
+  "id": 18101544,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Clinton River Trail Detour Route",
+  "ways": [
+   700932998,
+   700932999,
+   700933000,
+   1093274842,
+   1301834032,
+   1319257491,
+   1319257493,
+   1447606264,
+   1530474535,
+   1530474536,
+   1530474537,
+   1530474538,
+   1530474539,
+   1530474540,
+   1530474562,
+   1530474563,
+   1530474564,
+   1530474565,
+   1530722690,
+   1530722691,
+   1530722692,
+   1530722693
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    18101544
+   ],
+   [
+    "hiking",
+    "lwn",
+    18101545
+   ]
+  ]
+ },
+ {
+  "id": 18101581,
+  "route": "hiking;bicycle",
+  "network": "lwn",
+  "name": "Clinton River Trail Rustic Detour",
+  "ways": [
+   8686687,
+   30196105,
+   30196106,
+   54223050,
+   54223054,
+   54223078,
+   54223084,
+   185566462,
+   185566467,
+   187652300,
+   742340349,
+   742341350,
+   810507494,
+   1217663150,
+   1217663176,
+   1245707628,
+   1245707629,
+   1319258961,
+   1319258962,
+   1319258963,
+   1425289667,
+   1425291742
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    18101581
+   ],
+   [
+    "hiking",
+    "lwn",
+    18101582
+   ]
+  ]
+ },
+ {
+  "id": 19730368,
+  "route": "foot;bicycle",
+  "network": null,
+  "name": "Blue Star Trail",
+  "ways": [
+   580987219,
+   1383341503,
+   1383341504,
+   1383341505,
+   1383341506
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    19730368
+   ],
+   [
+    "foot",
+    null,
+    19730369
+   ]
+  ]
+ },
+ {
+  "id": 19756572,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Iron Ring",
+  "ways": [
+   1234483629
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756572
+   ],
+   [
+    "mtb",
+    null,
+    19756611
+   ]
+  ]
+ },
+ {
+  "id": 19756573,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Grill House",
+  "ways": [
+   556614162
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756573
+   ],
+   [
+    "mtb",
+    null,
+    19756612
+   ]
+  ]
+ },
+ {
+  "id": 19756574,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Tombstone",
+  "ways": [
+   1234483630
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756574
+   ],
+   [
+    "mtb",
+    null,
+    19756613
+   ]
+  ]
+ },
+ {
+  "id": 19756575,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Iron Ring",
+  "ways": [
+   1233864778,
+   1592927493
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756575
+   ],
+   [
+    "mtb",
+    null,
+    19756614
+   ]
+  ]
+ },
+ {
+  "id": 19756576,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Vista (Singletrack)",
+  "ways": [
+   1343532238,
+   1444079392
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756576
+   ],
+   [
+    "mtb",
+    null,
+    19756615
+   ]
+  ]
+ },
+ {
+  "id": 19756577,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Skyway",
+  "ways": [
+   1234482951
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756577
+   ],
+   [
+    "mtb",
+    null,
+    19756616
+   ]
+  ]
+ },
+ {
+  "id": 19756578,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Sorta Sucky Up",
+  "ways": [
+   1288443602
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756578
+   ],
+   [
+    "mtb",
+    null,
+    19756617
+   ]
+  ]
+ },
+ {
+  "id": 19756579,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Brooks Gorge",
+  "ways": [
+   556616248,
+   1235656462,
+   1235656472
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756579
+   ],
+   [
+    "mtb",
+    null,
+    19756618
+   ]
+  ]
+ },
+ {
+  "id": 19756580,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Uncle Schmunk",
+  "ways": [
+   1288459733
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756580
+   ],
+   [
+    "mtb",
+    null,
+    19756619
+   ]
+  ]
+ },
+ {
+  "id": 19756581,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "High Point Pass",
+  "ways": [
+   1349840628
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756581
+   ],
+   [
+    "mtb",
+    null,
+    19756620
+   ]
+  ]
+ },
+ {
+  "id": 19756582,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "High Point Pass (Summer Route)",
+  "ways": [
+   1288442465
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756582
+   ],
+   [
+    "mtb",
+    null,
+    19756621
+   ]
+  ]
+ },
+ {
+  "id": 19756583,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Sasquatch Connector",
+  "ways": [
+   1236457509
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756583
+   ],
+   [
+    "mtb",
+    null,
+    19756622
+   ]
+  ]
+ },
+ {
+  "id": 19756584,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Trillium",
+  "ways": [
+   1235656461
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756584
+   ],
+   [
+    "mtb",
+    null,
+    19756623
+   ]
+  ]
+ },
+ {
+  "id": 19756585,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Aunt Flo",
+  "ways": [
+   224039232
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756585
+   ],
+   [
+    "mtb",
+    null,
+    19756624
+   ]
+  ]
+ },
+ {
+  "id": 19756586,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Grassy Lane",
+  "ways": [
+   224035576,
+   1343813154
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756586
+   ],
+   [
+    "mtb",
+    null,
+    19756625
+   ]
+  ]
+ },
+ {
+  "id": 19756587,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Long Bridge",
+  "ways": [
+   224035964,
+   224037032,
+   1236653761,
+   1236653762,
+   1343532235
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756587
+   ],
+   [
+    "mtb",
+    null,
+    19756626
+   ]
+  ]
+ },
+ {
+  "id": 19756588,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Beaver Bypass",
+  "ways": [
+   556614647,
+   1451178780,
+   1451178781
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756588
+   ],
+   [
+    "mtb",
+    null,
+    19756627
+   ]
+  ]
+ },
+ {
+  "id": 19756589,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Spring Creek (Summer Route)",
+  "ways": [
+   1443595866,
+   1443595867
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756589
+   ],
+   [
+    "mtb",
+    null,
+    19756628
+   ]
+  ]
+ },
+ {
+  "id": 19756590,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Villi Maki",
+  "ways": [
+   556616994,
+   1236457510,
+   1236457511
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756590
+   ],
+   [
+    "mtb",
+    null,
+    19756629
+   ]
+  ]
+ },
+ {
+  "id": 19756591,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Maki Loop",
+  "ways": [
+   1288155309,
+   1288385320
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756591
+   ],
+   [
+    "mtb",
+    null,
+    19756630
+   ]
+  ]
+ },
+ {
+  "id": 19756592,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Maki",
+  "ways": [
+   1288385321,
+   1451178782,
+   1451178783
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756592
+   ],
+   [
+    "mtb",
+    null,
+    19756631
+   ]
+  ]
+ },
+ {
+  "id": 19756593,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Jimmy Dean",
+  "ways": [
+   1236742000
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756593
+   ],
+   [
+    "mtb",
+    null,
+    19756632
+   ]
+  ]
+ },
+ {
+  "id": 19756594,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "High Point",
+  "ways": [
+   1236457505,
+   1236457507,
+   1443781145
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756594
+   ],
+   [
+    "mtb",
+    null,
+    19756633
+   ]
+  ]
+ },
+ {
+  "id": 19756595,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "North Basswood",
+  "ways": [
+   1549188216
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756595
+   ],
+   [
+    "mtb",
+    null,
+    19756634
+   ]
+  ]
+ },
+ {
+  "id": 19756596,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Basswood Ridge",
+  "ways": [
+   1288385322
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756596
+   ],
+   [
+    "mtb",
+    null,
+    19756635
+   ]
+  ]
+ },
+ {
+  "id": 19756597,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "South Basswood",
+  "ways": [
+   556616259
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756597
+   ],
+   [
+    "mtb",
+    null,
+    19756636
+   ]
+  ]
+ },
+ {
+  "id": 19756598,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Basswood Highlands",
+  "ways": [
+   1236457512
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756598
+   ],
+   [
+    "mtb",
+    null,
+    19756637
+   ]
+  ]
+ },
+ {
+  "id": 19756599,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Basswood Bottoms",
+  "ways": [
+   556616996
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756599
+   ],
+   [
+    "mtb",
+    null,
+    19756638
+   ]
+  ]
+ },
+ {
+  "id": 19756600,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Leiblein Lane",
+  "ways": [
+   1236457513
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756600
+   ],
+   [
+    "mtb",
+    null,
+    19756639
+   ]
+  ]
+ },
+ {
+  "id": 19756601,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Great Oaks (Not Gnarly)",
+  "ways": [
+   556616254,
+   1443781144
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756601
+   ],
+   [
+    "mtb",
+    null,
+    19756640
+   ]
+  ]
+ },
+ {
+  "id": 19756602,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Pow Pow Connector",
+  "ways": [
+   1288385324
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756602
+   ],
+   [
+    "mtb",
+    null,
+    19756641
+   ]
+  ]
+ },
+ {
+  "id": 19756603,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Lower Pow Pow",
+  "ways": [
+   556616251,
+   1524018656,
+   1524018657
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756603
+   ],
+   [
+    "mtb",
+    null,
+    19756642
+   ]
+  ]
+ },
+ {
+  "id": 19756604,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Twisted Tree",
+  "ways": [
+   556616255
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756604
+   ],
+   [
+    "mtb",
+    null,
+    19756643
+   ]
+  ]
+ },
+ {
+  "id": 19756605,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Field of Dreams",
+  "ways": [
+   1443595871
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756605
+   ],
+   [
+    "mtb",
+    null,
+    19756644
+   ]
+  ]
+ },
+ {
+  "id": 19756606,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Finni Creek",
+  "ways": [
+   1236744840,
+   1349713997,
+   1484175539,
+   1484175540
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756606
+   ],
+   [
+    "mtb",
+    null,
+    19756645
+   ]
+  ]
+ },
+ {
+  "id": 19756607,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Lake Annie",
+  "ways": [
+   1236744839,
+   1547924488
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756607
+   ],
+   [
+    "mtb",
+    null,
+    19756646
+   ]
+  ]
+ },
+ {
+  "id": 19756608,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Upper Pow Pow",
+  "ways": [
+   556616250,
+   1484175545,
+   1484175546
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756608
+   ],
+   [
+    "mtb",
+    null,
+    19756647
+   ]
+  ]
+ },
+ {
+  "id": 19756609,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Oaks Crosscut",
+  "ways": [
+   1236744836,
+   1484175543,
+   1484175544
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756609
+   ],
+   [
+    "mtb",
+    null,
+    19756648
+   ]
+  ]
+ },
+ {
+  "id": 19756610,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Great Oaks",
+  "ways": [
+   556616253,
+   1236744837,
+   1236744838,
+   1444860117,
+   1444860118
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756610
+   ],
+   [
+    "mtb",
+    null,
+    19756649
+   ]
+  ]
+ },
+ {
+  "id": 19756678,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Sucky Up",
+  "ways": [
+   1235656463
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756678
+   ],
+   [
+    "mtb",
+    null,
+    19756679
+   ]
+  ]
+ },
+ {
+  "id": 19756701,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Swedetown Ridge",
+  "ways": [
+   556614173
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19756701
+   ],
+   [
+    "mtb",
+    null,
+    19756702
+   ]
+  ]
+ },
+ {
+  "id": 19773779,
+  "route": "bicycle;mtb",
+  "network": null,
+  "name": "Strider Loop",
+  "ways": [
+   1446232835
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    19773779
+   ],
+   [
+    "mtb",
+    null,
+    19773783
+   ]
+  ]
+ },
+ {
+  "id": 19796436,
+  "route": "fitness_trail;bicycle;hiking",
+  "network": null,
+  "name": "Chassell Fitness Trail",
+  "ways": [
+   1444630258,
+   1444630259,
+   1444630260,
+   1444630263,
+   1531532212,
+   1531532213
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    19796436
+   ],
+   [
+    "fitness_trail",
+    null,
+    19796437
+   ],
+   [
+    "hiking",
+    null,
+    19796438
+   ]
+  ]
+ },
+ {
+  "id": 19853350,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Creekside Connector",
+  "ways": [
+   1288369885,
+   1451178779
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853350
+   ],
+   [
+    "hiking",
+    null,
+    19853355
+   ]
+  ]
+ },
+ {
+  "id": 19853351,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Upper Creekside",
+  "ways": [
+   224037082
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853351
+   ],
+   [
+    "hiking",
+    null,
+    19853356
+   ]
+  ]
+ },
+ {
+  "id": 19853352,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Brooks Gorge Bypass",
+  "ways": [
+   1288155317,
+   1540063826,
+   1540063832
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853352
+   ],
+   [
+    "hiking",
+    null,
+    19853357
+   ]
+  ]
+ },
+ {
+  "id": 19853353,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Lookout",
+  "ways": [
+   1288442471
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853353
+   ],
+   [
+    "hiking",
+    null,
+    19853358
+   ]
+  ]
+ },
+ {
+  "id": 19853354,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Thoroughfare",
+  "ways": [
+   1236457514,
+   1349713998,
+   1349713999
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853354
+   ],
+   [
+    "hiking",
+    null,
+    19853359
+   ]
+  ]
+ },
+ {
+  "id": 19853552,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "St. Urho's Loop",
+  "ways": [
+   1288369881,
+   1288403352,
+   1590884806
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853552
+   ],
+   [
+    "hiking",
+    null,
+    19853557
+   ]
+  ]
+ },
+ {
+  "id": 19853553,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Tomasi Loop",
+  "ways": [
+   1288397628,
+   1443606619
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853553
+   ],
+   [
+    "hiking",
+    null,
+    19853560
+   ]
+  ]
+ },
+ {
+  "id": 19853554,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Tomasi Loop",
+  "ways": [
+   1198657149
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853554
+   ],
+   [
+    "hiking",
+    null,
+    19853561
+   ]
+  ]
+ },
+ {
+  "id": 19853555,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Quincy",
+  "ways": [
+   1288403353,
+   1288442462,
+   1489816863,
+   1489816864
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853555
+   ],
+   [
+    "hiking",
+    null,
+    19853562
+   ]
+  ]
+ },
+ {
+  "id": 19853556,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Sisu Hill",
+  "ways": [
+   1235647765,
+   1540819429
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853556
+   ],
+   [
+    "hiking",
+    null,
+    19853563
+   ]
+  ]
+ },
+ {
+  "id": 19853558,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Pine Loop Connector",
+  "ways": [
+   556614157,
+   1235647767,
+   1235647768
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853558
+   ],
+   [
+    "hiking",
+    null,
+    19853564
+   ]
+  ]
+ },
+ {
+  "id": 19853559,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Pine Loop",
+  "ways": [
+   556614156
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853559
+   ],
+   [
+    "hiking",
+    null,
+    19853565
+   ]
+  ]
+ },
+ {
+  "id": 19853689,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Ruby Marsh",
+  "ways": [
+   1288397622
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853689
+   ],
+   [
+    "hiking",
+    null,
+    19853692
+   ]
+  ]
+ },
+ {
+  "id": 19853690,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Spring Creek",
+  "ways": [
+   224035974,
+   1349713995,
+   1443595864,
+   1451720454,
+   1451720455
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853690
+   ],
+   [
+    "hiking",
+    null,
+    19853693
+   ]
+  ]
+ },
+ {
+  "id": 19853691,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Outback",
+  "ways": [
+   1288155321
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853691
+   ],
+   [
+    "hiking",
+    null,
+    19853694
+   ]
+  ]
+ },
+ {
+  "id": 19853764,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Two Bridge Bypass",
+  "ways": [
+   556614160
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19853764
+   ],
+   [
+    "mtb",
+    null,
+    19853770
+   ]
+  ]
+ },
+ {
+  "id": 19853765,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Sidewinder",
+  "ways": [
+   556614161
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853765
+   ],
+   [
+    "hiking",
+    null,
+    19853771
+   ]
+  ]
+ },
+ {
+  "id": 19853766,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Dam Hill",
+  "ways": [
+   1288155333
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853766
+   ],
+   [
+    "hiking",
+    null,
+    19853772
+   ]
+  ]
+ },
+ {
+  "id": 19853767,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Vista",
+  "ways": [
+   556614169
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853767
+   ],
+   [
+    "hiking",
+    null,
+    19853773
+   ]
+  ]
+ },
+ {
+  "id": 19853768,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Meadow",
+  "ways": [
+   1343669099,
+   1343805587,
+   1343805588,
+   1451720456,
+   1451725456
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853768
+   ],
+   [
+    "hiking",
+    null,
+    19853774
+   ]
+  ]
+ },
+ {
+  "id": 19853769,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Creekside",
+  "ways": [
+   1235647766,
+   1288397624,
+   1450978621,
+   1450978622,
+   1450978623,
+   1450978624,
+   1450978626,
+   1546015292
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853769
+   ],
+   [
+    "hiking",
+    null,
+    19853775
+   ]
+  ]
+ },
+ {
+  "id": 19853850,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Jim & Doug's",
+  "ways": [
+   556614155
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19853850
+   ],
+   [
+    "mtb",
+    null,
+    19853853
+   ]
+  ]
+ },
+ {
+  "id": 19853851,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Bliss",
+  "ways": [
+   1288155319
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853851
+   ],
+   [
+    "hiking",
+    null,
+    19853854
+   ]
+  ]
+ },
+ {
+  "id": 19853852,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Sunset",
+  "ways": [
+   222027366,
+   1343532239,
+   1343532240
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853852
+   ],
+   [
+    "hiking",
+    null,
+    19853855
+   ]
+  ]
+ },
+ {
+  "id": 19853869,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Meadow-Creekside Connector",
+  "ways": [
+   1288397626
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19853869
+   ],
+   [
+    "hiking",
+    null,
+    19853870
+   ]
+  ]
+ },
+ {
+  "id": 19853996,
+  "route": "bicycle;hiking",
+  "network": null,
+  "name": "Swedetown Summer Trails - Easy Two Tracks",
+  "ways": [
+   17797757,
+   17800163,
+   1260641797,
+   1260641824,
+   1260641825,
+   1260641827,
+   1260641829,
+   1260641830,
+   1260641831,
+   1260641835,
+   1260641838,
+   1260641840,
+   1260641841,
+   1260641843,
+   1260641848,
+   1260641849,
+   1288043952,
+   1288043957,
+   1288043967,
+   1451758711,
+   1451758712,
+   1540316412
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    19853996
+   ],
+   [
+    "hiking",
+    null,
+    19853997
+   ]
+  ]
+ },
+ {
+  "id": 19854010,
+  "route": "mtb;hiking",
+  "network": null,
+  "name": "Swedetown Summer Trails - Singletrack",
+  "ways": [
+   226004907,
+   1260641852,
+   1288043954,
+   1288043959,
+   1288043964,
+   1288043966,
+   1288047883,
+   1288047885,
+   1288047887,
+   1288052497,
+   1288064950,
+   1288069667,
+   1288073954,
+   1288081657,
+   1288081658,
+   1288090496,
+   1288098353,
+   1288119176,
+   1288133883,
+   1288146340,
+   1443767795,
+   1443767796,
+   1444076506,
+   1451766229,
+   1451766230,
+   1451766817,
+   1451766819,
+   1451766820,
+   1540316415
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19854010
+   ],
+   [
+    "mtb",
+    null,
+    19854011
+   ]
+  ]
+ },
+ {
+  "id": 19854814,
+  "route": "mtb;hiking",
+  "network": "lcn",
+  "name": "Singletrack (Jct 3 to 6)",
+  "ways": [
+   1288682291,
+   1542878103,
+   1542878104
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    19854814
+   ],
+   [
+    "mtb",
+    "lcn",
+    19854820
+   ]
+  ]
+ },
+ {
+  "id": 19854815,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Cut Across (Jct 4 to 5)",
+  "ways": [
+   1288682290
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19854815
+   ],
+   [
+    "hiking",
+    null,
+    19854821
+   ]
+  ]
+ },
+ {
+  "id": 19854816,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Two Track (Jct 2 to 6)",
+  "ways": [
+   1446670502
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19854816
+   ],
+   [
+    "hiking",
+    null,
+    19854822
+   ]
+  ]
+ },
+ {
+  "id": 19854817,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Two Track (Jct 2 to 3)",
+  "ways": [
+   1444437649
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19854817
+   ],
+   [
+    "hiking",
+    null,
+    19854823
+   ]
+  ]
+ },
+ {
+  "id": 19854818,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Two Track (Jct 1 to 2)",
+  "ways": [
+   1288682293
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19854818
+   ],
+   [
+    "hiking",
+    null,
+    19854824
+   ]
+  ]
+ },
+ {
+  "id": 19854819,
+  "route": "hiking;mtb",
+  "network": "lwn",
+  "name": "Pilgrim River Community Forest Trail",
+  "ways": [
+   1288682285
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    "lwn",
+    19854819
+   ],
+   [
+    "mtb",
+    null,
+    19854825
+   ]
+  ]
+ },
+ {
+  "id": 19868244,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Peepsock Trail",
+  "ways": [
+   225603407,
+   225603408,
+   1214910383,
+   1288475844,
+   1540996268
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    19868244
+   ],
+   [
+    "hiking",
+    null,
+    19868247
+   ]
+  ]
+ },
+ {
+  "id": 19874711,
+  "route": "bicycle;snowmobile",
+  "network": null,
+  "name": "Alpena to Hillman Trail",
+  "ways": [
+   17722406,
+   40602701,
+   142396180,
+   984484448,
+   984488296,
+   984488297,
+   1211606900,
+   1217584958,
+   1217584959,
+   1341406197,
+   1356710980,
+   1356971637,
+   1356971638,
+   1453147365,
+   1453147366,
+   1453147367,
+   1453147369,
+   1453147370,
+   1453147371,
+   1453147372,
+   1453147373,
+   1453147375,
+   1453147376,
+   1453154936,
+   1453157924,
+   1453157926,
+   1453167263
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    19874711
+   ],
+   [
+    "snowmobile",
+    null,
+    19874712
+   ]
+  ]
+ },
+ {
+  "id": 20692578,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Grill House",
+  "ways": [
+   1288442463
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    20692578
+   ],
+   [
+    "mtb",
+    null,
+    20692584
+   ]
+  ]
+ },
+ {
+  "id": 20750479,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Snow Pow",
+  "ways": [
+   1288380037
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    20750479
+   ],
+   [
+    "mtb",
+    null,
+    20750480
+   ]
+  ]
+ },
+ {
+  "id": 21111673,
+  "route": "bicycle;hiking",
+  "network": "lcn",
+  "name": "Brooks Gorge Shortcut",
+  "ways": [
+   1521687290
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    "lcn",
+    21111673
+   ],
+   [
+    "hiking",
+    null,
+    21111674
+   ]
+  ]
+ },
+ {
+  "id": 21199754,
+  "route": "hiking;mtb",
+  "network": null,
+  "name": "Lake Annie",
+  "ways": [
+   1547924489,
+   1547924490
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "hiking",
+    null,
+    21199754
+   ],
+   [
+    "mtb",
+    null,
+    21199755
+   ]
+  ]
+ },
+ {
+  "id": 21424537,
+  "route": "mtb;hiking;bicycle",
+  "network": null,
+  "name": "Campground Connector",
+  "ways": [
+   1561128260
+  ],
+  "nodes": {},
+  "separate": [
+   [
+    "bicycle",
+    null,
+    21424537
+   ],
+   [
+    "hiking",
+    null,
+    21424538
+   ],
+   [
+    "mtb",
+    null,
+    21424539
+   ]
+  ]
+ }
+]

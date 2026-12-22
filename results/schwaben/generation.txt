@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base Schwaben.obf seconds=925.2 rss_mb=10860 heap_mb=8424 bytes=283582619 swap_mb=0
+2 patch Schwaben.obf seconds=937.8 rss_mb=10827 heap_mb=8965 bytes=283578735 swap_mb=0
+3 separate Schwaben.obf seconds=938.3 rss_mb=10853 heap_mb=8528 bytes=283578709 swap_mb=0

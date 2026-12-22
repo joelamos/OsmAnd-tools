@@ -1,0 +1,2 @@
+O13325348 | Biotopverbund Donau-Iller | routes_cycling road_cycling | no network | 0.1 km, 1 segments, 3 points | tap: road_cycling, walking
+O013325348 | Biotopverbund Donau-Iller | routes_foot walking | no network | 0.1 km, 1 segments, 3 points | tap: road_cycling, walking

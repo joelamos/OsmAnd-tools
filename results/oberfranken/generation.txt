@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base Oberfranken.obf seconds=680.6 rss_mb=10851 heap_mb=7484 bytes=218580474 swap_mb=0
+2 patch Oberfranken.obf seconds=679.8 rss_mb=9019 heap_mb=5744 bytes=218580474 swap_mb=0
+3 separate Oberfranken.obf seconds=686.5 rss_mb=10863 heap_mb=7028 bytes=218580474 swap_mb=0

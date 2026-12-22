@@ -1,12 +1,12 @@
 runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
-1 base Utah.obf seconds=1200.8 rss_mb=10802 heap_mb=8975 bytes=353809200 swap_mb=0
-2 patch Utah.obf seconds=1206.7 rss_mb=10793 heap_mb=9023 bytes=355018509 swap_mb=0
-3 patch Utah.obf seconds=1221.5 rss_mb=10831 heap_mb=9021 bytes=355018509 swap_mb=0
-4 base Utah.obf seconds=1205.5 rss_mb=10812 heap_mb=9045 bytes=353809200 swap_mb=0
-runner 2: Neoverse-N2, 4 cores, 15941 MB, heap 10g
-1 patch Utah.obf seconds=1231.7 rss_mb=10800 heap_mb=8926 bytes=355018509 swap_mb=0
-2 base Utah.obf seconds=1209.5 rss_mb=10806 heap_mb=8990 bytes=353809200 swap_mb=0
-3 base Utah.obf seconds=1207.6 rss_mb=10799 heap_mb=8973 bytes=353809200 swap_mb=0
-4 patch Utah.obf seconds=1218.6 rss_mb=10801 heap_mb=8966 bytes=355018509 swap_mb=0
+1 base Utah.obf seconds=1193.5 rss_mb=10813 heap_mb=8931 bytes=353809200 swap_mb=0
+2 patch Utah.obf seconds=1202.2 rss_mb=10799 heap_mb=8994 bytes=355030847 swap_mb=0
+3 patch Utah.obf seconds=1210.8 rss_mb=10799 heap_mb=8978 bytes=355030847 swap_mb=0
+4 base Utah.obf seconds=1215.1 rss_mb=10831 heap_mb=8917 bytes=353809200 swap_mb=0
+runner 2: Neoverse-V3, 4 cores, 15941 MB, heap 10g
+1 patch Utah.obf seconds=862.9 rss_mb=10843 heap_mb=8891 bytes=355030847 swap_mb=0
+2 base Utah.obf seconds=855.8 rss_mb=10859 heap_mb=8953 bytes=353809200 swap_mb=0
+3 base Utah.obf seconds=864.3 rss_mb=10842 heap_mb=8928 bytes=353809200 swap_mb=0
+4 patch Utah.obf seconds=870.0 rss_mb=10854 heap_mb=9009 bytes=355030847 swap_mb=0
 runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 10g
-1 separate Utah.obf seconds=1217.5 rss_mb=10797 heap_mb=9022 bytes=355035970 swap_mb=0
+1 separate Utah.obf seconds=1218.8 rss_mb=10870 heap_mb=8943 bytes=355035970 swap_mb=0

@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        region: [north-america/us/new-hampshire, north-america/us/utah, north-america/us/michigan]
+        region: [australia-oceania/australia/new-south-wales, europe/slovakia]
     steps:
       - run: |
           git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD

@@ -1,9 +1,12 @@
 """Check that every difference found by ObfCompare belongs to a relation with lists: one of its route objects, a way or node
 that is a member of it, or a road through such a node, because OsmAnd stores the tags of nodes with the road.
 
-One other kind of difference is counted separately. OsmAnd looks up the nearest street of a POI that has a name but no
-address. All these searches share a cache of limited size, so a few results depend on the POIs before them. ordinary.yml
-checks that upstream's code finds the same streets in the extract with separate relations.
+Two other kinds of difference are counted separately. ordinary.yml checks that upstream's code makes the same ones from
+the extract with separate relations.
+- OsmAnd looks up the nearest street of a POI that has a name but no address. All these searches share a cache of limited
+  size, so a few results depend on the POIs before them.
+- OsmAnd derives hiking_osmc_waycolor=blue from the colour of a route, but writes it only if the map also has a hiking
+  relation with a blue osmc:symbol. A relation with lists can be the first one.
 
 Below zoom 13 OsmAnd joins touching ways with equal tags into one line. A way that gets the tags of a route no longer
 joins its neighbours, so their line is cut there, and the pieces can join in another order. Such a line counts as explained
@@ -63,7 +66,7 @@ for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
     if not ok:
         unexplained.append(line)
 # roads and POIs that are the same otherwise
-pairs, streets = collections.defaultdict(set), []
+pairs, streets, colours = collections.defaultdict(set), [], []
 for line in unexplained:
     pairs[without_node_tags(line)].add(line[0])
 for line in unexplained[:]:
@@ -74,6 +77,18 @@ for line in unexplained[:]:
         else:
             count[line[0] + 'road through a node'] += 1
             count[line[0] + 'road way'] -= 1
+# ways that only get a colour, if no changed object of the first file has it
+WAYCOLOR = 'hiking_osmc_waycolor='
+known = {x for line in gzip.open(sys.argv[2], 'rt', encoding='utf8') if line[0] == '-' for x in line.split('\t')[2].split('|') if x.startswith(WAYCOLOR)}
+first = {line[1:] for line in unexplained if line[0] == '-' and WAYCOLOR not in line}
+for line in unexplained[:]:
+    colour = re.search(r'\b' + WAYCOLOR + r'\w+\|', line)
+    if line[0] == '+' and line[1:4] == 'map' and colour and colour[0][:-1] not in known:
+        without = line.replace(colour[0], '')
+        if without[1:] in first:
+            unexplained.remove(line)
+            unexplained.remove('-' + without[1:])
+            colours.append(line)
 for (kind, id_, geo), c in changed.items():
     for sign, other in ('-', '+'), ('+', '-'):
         for x in c.get(sign, set()) - c.get(other, set()):
@@ -153,6 +168,8 @@ print('low-zoom lines divided in another way, of the same kind in the same place
 print('POIs with another street:', len({line.split('\t')[1] for line in streets}))
 for line in streets:
     print('  ', line[:400].rstrip())
+print('ways of other relations with a colour that upstream leaves out:', len({line.split('\t')[1] for line in colours}),
+      sorted({x for line in colours for x in line.split('\t')[2].split('|') if x.startswith(WAYCOLOR)}))
 print('NOT EXPLAINED:', len(unexplained))
 for u in unexplained[:20]:
     print('  ', u[:400].rstrip())

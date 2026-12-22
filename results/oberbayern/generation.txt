@@ -1,0 +1,8 @@
+runner 1: Neoverse-V3, 4 cores, 15941 MB, heap 10g
+1 base Oberbayern.obf seconds=1594.3 rss_mb=10930 heap_mb=9192 bytes=583258357 swap_mb=0
+2 patch Oberbayern.obf seconds=1626.8 rss_mb=10946 heap_mb=9308 bytes=583443992 swap_mb=0
+runner 2: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch Oberbayern.obf seconds=2378.1 rss_mb=10954 heap_mb=9320 bytes=583443992 swap_mb=0
+2 base Oberbayern.obf seconds=2378.8 rss_mb=10924 heap_mb=9144 bytes=583258357 swap_mb=0
+runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 separate Oberbayern.obf seconds=2326.3 rss_mb=10940 heap_mb=9188 bytes=583444775 swap_mb=0

@@ -1,0 +1,37 @@
+name: Time again
+# North-east England took 4.6% longer with the patch when each map was made once: repeat that on two more runners, twice each
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/times.yml]
+permissions:
+  actions: read
+env:
+  R: north-east-england
+jobs:
+  times:
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        order: [patch base base patch, base patch patch base]
+    steps:
+      - run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - uses: actions/cache/restore@v4
+        with:
+          path: extracts
+          key: extract-261221-europe/united-kingdom/england/north-east-england
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with: {name: builds, run-id: 51104503360, github-token: "${{ github.token }}"}
+      - run: tar -xf builds.tar && rm builds.tar && HEAP=10g evidence/scripts/maps.sh . extracts/$R.osm.pbf out "${{ matrix.order }}"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: times-${{ env.R }}-${{ strategy.job-index == 0 && 1 || 2 }}
+          path: |
+            out/*.txt
+            out/*.gz
+          retention-days: 30

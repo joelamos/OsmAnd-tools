@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base Mittelfranken.obf seconds=693.3 rss_mb=10824 heap_mb=7110 bytes=231647541 swap_mb=0
+2 patch Mittelfranken.obf seconds=685.8 rss_mb=9261 heap_mb=5269 bytes=231647541 swap_mb=0
+3 separate Mittelfranken.obf seconds=689.5 rss_mb=10855 heap_mb=6976 bytes=231647541 swap_mb=0

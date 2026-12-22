@@ -6,7 +6,7 @@ only in first (-) or second (+): {+map=595, +poi=86, +road=138, -map=333, -poi=2
 address bytes equal: true AddressRegion 10968057 c559c60645cec30c
 transport bytes equal: true TransportIndex 196107 71998e72fda4c6d2
 {'-map way': 321, '-map route': 12, '-poi way': 17, '-poi route': 4, '-road way': 138, '+map route': 264, '+map way': 331, '+poi route': 69, '+poi way': 17, '+road way': 138}
-ways with a changed object: 298 | objects without a counterpart of the same geometry: 26
+ways and nodes with a changed object: 298 | objects without a counterpart of the same geometry: 26
     13 map +bicycle_colour=*
    222 map +bicycle_mtb:name=*
    103 map +bicycle_name=*
@@ -163,7 +163,8 @@ ways with a changed object: 298 | objects without a counterpart of the same geom
      3 road +route_mtb_2_osmc_text=*
      3 road +route_mtb_2_osmc_textcolor=*
      3 road +route_mtb_2_relation_id=*
-low-zoom lines cut at such a way: 8
+low-zoom lines divided in another way, of the same kind in the same places: 8
+POIs with another street: 0
 NOT EXPLAINED: 0
 
 == Patch, extract with lists and extract with separate relations
@@ -178,3 +179,4 @@ transport bytes equal: true TransportIndex 196107 71998e72fda4c6d2
 base: 24 of 29 relations with lists not found, 5 routes opened
 patch: 0 of 29 relations with lists not found, 58 routes opened
 patch and separate: same routes, networks and lengths
+Exit status: 0

@@ -1,0 +1,99 @@
+O272055 | not found
+O272077 | not found
+O272097 | not found
+O272100 | not found
+O7114492 | not found
+O12290079 | not found
+O15687950 | Great Sand Bay Loop | routes_foot hiking | no network | 1.2 km, 1 segments, 79 points | tap: hiking
+O15687951 | Clark's Sand Bay Trail | routes_foot hiking | no network | 1.7 km, 1 segments, 55 points | tap: hiking
+O15687952 | Dorothy & Fritz Carlton Loop | routes_foot hiking | no network | 5.2 km, 1 segments, 219 points | tap: hiking
+O15687953 | Shadow's Shortcut | routes_foot hiking | no network | 0.7 km, 1 segments, 38 points | tap: hiking
+O15687954 | Wellhead Loop | routes_foot hiking | no network | 1.4 km, 1 segments, 85 points | tap: hiking
+O15754605 | Seneca Lake Trail | routes_foot hiking | no network | 2.0 km, 1 segments, 168 points | tap: hiking
+O15800635 | Dorothy & Fritz Carlton Loop (Excursion) | routes_foot hiking | no network | 0.8 km, 1 segments, 45 points | tap: hiking
+O18101544 | not found
+O18101581 | not found
+O19730368 | not found
+O19756572 | Iron Ring | routes_foot hiking | no network | 1.4 km, 1 segments, 60 points | tap: hiking
+O19756573 | Grill House | routes_foot hiking | no network | 1.2 km, 2 segments, 59 points | tap: hiking
+O19756574 | Tombstone | routes_foot hiking | no network | 0.3 km, 1 segments, 16 points | tap: hiking
+O19756575 | Iron Ring | routes_foot hiking | no network | 1.4 km, 1 segments, 60 points | tap: hiking
+O19756576 | Vista (Singletrack) | routes_foot hiking | no network | 0.3 km, 2 segments, 13 points | tap: hiking
+O19756577 | Skyway | routes_foot hiking | no network | 3.3 km, 1 segments, 303 points | tap: hiking
+O19756578 | Sorta Sucky Up | routes_foot hiking | no network | 0.2 km, 1 segments, 4 points | tap: hiking
+O19756579 | Brooks Gorge | routes_foot hiking | no network | 1.5 km, 1 segments, 99 points | tap: hiking
+O19756580 | Uncle Schmunk | routes_foot hiking | no network | 0.5 km, 1 segments, 14 points | tap: hiking
+O19756581 | High Point Pass | routes_foot hiking | no network | 1.1 km, 1 segments, 103 points | tap: hiking
+O19756582 | High Point Pass (Summer Route) | routes_foot hiking | no network | 1.1 km, 1 segments, 160 points | tap: hiking
+O19756583 | Sasquatch Connector | routes_foot hiking | no network | 0.5 km, 1 segments, 62 points | tap: hiking
+O19756584 | Trillium | routes_foot hiking | no network | 0.4 km, 1 segments, 38 points | tap: hiking
+O19756585 | Aunt Flo | routes_foot hiking | no network | 0.7 km, 1 segments, 21 points | tap: hiking
+O19756586 | Grassy Lane | routes_foot hiking | no network | 1.2 km, 1 segments, 42 points | tap: hiking
+O19756587 | Long Bridge | routes_foot hiking | no network | 1.0 km, 1 segments, 56 points | tap: hiking
+O19756588 | Beaver Bypass | routes_foot hiking | no network | 0.4 km, 1 segments, 20 points | tap: hiking
+O19756589 | Spring Creek (Summer Route) | routes_foot hiking | no network | 0.4 km, 1 segments, 37 points | tap: hiking
+O19756590 | Villi Maki | routes_foot hiking | no network | 1.3 km, 1 segments, 67 points | tap: hiking
+O19756591 | Maki Loop | routes_foot hiking | no network | 1.1 km, 1 segments, 53 points | tap: hiking
+O19756592 | Maki | routes_foot hiking | no network | 0.5 km, 1 segments, 15 points | tap: hiking
+O19756593 | Jimmy Dean | routes_foot hiking | no network | 2.2 km, 1 segments, 316 points | tap: hiking
+O19756594 | High Point | routes_foot hiking | no network | 1.8 km, 1 segments, 64 points | tap: hiking
+O19756595 | North Basswood | routes_foot hiking | no network | 0.5 km, 1 segments, 16 points | tap: hiking
+O19756596 | Basswood Ridge | routes_foot hiking | no network | 0.8 km, 1 segments, 37 points | tap: hiking
+O19756597 | South Basswood | routes_foot hiking | no network | 0.7 km, 1 segments, 29 points | tap: hiking
+O19756598 | Basswood Highlands | routes_foot hiking | no network | 0.7 km, 1 segments, 80 points | tap: hiking
+O19756599 | Basswood Bottoms | routes_foot hiking | no network | 0.7 km, 1 segments, 58 points | tap: hiking
+O19756600 | Leiblein Lane | routes_foot hiking | no network | 0.5 km, 1 segments, 27 points | tap: hiking
+O19756601 | Great Oaks (Not Gnarly) | routes_foot hiking | no network | 0.3 km, 1 segments, 27 points | tap: hiking
+O19756602 | Pow Pow Connector | routes_foot hiking | no network | 0.1 km, 1 segments, 5 points | tap: hiking
+O19756603 | Lower Pow Pow | routes_foot hiking | no network | 1.3 km, 1 segments, 116 points | tap: hiking
+O19756604 | Twisted Tree | routes_foot hiking | no network | 3.7 km, 1 segments, 223 points | tap: hiking
+O19756605 | Field of Dreams | routes_foot hiking | no network | 1.3 km, 1 segments, 61 points | tap: hiking
+O19756606 | Finni Creek | routes_foot hiking | no network | 1.1 km, 1 segments, 136 points | tap: hiking
+O19756607 | Lake Annie | routes_foot hiking | no network | 1.4 km, 1 segments, 63 points | tap: hiking
+O19756608 | Upper Pow Pow | routes_foot hiking | no network | 1.0 km, 1 segments, 83 points | tap: hiking
+O19756609 | Oaks Crosscut | routes_foot hiking | no network | 0.6 km, 1 segments, 47 points | tap: hiking
+O19756610 | Great Oaks | routes_foot hiking | no network | 2.4 km, 1 segments, 243 points | tap: hiking
+O19756678 | Sucky Up | routes_foot hiking | no network | 0.8 km, 1 segments, 29 points | tap: hiking
+O19756701 | Swedetown Ridge | routes_foot hiking | no network | 0.5 km, 1 segments, 25 points | tap: hiking
+O19773779 | not found
+O19796436 | not found
+O19853350 | Creekside Connector | routes_cycling road_cycling | lcn | 0.6 km, 1 segments, 44 points | tap: road_cycling, skiing
+O19853351 | Upper Creekside | routes_cycling road_cycling | lcn | 1.7 km, 1 segments, 128 points | tap: road_cycling
+O19853352 | Brooks Gorge Bypass | routes_cycling road_cycling | lcn | 0.5 km, 1 segments, 34 points | tap: road_cycling
+O19853353 | Lookout | routes_cycling road_cycling | lcn | 1.9 km, 1 segments, 78 points | tap: road_cycling
+O19853354 | Thoroughfare | routes_cycling road_cycling | lcn | 1.9 km, 1 segments, 45 points | tap: road_cycling, skiing
+O19853552 | St. Urho's Loop | routes_cycling road_cycling | lcn | 2.0 km, 1 segments, 93 points | tap: road_cycling
+O19853553 | Tomasi Loop | routes_cycling road_cycling | lcn | 0.7 km, 2 segments, 45 points | tap: road_cycling
+O19853554 | Tomasi Loop | routes_cycling road_cycling | lcn | 0.7 km, 2 segments, 45 points | tap: road_cycling
+O19853555 | Quincy | routes_cycling road_cycling | lcn | 1.4 km, 1 segments, 59 points | tap: road_cycling
+O19853556 | Sisu Hill | routes_cycling road_cycling | lcn | 0.6 km, 1 segments, 23 points | tap: road_cycling
+O19853558 | Pine Loop Connector | routes_cycling road_cycling | lcn | 0.3 km, 1 segments, 19 points | tap: road_cycling, skiing
+O19853559 | Pine Loop | routes_cycling road_cycling | lcn | 1.1 km, 1 segments, 74 points | tap: road_cycling
+O19853689 | Ruby Marsh | routes_cycling road_cycling | lcn | 0.7 km, 1 segments, 21 points | tap: road_cycling
+O19853690 | Spring Creek | routes_cycling road_cycling | lcn | 1.5 km, 2 segments, 37 points | tap: road_cycling
+O19853691 | Outback | routes_cycling road_cycling | lcn | 0.9 km, 1 segments, 38 points | tap: road_cycling
+O19853764 | Two Bridge Bypass | routes_foot hiking | no network | 0.3 km, 1 segments, 10 points | tap: hiking
+O19853765 | Sidewinder | routes_cycling road_cycling | lcn | 0.5 km, 1 segments, 20 points | tap: road_cycling
+O19853766 | Dam Hill | routes_cycling road_cycling | lcn | 0.1 km, 1 segments, 9 points | tap: road_cycling
+O19853767 | Vista | routes_cycling road_cycling | lcn | 1.0 km, 1 segments, 38 points | tap: road_cycling
+O19853768 | Meadow | routes_cycling road_cycling | lcn | 1.3 km, 2 segments, 51 points | tap: road_cycling, skiing
+O19853769 | Creekside | routes_cycling road_cycling | lcn | 2.0 km, 1 segments, 91 points | tap: road_cycling, skiing
+O19853850 | Jim & Doug's | routes_foot hiking | no network | 0.7 km, 1 segments, 41 points | tap: hiking
+O19853851 | Bliss | routes_cycling road_cycling | lcn | 1.7 km, 1 segments, 47 points | tap: road_cycling
+O19853852 | Sunset | routes_cycling road_cycling | lcn | 4.1 km, 1 segments, 93 points | tap: road_cycling
+O19853869 | Meadow-Creekside Connector | routes_cycling road_cycling | lcn | 0.1 km, 1 segments, 5 points | tap: road_cycling
+O19853996 | Swedetown Summer Trails - Easy Two Tracks | routes_cycling road_cycling | no network | 7.4 km, 4 segments, 232 points | tap: road_cycling
+O19854010 | Swedetown Summer Trails - Singletrack | routes_cycling mountain_biking | no network | 39.5 km, 12 segments, 2837 points | tap: mountain_biking
+O19854814 | not found
+O19854815 | not found
+O19854816 | not found
+O19854817 | not found
+O19854818 | not found
+O19854819 | Pilgrim River Community Forest Trail | routes_foot hiking | lwn | 4.1 km, 1 segments, 301 points | tap: hiking
+O19868244 | not found
+O19874711 | not found
+O20692578 | Grill House | routes_foot hiking | no network | 1.2 km, 2 segments, 59 points | tap: hiking, hiking
+O20750479 | Snow Pow | routes_foot hiking | no network | 0.2 km, 1 segments, 2 points | tap: hiking
+O21111673 | Brooks Gorge Shortcut | routes_cycling road_cycling | lcn | 0.0 km, 1 segments, 3 points | tap: road_cycling
+O21199754 | Lake Annie | routes_foot hiking | no network | 0.7 km, 1 segments, 14 points | tap: hiking
+O21424537 | Campground Connector | routes_cycling mountain_biking | no network | 0.2 km, 1 segments, 16 points | tap: mountain_biking

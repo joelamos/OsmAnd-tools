@@ -1,0 +1,6 @@
+O4217868 | Riederinger Rundn | routes_cycling road_cycling | lcn | 39.9 km, 2 segments, 1133 points | tap: hiking, road_cycling
+O04217868 | Riederinger Rundn | routes_foot hiking | lwn | 39.9 km, 2 segments, 1133 points | tap: hiking, road_cycling
+O8859310 | Naturpalette | routes_cycling road_cycling | lcn | 41.7 km, 2 segments, 1286 points | tap: hiking, road_cycling
+O08859310 | Naturpalette | routes_foot hiking | no network | 41.7 km, 2 segments, 1286 points | tap: hiking, road_cycling
+O12916790 | Riederinger Rundn - optionale Abkürzungen | routes_cycling road_cycling | lcn | 3.0 km, 5 segments, 81 points | tap: hiking, road_cycling
+O012916790 | Riederinger Rundn - optionale Abkürzungen | routes_foot hiking | lwn | 3.0 km, 5 segments, 81 points | tap: hiking, road_cycling

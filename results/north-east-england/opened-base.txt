@@ -1,0 +1,17 @@
+O5903052 | Brandon to Bishop Auckland Railway Path | routes_foot hiking | lwn, lcn, lwn;lcn;lhn | 14.3 km, 1 segments, 213 points | tap: hiking
+O9389226 | Lanchester Valley Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 19.7 km, 1 segments, 314 points | tap: road_cycling
+O9392133 | Sherburn Way Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 2.3 km, 1 segments, 46 points | tap: road_cycling
+O9395252 | Waskerley Way | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 15.3 km, 1 segments, 201 points | tap: road_cycling
+O9395288 | Deerness Valley Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 13.5 km, 1 segments, 260 points | tap: road_cycling
+O9413606 | Derwent Walk Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 19.1 km, 1 segments, 274 points | tap: road_cycling
+O9417686 | Auckland Way Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 7.0 km, 1 segments, 92 points | tap: road_cycling
+O10059029 | Kelloe Way Railway Path | routes_foot walking | lwn, lcn, lwn;lcn;lhn | 2.1 km, 1 segments, 40 points | tap: walking
+O10093507 | Raisby Way | routes_foot walking | lwn, lcn, lwn;lcn;lhn | 2.5 km, 1 segments, 35 points | tap: walking
+O11557397 | Tees Railway Path (cycle variant) | routes_cycling road_cycling | lcn, lcn;lhn | 9.1 km, 1 segments, 188 points | tap: road_cycling
+O11557398 | Hurworth Burn to Station Town Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 2.4 km, 1 segments, 31 points | tap: road_cycling
+O11557399 | Pittington Way Railway Path | routes_foot walking | lwn, lcn, lwn;lcn;lhn | 1.4 km, 1 segments, 20 points | tap: walking
+O11740711 | Joint Stocks Route | routes_cycling road_cycling | lwn, lcn, lcn;lwn | 8.5 km, 1 segments, 297 points | tap: road_cycling
+O11741150 | Hills, Vales and Pitman's Way | routes_cycling road_cycling | lwn, lcn, lcn;lwn | 6.0 km, 1 segments, 180 points | tap: road_cycling
+O11741634 | Fossil Trail | routes_cycling road_cycling | lwn, lcn, lcn;lwn | 13.3 km, 1 segments, 430 points | tap: road_cycling
+O11741635 | Cold Knuckles Connection | routes_cycling road_cycling | lwn, lcn, lcn;lwn | 7.0 km, 1 segments, 282 points | tap: road_cycling
+O13486263 | West Auckland - Ramshaw Railway Path | routes_cycling road_cycling | lwn, lcn, lcn;lwn;lhn | 3.7 km, 1 segments, 57 points | tap: road_cycling

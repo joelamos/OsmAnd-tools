@@ -1,0 +1,26 @@
+== Upstream and patch, same extract
+map objects: 2635814, 2635814
+poi objects: 225357, 225357
+road objects: 392554, 392554
+only in first (-) or second (+): {}
+address bytes equal: true AddressRegion 15875414 d9a04728f371569a
+transport bytes equal: true TransportIndex 5441315 ebf7f0d302dfc12b
+{}
+ways and nodes with a changed object: 0 | objects without a counterpart of the same geometry: 0
+low-zoom lines divided in another way, of the same kind in the same places: 0
+POIs with another street: 0
+NOT EXPLAINED: 0
+
+== Patch, extract with lists and extract with separate relations
+map objects: 2635814, 2635814
+poi objects: 225357, 225357
+road objects: 392554, 392554
+only in first (-) or second (+): {}
+address bytes equal: true AddressRegion 15875414 d9a04728f371569a
+transport bytes equal: true TransportIndex 5441315 ebf7f0d302dfc12b
+
+== Routes opened with TravelObfGpxBuilder
+base: 0 of 0 relations with lists not found, 0 routes opened
+patch: 0 of 0 relations with lists not found, 0 routes opened
+patch and separate: same routes, networks and lengths
+Exit status: 0

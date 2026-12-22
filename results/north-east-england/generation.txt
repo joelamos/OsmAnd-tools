@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 base North-east-england.obf seconds=555.4 rss_mb=7373 heap_mb=4884 bytes=195493052 swap_mb=0
+2 patch North-east-england.obf seconds=580.9 rss_mb=7704 heap_mb=4225 bytes=195748887 swap_mb=0
+3 separate North-east-england.obf seconds=586.3 rss_mb=7300 heap_mb=4840 bytes=195751237 swap_mb=0

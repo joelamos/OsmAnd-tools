@@ -1,0 +1,4 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 10g
+1 patch Niederbayern.obf seconds=682.0 rss_mb=8599 heap_mb=5256 bytes=208523512 swap_mb=0
+2 base Niederbayern.obf seconds=679.2 rss_mb=7538 heap_mb=4492 bytes=208523512 swap_mb=0
+3 separate Niederbayern.obf seconds=681.0 rss_mb=7517 heap_mb=4531 bytes=208523512 swap_mb=0

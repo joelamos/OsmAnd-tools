@@ -1,58 +1,58 @@
-O7300836 | Concord - Lake Sunapee Rail Trail | routes_cycling road_cycling | rcn | 13.2 km, 7 segments, 149 points
-O7300837 | Concord - Lake Sunapee Rail Trail | routes_foot walking | rwn | 13.2 km, 7 segments, 149 points
-O11687986 | Bobcat Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 49 points
-O11687992 | Bobcat Trail | routes_cycling mountain_biking | no network | 2.3 km, 1 segments, 49 points
-O11687987 | Chipmunk Trail | routes_foot hiking | lwn | 3.3 km, 1 segments, 126 points
-O11687993 | Chipmunk Trail | routes_cycling mountain_biking | lcn | 3.3 km, 1 segments, 126 points
-O11687988 | Broken Boulder Trail | routes_foot hiking | lwn | 3.7 km, 1 segments, 85 points
-O11687994 | Broken Boulder Trail | routes_cycling mountain_biking | lcn | 3.7 km, 1 segments, 85 points
-O11687989 | Hall Mountain Marsh Trail | routes_foot hiking | lwn | 2.2 km, 1 segments, 106 points
-O11687995 | Hall Mountain Marsh Trail | routes_cycling mountain_biking | no network | 2.2 km, 1 segments, 106 points
-O11687991 | Bear Hill Trail | routes_foot hiking | lwn | 2.9 km, 1 segments, 171 points
-O11687996 | Bear Hill Trail | routes_cycling mountain_biking | lcn | 2.9 km, 1 segments, 171 points
-O13014127 | Knowlton Trail | routes_foot hiking | lwn | 1.1 km, 1 segments, 93 points
-O13014128 | Knowlton Trail | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 93 points
-O13124672 | Alp d'Huez Trail | routes_foot hiking | lwn | 0.8 km, 1 segments, 61 points
-O13124680 | Alp d'Huez Trail | routes_cycling mountain_biking | lcn | 0.8 km, 1 segments, 61 points
-O13124673 | Bear Brook Lower Trail | routes_foot hiking | lwn | 1.1 km, 1 segments, 46 points
-O13124681 | Bear Brook Lower Trail | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 46 points
-O13124674 | Bear Brook Upper Trail | routes_foot hiking | lwn | 1.7 km, 1 segments, 80 points
-O13124682 | Bear Brook Upper Trail | routes_cycling mountain_biking | lcn | 1.7 km, 1 segments, 80 points
-O13124677 | Camp Trail | routes_foot hiking | lwn | 4.6 km, 1 segments, 144 points
-O13124683 | Camp Trail | routes_cycling mountain_biking | lcn | 4.6 km, 1 segments, 144 points
-O13124678 | Carr Ridge Trail | routes_foot hiking | lwn | 2.5 km, 1 segments, 122 points
-O13124684 | Carr Ridge Trail | routes_cycling mountain_biking | lcn | 2.5 km, 1 segments, 122 points
-O13124905 | Deer Trail | routes_foot hiking | lwn | 0.5 km, 1 segments, 23 points
-O13124914 | Deer Trail | routes_cycling mountain_biking | lcn | 0.5 km, 1 segments, 23 points
-O13124906 | Down and Back Trail | routes_foot hiking | lwn | 1.2 km, 1 segments, 23 points
-O13124915 | Down and Back Trail | routes_cycling mountain_biking | lcn | 1.2 km, 1 segments, 23 points
-O13124907 | Ferret Trail | routes_foot hiking | lwn | 6.0 km, 1 segments, 191 points
-O13124916 | Ferret Trail | routes_cycling mountain_biking | lcn | 6.0 km, 1 segments, 191 points
-O13124911 | Hemlock Trail | routes_foot hiking | lwn | 3.9 km, 1 segments, 208 points
-O13124917 | Hemlock Trail | routes_cycling mountain_biking | lcn | 3.9 km, 1 segments, 208 points
-O13124913 | Lane Trail | routes_foot hiking | lwn | 2.2 km, 1 segments, 56 points
-O13124918 | Lane Trail | routes_cycling mountain_biking | lcn | 2.2 km, 1 segments, 56 points
-O13125074 | Little Bear Trail | routes_foot hiking | lwn | 2.1 km, 1 segments, 101 points
-O13125087 | Little Bear Trail | routes_cycling mountain_biking | lcn | 2.1 km, 1 segments, 101 points
-O13125079 | One-Mile Trail | routes_foot hiking | lwn | 2.0 km, 1 segments, 80 points
-O13125088 | One-Mile Trail | routes_cycling mountain_biking | lcn | 2.0 km, 1 segments, 80 points
-O13125080 | Old South Road | routes_foot hiking | lwn | 1.1 km, 1 segments, 26 points
-O13125089 | Old South Road | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 26 points
-O13125081 | Pitch Pine Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 69 points
-O13125090 | Pitch Pine Trail | routes_cycling mountain_biking | lcn | 2.3 km, 1 segments, 69 points
-O13125082 | Salt Lick Trail | routes_foot hiking | lwn | 2.0 km, 1 segments, 89 points
-O13125091 | Salt Lick Trail | routes_cycling mountain_biking | lcn | 2.0 km, 1 segments, 89 points
-O13125083 | Sentinel Pine Trail | routes_foot hiking | lwn | 2.2 km, 1 segments, 103 points
-O13125092 | Sentinel Pine Trail | routes_cycling mountain_biking | lcn | 2.2 km, 1 segments, 103 points
-O13125086 | Wild Cat | routes_foot hiking | lwn | 1.1 km, 1 segments, 68 points
-O13125093 | Wild Cat | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 68 points
-O13125111 | Porcupine | routes_foot hiking | lwn | 0.3 km, 1 segments, 15 points
-O13125112 | Porcupine | routes_cycling mountain_biking | lcn | 0.3 km, 1 segments, 15 points
-O17155052 | Jolly Rand Trail | routes_cycling road_cycling | lcn | 2.1 km, 1 segments, 81 points
-O17155053 | Jolly Rand Trail | routes_foot hiking | no network | 2.1 km, 1 segments, 81 points
-O17193081 | Blue Trail | routes_cycling road_cycling | no network | 0.3 km, 1 segments, 14 points
-O17193084 | Blue Trail | routes_foot hiking | lwn | 0.3 km, 1 segments, 14 points
-O17193082 | Pennell Path | routes_cycling road_cycling | no network | 0.2 km, 1 segments, 12 points
-O17193085 | Pennell Path | routes_foot hiking | lwn | 0.2 km, 1 segments, 12 points
-O17193083 | Red Trail | routes_cycling road_cycling | no network | 0.1 km, 1 segments, 6 points
-O17193086 | Red Trail | routes_foot hiking | lwn | 0.1 km, 1 segments, 6 points
+O7300836 | Concord - Lake Sunapee Rail Trail | routes_cycling road_cycling | rcn | 13.2 km, 7 segments, 149 points | tap: road_cycling, walking
+O7300837 | Concord - Lake Sunapee Rail Trail | routes_foot walking | rwn | 13.2 km, 7 segments, 149 points | tap: road_cycling, walking
+O11687986 | Bobcat Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 49 points | tap: hiking, mountain_biking
+O11687992 | Bobcat Trail | routes_cycling mountain_biking | no network | 2.3 km, 1 segments, 49 points | tap: hiking, mountain_biking
+O11687987 | Chipmunk Trail | routes_foot hiking | lwn | 3.3 km, 1 segments, 126 points | tap: hiking, mountain_biking
+O11687993 | Chipmunk Trail | routes_cycling mountain_biking | lcn | 3.3 km, 1 segments, 126 points | tap: hiking, mountain_biking
+O11687988 | Broken Boulder Trail | routes_foot hiking | lwn | 3.7 km, 1 segments, 85 points | tap: hiking, mountain_biking
+O11687994 | Broken Boulder Trail | routes_cycling mountain_biking | lcn | 3.7 km, 1 segments, 85 points | tap: hiking, mountain_biking
+O11687989 | Hall Mountain Marsh Trail | routes_foot hiking | lwn | 2.2 km, 1 segments, 106 points | tap: hiking, mountain_biking
+O11687995 | Hall Mountain Marsh Trail | routes_cycling mountain_biking | no network | 2.2 km, 1 segments, 106 points | tap: hiking, mountain_biking
+O11687991 | Bear Hill Trail | routes_foot hiking | lwn | 2.9 km, 1 segments, 171 points | tap: hiking, mountain_biking
+O11687996 | Bear Hill Trail | routes_cycling mountain_biking | lcn | 2.9 km, 1 segments, 171 points | tap: hiking, mountain_biking
+O13014127 | Knowlton Trail | routes_foot hiking | lwn | 1.1 km, 1 segments, 93 points | tap: hiking, mountain_biking
+O13014128 | Knowlton Trail | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 93 points | tap: hiking, mountain_biking
+O13124672 | Alp d'Huez Trail | routes_foot hiking | lwn | 0.8 km, 1 segments, 61 points | tap: hiking, mountain_biking
+O13124680 | Alp d'Huez Trail | routes_cycling mountain_biking | lcn | 0.8 km, 1 segments, 61 points | tap: hiking, mountain_biking
+O13124673 | Bear Brook Lower Trail | routes_foot hiking | lwn | 1.1 km, 1 segments, 46 points | tap: hiking, mountain_biking
+O13124681 | Bear Brook Lower Trail | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 46 points | tap: hiking, mountain_biking
+O13124674 | Bear Brook Upper Trail | routes_foot hiking | lwn | 1.7 km, 1 segments, 80 points | tap: hiking, mountain_biking
+O13124682 | Bear Brook Upper Trail | routes_cycling mountain_biking | lcn | 1.7 km, 1 segments, 80 points | tap: hiking, mountain_biking
+O13124677 | Camp Trail | routes_foot hiking | lwn | 4.6 km, 1 segments, 144 points | tap: hiking, mountain_biking
+O13124683 | Camp Trail | routes_cycling mountain_biking | lcn | 4.6 km, 1 segments, 144 points | tap: hiking, mountain_biking
+O13124678 | Carr Ridge Trail | routes_foot hiking | lwn | 2.5 km, 1 segments, 122 points | tap: hiking, mountain_biking
+O13124684 | Carr Ridge Trail | routes_cycling mountain_biking | lcn | 2.5 km, 1 segments, 122 points | tap: hiking, mountain_biking
+O13124905 | Deer Trail | routes_foot hiking | lwn | 0.5 km, 1 segments, 23 points | tap: hiking, mountain_biking
+O13124914 | Deer Trail | routes_cycling mountain_biking | lcn | 0.5 km, 1 segments, 23 points | tap: hiking, mountain_biking
+O13124906 | Down and Back Trail | routes_foot hiking | lwn | 1.2 km, 1 segments, 23 points | tap: hiking, mountain_biking
+O13124915 | Down and Back Trail | routes_cycling mountain_biking | lcn | 1.2 km, 1 segments, 23 points | tap: hiking, mountain_biking
+O13124907 | Ferret Trail | routes_foot hiking | lwn | 6.0 km, 1 segments, 191 points | tap: hiking, mountain_biking
+O13124916 | Ferret Trail | routes_cycling mountain_biking | lcn | 6.0 km, 1 segments, 191 points | tap: hiking, mountain_biking
+O13124911 | Hemlock Trail | routes_foot hiking | lwn | 3.9 km, 1 segments, 208 points | tap: hiking, mountain_biking
+O13124917 | Hemlock Trail | routes_cycling mountain_biking | lcn | 3.9 km, 1 segments, 208 points | tap: hiking, mountain_biking
+O13124913 | Lane Trail | routes_foot hiking | lwn | 2.2 km, 1 segments, 56 points | tap: hiking, mountain_biking
+O13124918 | Lane Trail | routes_cycling mountain_biking | lcn | 2.2 km, 1 segments, 56 points | tap: hiking, mountain_biking
+O13125074 | Little Bear Trail | routes_foot hiking | lwn | 2.1 km, 1 segments, 101 points | tap: hiking, mountain_biking
+O13125087 | Little Bear Trail | routes_cycling mountain_biking | lcn | 2.1 km, 1 segments, 101 points | tap: hiking, mountain_biking
+O13125079 | One-Mile Trail | routes_foot hiking | lwn | 2.0 km, 1 segments, 80 points | tap: hiking, mountain_biking
+O13125088 | One-Mile Trail | routes_cycling mountain_biking | lcn | 2.0 km, 1 segments, 80 points | tap: hiking, mountain_biking
+O13125080 | Old South Road | routes_foot hiking | lwn | 1.1 km, 1 segments, 26 points | tap: hiking, mountain_biking
+O13125089 | Old South Road | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 26 points | tap: hiking, mountain_biking
+O13125081 | Pitch Pine Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 69 points | tap: hiking, mountain_biking
+O13125090 | Pitch Pine Trail | routes_cycling mountain_biking | lcn | 2.3 km, 1 segments, 69 points | tap: hiking, mountain_biking
+O13125082 | Salt Lick Trail | routes_foot hiking | lwn | 2.0 km, 1 segments, 89 points | tap: hiking, mountain_biking
+O13125091 | Salt Lick Trail | routes_cycling mountain_biking | lcn | 2.0 km, 1 segments, 89 points | tap: hiking, mountain_biking
+O13125083 | Sentinel Pine Trail | routes_foot hiking | lwn | 2.2 km, 1 segments, 103 points | tap: hiking, mountain_biking
+O13125092 | Sentinel Pine Trail | routes_cycling mountain_biking | lcn | 2.2 km, 1 segments, 103 points | tap: hiking, mountain_biking
+O13125086 | Wild Cat | routes_foot hiking | lwn | 1.1 km, 1 segments, 68 points | tap: hiking, mountain_biking
+O13125093 | Wild Cat | routes_cycling mountain_biking | lcn | 1.1 km, 1 segments, 68 points | tap: hiking, mountain_biking
+O13125111 | Porcupine | routes_foot hiking | lwn | 0.3 km, 1 segments, 15 points | tap: hiking, mountain_biking
+O13125112 | Porcupine | routes_cycling mountain_biking | lcn | 0.3 km, 1 segments, 15 points | tap: hiking, mountain_biking
+O17155052 | Jolly Rand Trail | routes_cycling road_cycling | lcn | 2.1 km, 1 segments, 81 points | tap: hiking, road_cycling
+O17155053 | Jolly Rand Trail | routes_foot hiking | no network | 2.1 km, 1 segments, 81 points | tap: hiking, road_cycling
+O17193081 | Blue Trail | routes_cycling road_cycling | no network | 0.3 km, 1 segments, 14 points | tap: hiking, road_cycling
+O17193084 | Blue Trail | routes_foot hiking | lwn | 0.3 km, 1 segments, 14 points | tap: hiking, road_cycling
+O17193082 | Pennell Path | routes_cycling road_cycling | no network | 0.2 km, 1 segments, 12 points | tap: hiking, road_cycling
+O17193085 | Pennell Path | routes_foot hiking | lwn | 0.2 km, 1 segments, 12 points | tap: hiking, road_cycling
+O17193083 | Red Trail | routes_cycling road_cycling | no network | 0.1 km, 1 segments, 6 points | tap: hiking, road_cycling
+O17193086 | Red Trail | routes_foot hiking | lwn | 0.1 km, 1 segments, 6 points | tap: hiking, road_cycling

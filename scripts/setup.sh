@@ -13,6 +13,6 @@ get() { # <repository> <commit> <dir> [folders to leave out]
 mkdir -p "$1"; cd "$1"
 get osmandapp/OsmAnd-tools "$BASE" tools-base &
 get joelamos/OsmAnd-tools "$PATCH" tools-patch &
-get osmandapp/OsmAnd "$ANDROID" android '!/OsmAnd/' '!/test/' '!/plugins/' '!/ui-test-app/' &
+get osmandapp/OsmAnd "$ANDROID" android '!/test/' '!/plugins/' '!/ui-test-app/' &
 get osmandapp/OsmAnd-resources "$RESOURCES" resources '!/voice/' '!/icons/' &
 for j in $(jobs -p); do wait "$j"; done

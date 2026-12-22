@@ -21,6 +21,13 @@ jobs:
       - run: |
           git clone -q --depth 1 -b multi-value-routes-evidence https://github.com/joelamos/OsmAnd-tools.git evidence
           echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/wrapper
+            ~/.gradle/caches/modules-2
+          key: gradle-tests-${{ matrix.module }}
+          restore-keys: gradle-
       - run: evidence/scripts/setup.sh work
       - name: Add the new test to upstream's code
         if: matrix.version == 'base-with-new-test'
@@ -29,7 +36,10 @@ jobs:
           cp work/tools-patch/$t work/tools-base/$t
       - run: |
           v=${{ matrix.version }}; cd work/tools-${v%-with*}/java-tools
-          ./gradlew --no-daemon :${{ matrix.module }}:test
+          s="$GITHUB_WORKSPACE/evidence/scripts"
+          "$s/gradle.sh" :OsmAnd-java:classes
+          cp ../../android/OsmAnd-java/src/main/resources/net/osmand/map/regions.ocbf ../../android/OsmAnd-java/ # the search tests read it here
+          "$s/gradle.sh" :${{ matrix.module }}:test
           mkdir -p "$GITHUB_WORKSPACE/out"; cp -r ${{ matrix.module }}/build/test-results/test/*.xml "$GITHUB_WORKSPACE/out"
       - run: python3 evidence/scripts/test_results.py out
       - uses: actions/upload-artifact@v4

@@ -63,7 +63,7 @@ class Ids(osmium.SimpleHandler):
         if parts:
             self.found.append(dict(id=r.id, route=r.tags['route'], network=r.tags.get('network'), name=r.tags.get('name'),
                                    ways=sorted({m.ref for m in r.members if m.type == 'w'}),
-                                   nodes=sorted({m.ref for m in r.members if m.type == 'n'}),
+                                   nodes={m.ref: None for m in r.members if m.type == 'n'}, # with their coordinates
                                    separate=[]))
 
 
@@ -71,9 +71,15 @@ class Write(osmium.SimpleHandler):
     def __init__(self, writer, ids):
         super().__init__()
         self.w, self.ids, self.found = writer, ids.ids, {f['id']: f for f in ids.found}
+        self.nodes = [f['nodes'] for f in ids.found]
+        self.members = {n for f in self.nodes for n in f}
 
     def node(self, n):
         self.w.add_node(n)
+        if n.id in self.members:
+            for f in self.nodes:
+                if n.id in f:
+                    f[n.id] = [n.location.lat, n.location.lon]
 
     def way(self, w):
         self.w.add_way(w)

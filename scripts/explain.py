@@ -1,5 +1,9 @@
-"""Check that every difference found by ObfCompare belongs to a relation with lists: one of its route objects, or a way or
-node that is a member of it.
+"""Check that every difference found by ObfCompare belongs to a relation with lists: one of its route objects, a way or node
+that is a member of it, or a road through such a node, because OsmAnd stores the tags of nodes with the road.
+
+One other kind of difference is counted separately. OsmAnd looks up the nearest street of a POI that has a name but no
+address. All these searches share a cache of limited size, so a few results depend on the POIs before them. ordinary.yml
+checks that upstream's code finds the same streets in the extract with separate relations.
 
 Below zoom 13 OsmAnd joins touching ways with equal tags into one line. A way that gets the tags of a route no longer
 joins its neighbours, so their line is cut there, and the pieces can join in another order. Such a line counts as explained
@@ -12,11 +16,34 @@ explain.py relations.json differences.gz [-show relation_id]
 import collections
 import gzip
 import json
+import math
+import re
 import sys
 
 rels = {r['id']: r for r in json.load(open(sys.argv[1]))}
 ways = {w for r in rels.values() for w in r['ways']}
-nodes = {n for r in rels.values() for n in r['nodes']}
+nodes = {int(n): p for r in rels.values() for n, p in r['nodes'].items()}
+CELL_NODE = 64 # OsmAnd rounds the coordinates of roads to 16
+
+
+def tile31(lat, lon):
+    n = 1 << 31
+    return int((lon + 180) / 360 * n), int((1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n)
+
+
+places = {(x // CELL_NODE + i, y // CELL_NODE + j) for x, y in (tile31(*p) for p in nodes.values() if p) for i in (-1, 0, 1) for j in (-1, 0, 1)}
+
+
+def without_node_tags(line):
+    """A road without the tags of the nodes that are members, or a POI without its street."""
+    kind, id_, t, geo = line[1:].rstrip('\n').split('\t')
+    if kind == 'road':
+        geo = re.sub(r'(\d+),(\d+)\[[^\]]*\]', lambda m: '%s,%s' % m.groups() if (int(m[1]) // CELL_NODE, int(m[2]) // CELL_NODE) in places else m[0], geo)
+    elif kind == 'poi':
+        t = '|'.join(x for x in t.split('|') if not x.startswith(('addr_street=', 'addr_housenumber=')))
+    return kind, id_, t, geo
+
+
 show = int(sys.argv[4]) if len(sys.argv) > 4 else None
 count, unexplained, changed, tags = collections.Counter(), [], collections.defaultdict(dict), collections.Counter()
 for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
@@ -35,6 +62,18 @@ for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
     count[sign + what] += 1
     if not ok:
         unexplained.append(line)
+# roads and POIs that are the same otherwise
+pairs, streets = collections.defaultdict(set), []
+for line in unexplained:
+    pairs[without_node_tags(line)].add(line[0])
+for line in unexplained[:]:
+    if line[1:4] != 'map' and pairs[without_node_tags(line)] == {'-', '+'}:
+        unexplained.remove(line)
+        if line[1:4] == 'poi':
+            streets.append(line)
+        else:
+            count[line[0] + 'road through a node'] += 1
+            count[line[0] + 'road way'] -= 1
 for (kind, id_, geo), c in changed.items():
     for sign, other in ('-', '+'), ('+', '-'):
         for x in c.get(sign, set()) - c.get(other, set()):
@@ -111,6 +150,9 @@ print('ways and nodes with a changed object:', len({(k, i) for k, i, g in change
 for k, n in sorted(tags.items(), key=lambda x: (x[0][0], x[0][2], x[0][1])):
     print('%6d %s %s%s=%s' % (n, *k))
 print('low-zoom lines divided in another way, of the same kind in the same places:', len(cut))
+print('POIs with another street:', len({line.split('\t')[1] for line in streets}))
+for line in streets:
+    print('  ', line[:400].rstrip())
 print('NOT EXPLAINED:', len(unexplained))
 for u in unexplained[:20]:
     print('  ', u[:400].rstrip())

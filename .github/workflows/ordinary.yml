@@ -1,0 +1,47 @@
+name: Compare maps without lists
+# Without lists in the extract, upstream and the patch must make the same map: the map of upstream from the extract with
+# separate relations is compared with that of the patch, which compare.yml made, including all ids.
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/ordinary.yml]
+permissions:
+  actions: read
+env:
+  MAPS_RUN: 51104503435
+jobs:
+  compare:
+    name: ${{ matrix.region }}
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [north-america/us/new-hampshire, north-america/us/utah, north-america/us/michigan]
+    steps:
+      - run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+          echo "R=$(basename ${{ matrix.region }})" >> "$GITHUB_ENV"
+      - uses: actions/cache/restore@v4
+        with:
+          path: extracts
+          key: extract-261221-${{ matrix.region }}
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with: {name: builds, run-id: "${{ env.MAPS_RUN }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {name: "maps-${{ env.R }}-2", path: maps, run-id: "${{ env.MAPS_RUN }}", github-token: "${{ github.token }}"}
+      - run: |
+          tar -xf builds.tar && rm builds.tar
+          evidence/scripts/extract.sh ${{ matrix.region }}
+          pip install -q --break-system-packages osmium==4.4.0
+          HEAP=10g evidence/scripts/maps.sh . extracts/$R.osm.pbf out separate-upstream
+      - shell: bash # with pipefail
+        run: |
+          mkdir -p results/$R; cd results/$R; a=../../out/separate-upstream.obf; b=../../maps/separate.obf; ls -la $a $b
+          HEAP=13g ../../evidence/scripts/run.sh ../../dist-patch ObfCompare.java $a $b differences.gz | tee comparison.txt
+          echo "different bytes in the files: $(cmp -l $a $b | wc -l)" | tee -a comparison.txt
+          [ "$(gzip -dc differences.gz | tee >(head -20 >&2) | wc -l)" = 0 ]
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: "ordinary-${{ env.R }}", path: results, retention-days: 30}

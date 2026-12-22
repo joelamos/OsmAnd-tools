@@ -18,7 +18,7 @@ jobs:
             ~/.gradle/wrapper
             ~/.gradle/caches/modules-2
           key: gradle-build
-      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work && tar -C work -cf builds.tar dist-base dist-patch
+      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work && tar -C work -cf builds.tar dist-base dist-patch fixed-order
       - uses: actions/upload-artifact@v4
         with: {name: builds, path: builds.tar, retention-days: 7}
 
@@ -34,6 +34,7 @@ jobs:
           - europe/germany/niedersachsen
           - north-america/us/new-york
           - north-america/us/michigan
+          - australia-oceania/australia/new-south-wales
           - europe/slovakia
           - north-america/us/utah
           - north-america/us/new-hampshire
@@ -64,6 +65,8 @@ jobs:
             runs: '["base", "patch", "separate"]'
           - region: north-america/us/michigan
             runs: '["base patch patch base", "patch base base patch", "separate"]'
+          - region: australia-oceania/australia/new-south-wales # a trail of 1,200 km with three modes
+            runs: '["base patch", "patch base", "separate"]'
           - region: europe/germany/niedersachsen
             runs: '["base patch", "patch base", "separate"]'
           - region: north-america/us/new-york

@@ -1,12 +1,13 @@
 #!/bin/bash
 # gen.sh <dist dir> <osm file> <work dir>: one complete OBF generation (map, address, POI, transport, routing).
+# Runs with fixed_order.sh's classes, which must be next to the dist dir.
 # Prints wall time, peak memory of the process, the most heap in use after a garbage collection, and the file size.
 set -euo pipefail
 dist=$(cd "$1" && pwd); src=$(cd "$(dirname "$2")" && pwd)/$(basename "$2"); work=$3
 mkdir -p "$work"; cd "$work"
 ln -sf "$src" "$(basename "$src")"
 [ "$(uname)" = Darwin ] && timer="/usr/bin/time -l" || timer="/usr/bin/time -v"
-$timer java -Xmx${HEAP:-4g} -Xlog:gc:file=gc.log -cp "$dist/OsmAndMapCreator.jar:$dist/lib/*" \
+$timer java --patch-module java.base="$dist/../fixed-order/classes" -Xmx${HEAP:-4g} -Xlog:gc:file=gc.log -cp "$dist/OsmAndMapCreator.jar:$dist/lib/*" \
 	net.osmand.MainUtilities generate-obf "$(basename "$src")" > gen.log 2>&1
 if grep -A3 "Log exception" gen.log; then exit 1; fi
 python3 - <<'P'

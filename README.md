@@ -27,18 +27,14 @@ Everything ran on GitHub's hosted runners. The commits are pinned in [`scripts/v
 
 ## Run it yourself
 
-Needs JDK 17, Python 3 and about 10 GB of disk for a small state.
+Needs Linux, JDK 17, Python 3 and about 10 GB of disk for a small state.
 
 ```sh
 scripts/setup.sh work && scripts/build.sh work
 scripts/extract.sh north-america/us/new-hampshire
 pip install osmium==4.4.0
-mkdir -p split m-base m-patch m-separate
-python3 scripts/split_relations.py extracts/new-hampshire.osm.pbf split/new-hampshire.osm.pbf -list m-separate/relations.json
-scripts/gen.sh work/dist-base  extracts/new-hampshire.osm.pbf base     > m-base/generation.txt     && mv base/*.obf m-base/map.obf
-scripts/gen.sh work/dist-patch extracts/new-hampshire.osm.pbf patch    > m-patch/generation.txt    && mv patch/*.obf m-patch/map.obf
-scripts/gen.sh work/dist-patch split/new-hampshire.osm.pbf    separate > m-separate/generation.txt && mv separate/*.obf m-separate/map.obf
-scripts/compare.sh work/dist-patch m results/new-hampshire
+scripts/maps.sh work extracts/new-hampshire.osm.pbf maps "base patch separate"
+scripts/compare.sh work/dist-patch maps results/new-hampshire
 ```
 
 ## Data

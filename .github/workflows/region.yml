@@ -1,0 +1,73 @@
+name: Region
+# Make the maps of one region with upstream, the patch, and the patch on split relations, and compare them
+on:
+  workflow_call:
+    inputs:
+      region: {type: string, required: true}
+      runs: {type: string, required: true} # JSON list: the maps each runner makes, in this order
+permissions: {}
+jobs:
+  maps:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 358
+    strategy:
+      fail-fast: false
+      matrix:
+        order: ${{ fromJSON(inputs.runs) }}
+    env:
+      HEAP: 10g
+    steps:
+      - &evidence
+        run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+          echo "R=$(basename ${{ inputs.region }})" >> "$GITHUB_ENV"
+      - uses: actions/cache/restore@v4
+        with:
+          path: extracts
+          key: extract-261221-${{ inputs.region }}
+          fail-on-cache-miss: true
+      - run: evidence/scripts/extract.sh ${{ inputs.region }}
+      - &builds
+        uses: actions/download-artifact@v4
+        with: {name: builds}
+      - run: tar -xf builds.tar && rm builds.tar && df -h . && pip install -q --break-system-packages osmium==4.4.0
+      - run: evidence/scripts/maps.sh . extracts/$R.osm.pbf out "${{ matrix.order }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: times-${{ env.R }}-${{ strategy.job-index }}
+          path: |
+            out/*.txt
+            out/*.gz
+          retention-days: 30
+      # the first runner of each kind provides the maps to compare
+      - name: Remove the maps that another runner uploads
+        if: strategy.job-index > 0 && matrix.order != 'separate' && matrix.order != 'patch'
+        run: rm out/*.obf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maps-${{ env.R }}-${{ strategy.job-index }}
+          path: |
+            out/*.obf
+            out/relations.json
+          if-no-files-found: ignore
+          retention-days: 5
+          compression-level: 0
+
+  compare:
+    needs: maps
+    if: always()
+    runs-on: ubuntu-24.04-arm
+    env:
+      HEAP: 13g
+    steps:
+      - *evidence
+      - *builds
+      - run: tar -xf builds.tar && rm builds.tar
+      - uses: actions/download-artifact@v4
+        with: {pattern: "maps-${{ env.R }}-*", path: maps, merge-multiple: true}
+      - run: ls -la maps && evidence/scripts/compare.sh dist-patch maps results/$R
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: "results-${{ env.R }}", path: results, retention-days: 30}

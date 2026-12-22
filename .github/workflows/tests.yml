@@ -1,4 +1,5 @@
 name: Test suites
+# The project's own tests in a clean checkout
 on:
   push:
     branches: [multi-value-routes-evidence]
@@ -19,7 +20,7 @@ jobs:
           - {version: base-with-new-test, module: OsmAndServer}
     steps:
       - run: |
-          git clone -q --depth 1 -b multi-value-routes-evidence https://github.com/joelamos/OsmAnd-tools.git evidence
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
           echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
       - uses: actions/cache@v4
         with:

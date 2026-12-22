@@ -1,6 +1,6 @@
 """Rewrite an extract so that every route relation with lists becomes one relation per mode.
 
-split_relations.py in.osm.pbf out.osm.pbf [-list relations.json] [-fixture ids fixture.osm]
+split_relations.py in.osm.pbf out.osm.pbf [-list relations.json]
 
 This is the control for the comparison: it is written independently of the patch, from the tagging rules alone.
 The first mode (in alphabetical order of OsmAnd's name for it) keeps the id. The others get the next free ids, so that
@@ -63,13 +63,13 @@ class Ids(osmium.SimpleHandler):
         if parts:
             self.found.append(dict(id=r.id, route=r.tags['route'], network=r.tags.get('network'), name=r.tags.get('name'),
                                    ways=sorted({m.ref for m in r.members if m.type == 'w'}),
-                                   separate=[[p['route'], p.get('network')] for p in parts]))
+                                   separate=[]))
 
 
 class Write(osmium.SimpleHandler):
     def __init__(self, writer, ids):
         super().__init__()
-        self.w, self.ids = writer, ids
+        self.w, self.ids, self.found = writer, ids.ids, {f['id']: f for f in ids.found}
 
     def node(self, n):
         self.w.add_node(n)
@@ -87,6 +87,7 @@ class Write(osmium.SimpleHandler):
             while i and rid in self.ids:
                 rid += 1
             self.ids.add(rid)
+            self.found[r.id]['separate'].append([t['route'], t.get('network'), rid])
             self.w.add_relation(r.replace(id=rid, tags=t))
 
 
@@ -97,9 +98,9 @@ a.add_argument('-list')
 o = a.parse_args()
 ids = Ids()
 ids.apply_file(o.source)
+writer = osmium.SimpleWriter(o.target, overwrite=True)
+Write(writer, ids).apply_file(o.source)
+writer.close()
 if o.list:
     json.dump(ids.found, open(o.list, 'w'), indent=1, ensure_ascii=False)
 print(len(ids.found), 'relations with lists,', sum(len(f['separate']) for f in ids.found), 'separate relations')
-writer = osmium.SimpleWriter(o.target, overwrite=True)
-Write(writer, ids.ids).apply_file(o.source)
-writer.close()

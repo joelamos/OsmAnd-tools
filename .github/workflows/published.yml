@@ -16,7 +16,7 @@ jobs:
           - {map: Us_utah_northamerica_2.obf, routes: O10657432}
     steps:
       - run: |
-          git clone -q --depth 1 -b multi-value-routes-evidence https://github.com/joelamos/OsmAnd-tools.git evidence
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
           echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
       - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work
       - run: |

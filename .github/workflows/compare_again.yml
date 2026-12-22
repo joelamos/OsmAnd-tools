@@ -15,7 +15,7 @@ jobs:
       max-parallel: 6
       matrix:
         include:
-          - {run: 51104503435, region: europe/slovakia}
+          - {run: 51104503360, region: europe/united-kingdom/england/east-midlands}
     env:
       HEAP: 13g
     steps:

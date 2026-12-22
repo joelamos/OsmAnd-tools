@@ -55,6 +55,7 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 - *Lists*: route relations with several modes, or with several networks for their mode. *Not in upstream* and *not in patch*: those for which the apps find no route.
 - *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or node or a route object of a relation with lists, or a low-zoom line that is only divided in another way (see below).
+- *Not in patch*: these are incomplete in the extract, and OsmAnd leaves out any route relation with missing members.
 - *Differ from separate relations*: differences between the map of this extract and the map of the same extract with one relation per mode.
 
 ## Cost
@@ -122,11 +123,14 @@ A value counts as it would alone, also in two cases that may surprise:
 - A superroute refers to its members as `O123`, so it links to the first mode of a member with lists.
 - Not tested: a map of the whole planet, and relations that are completed through Overpass at the border of a map.
 
-Three things in upstream needed care, in both versions alike:
+Four things in upstream needed care, in both versions alike:
 
 - Java shuffles `Set.of(...)` at every start, and upstream uses the first match in `ClickableWayTags.CLICKABLE_TAGS` for the shield of a way. Two maps from the same code therefore differ on ways with both `mtb:scale` and `piste:type`. [`fixed_order.sh`](scripts/fixed_order.sh) gives Java a fixed order.
 - In a clean checkout, `collectMdpiIcons` deletes the `activities.json` that `collectActivities` has just copied, and all routes get `route_type=other`. [`build.sh`](scripts/build.sh) runs the two tasks in the order that keeps it.
-- The street in a POI's address can depend on the POIs before it: `IndexPoiCreator` looks up all streets with one `RoutingContext`, which unloads roads when it reaches its memory limit. The change adds POIs for routes, so another POI can get another street. `explain.py` counts these apart (*POIs with another street*). Without lists in the extract there is no such difference (see `ordinary.yml`).
+- The street in a POI's address can depend on the POIs before it: `IndexPoiCreator` looks up all streets with one `RoutingContext`, which unloads roads when it reaches its memory limit. The change adds POIs for routes, so another POI can get another street.
+- A way of a hiking route without a color gets that of a `colour` tag of its routes, but only if the map also has a hiking relation with an `osmc:symbol` of that color. With this change, a relation with lists can be the first such relation. In New South Wales it is the Great Blue Mountains Trail (`bicycle;foot`): 30 ways of other routes are now blue.
+
+`explain.py` counts the last two apart. They are effects of the separate relations too, and upstream's own code makes the same ones from those (see `ordinary.yml` above).
 
 ## Run it yourself
 

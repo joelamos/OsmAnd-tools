@@ -1,0 +1,39 @@
+name: Effects on other objects
+# Draw places where objects other than the relations with lists differ, from the maps of runs of large.yml and region.yml
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/effects.yml, scripts/render_effects.sh]
+permissions:
+  actions: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {region: new-south-wales, run: 51104503435}
+          - {region: new-york, run: 51183050935}
+    steps:
+      - run: git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: maps-${{ matrix.region }}-*
+          path: maps
+          merge-multiple: true
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends libegl1 libegl-mesa0 libgl1-mesa-dri \
+            libglu1-mesa libglx0 libopengl0 libfontconfig1 libice6 libsm6 libxext6 libxrender1 libx11-6 > /dev/null
+          curl -sSfL --retry 5 -o eyepiece https://builder.osmand.net/binaries/amd64-linux-clang/eyepiece_standalone
+          chmod +x eyepiece; sha256sum eyepiece; ls -la maps
+      - run: |
+          export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe EGL_PLATFORM=surfaceless
+          for v in base patch; do mkdir $v; mv maps/$v.obf $v/; done
+          evidence/scripts/render_effects.sh ${{ matrix.region }} || { tail -60 eyepiece.log; exit 1; }
+          for i in images/*-base.png; do cmp -s "$i" "${i/-base/-patch}" && echo "$i: same as with the patch"; done; ls images | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "effects-${{ matrix.region }}", path: images, retention-days: 30}

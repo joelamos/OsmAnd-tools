@@ -1,0 +1,60 @@
+2149:
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:         26520     3598295360  [J (java.base@17.0.21.1)
+   2:     111535556     2676853344  java.lang.Long (java.base@17.0.21.1)
+   3:       4577588     2044573928  [Ljava.lang.Object; (java.base@17.0.21.1)
+   4:      29523818     1180952720  java.util.LinkedHashMap$Entry (java.base@17.0.21.1)
+   5:      14438778     1089790520  [B (java.base@17.0.21.1)
+   6:      22291173      534988152  java.lang.String (java.base@17.0.21.1)
+   7:       5492696      530456776  [Ljava.util.HashMap$Node; (java.base@17.0.21.1)
+   8:       4747911      265883016  java.util.LinkedHashMap (java.base@17.0.21.1)
+   9:       4695084      262924704  net.osmand.osm.edit.Node
+  10:       4716306      113191344  java.util.ArrayList (java.base@17.0.21.1)
+  11:       2799864       89595648  rtree.Rect
+  12:       1742933       83660784  java.util.HashMap (java.base@17.0.21.1)
+  13:       2467739       78967648  java.util.HashMap$Node (java.base@17.0.21.1)
+  14:       1732853       69314120  net.osmand.obf.preparation.PropagateToNodes$PropagateRuleFromWayToNode
+  15:       2580434       61930416  rtree.LeafElement
+  16:       2258486       54203664  net.osmand.osm.RelationTagsPropagation$PropagateEntityTags
+  17:       2153232       51677568  net.osmand.osm.edit.Entity$EntityId
+  18:        802670       44949520  net.osmand.obf.preparation.PropagateToNodes$PropagateFromWayToNode
+  19:       1374887       32997288  net.osmand.osm.edit.Relation$RelationMember
+  20:        874807       27993824  net.osmand.obf.preparation.IndexRouteCreator$WayNodeId
+  21:       1736216       27779456  java.util.HashMap$EntrySet (java.base@17.0.21.1)
+  22:       1419070       22705120  java.util.LinkedHashMap$LinkedEntrySet (java.base@17.0.21.1)
+  23:       1360199       21763184  java.util.LinkedHashMap$LinkedValues (java.base@17.0.21.1)
+  24:        100005       17600880  [Lrtree.Element;
+  25:        302629       16947224  net.osmand.obf.preparation.DBStreetDAO$SimpleStreet
+  26:         77966       12622328  [I (java.base@17.0.21.1)
+  27:         15458        7525688  [F (java.base@17.0.21.1)
+  28:        230632        7380224  net.osmand.data.LatLon
+  29:        100001        6400064  rtree.Node
+  30:          5763        4697568  [D (java.base@17.0.21.1)
+  31:        100000        3200000  rtree.NodeValue
+  32:        119425        2866200  rtree.NonLeafElement
+  33:          5758        2394560  [Ljava.util.List; (java.base@17.0.21.1)
+  34:         13646        1965024  net.osmand.osm.PoiType
+  35:         28236        1807104  net.osmand.osm.edit.Way
+  36:         46981        1503392  net.osmand.osm.MapRenderingTypes$TagValuePattern
+  37:         51018        1224432  net.osmand.osm.RelationTagsPropagation$PropagateTagGroup
+  38:         13184        1160192  net.osmand.osm.MapRenderingTypes$MapRulType
+  39:         44230        1061520  gnu.trove.list.array.TIntArrayList
+  40:         26478         847296  gnu.trove.list.array.TLongArrayList
+  41:          8048         772608  net.osmand.osm.MapRenderingTypesEncoder$EntityConvert
+  42:          9341         672552  net.osmand.data.City
+  43:         10123         647872  net.osmand.osm.edit.Relation
+  44:         15531         621240  net.osmand.binary.RouteDataObject$RestrictionInfo
+  45:         12874         617952  net.osmand.render.RenderingRule
+  46:          5794         463520  net.osmand.data.TransportStop
+  47:         14118         451776  net.osmand.obf.preparation.PlaceNodeIndex$PlaceNode
+  48:         13393         428576  java.util.RegularEnumSet (java.base@17.0.21.1)
+  49:          6632         424448  net.osmand.data.Boundary
+  50:         10126         405040  java.util.TreeMap$Entry (java.base@17.0.21.1)
+  51:         12875         370720  [Lnet.osmand.render.RenderingRuleProperty;
+  52:         11137         356384  java.util.concurrent.ConcurrentHashMap$Node (java.base@17.0.21.1)
+  53:          2854         351024  java.lang.Class (java.base@17.0.21.1)
+  54:          6635         318480  net.osmand.data.Multipolygon
+  55:          9923         317536  net.osmand.osm.MapRoutingTypes$MapRouteType
+  56:          8274         264768  net.osmand.data.Ring
+  57:          5074         243552  net.osmand.obf.preparation.IndexPoiCreator$PoiAdditionalType

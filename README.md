@@ -88,9 +88,18 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 The maps of New York and Niedersachsen, made with a swap file, grow from 1,212.5 to 1,213.1 MB (+0.05%) and from 1,245.6 to 1,245.7 MB (+0.01%).
 
-Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit, which Java fills before it collects garbage, so it says little about small differences.
+Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. North-east England was timed again on two more runners ([`times.yml`](.github/workflows/times.yml)), because the patch took 4.6% longer in the first pair of runs. Peak memory is that of the whole process with a 10 GB heap limit, which Java fills before it collects garbage, so it says little about small differences.
 
-The memory that the objects really need is measured by [`memory.yml`](.github/workflows/memory.yml), which makes Java collect all garbage over and over during the step that needs the most. In Utah, with 59 relations with lists, that is 5,436 MB for upstream and 5,443 MB for the patch when the step begins (+0.1%), and at most 5,685 and 5,688 MB ([results](results/memory)).
+The change needs slightly more memory, which matters if a map only just fits. Niedersachsen, the largest map here, is at the limit of a 13 GB heap: upstream finished once, with 13,306 of 13,312 MiB in use after a garbage collection, while the patch ran out of memory twice and the patch on separate relations once ([logs](results/memory/niedersachsen-13g.txt)). With 18 GB all three finished.
+
+To see how much more it is, [`memory.yml`](.github/workflows/memory.yml) samples the live Java heap while the R-trees of the map are packed, the step in which these runs failed. Java collects all garbage before each sample. [All samples](results/memory) are in bytes:
+
+| Region | Lists | Live heap when the step begins, upstream | Patch | Difference | Highest sample, upstream | Patch |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| niedersachsen | 7 | 12,462 MiB | 12,464 MiB | +1.4 MiB (+0.01%) | 13,183 MiB | 13,163 MiB |
+| utah | 59 | 5,185 MiB | 5,191 MiB | +6.1 MiB (+0.12%) | 5,413 MiB | 5,414 MiB |
+
+The samples are up to 19 seconds apart, so the highest ones miss short peaks and differ by chance. They don't show how large the heap must be.
 
 Drawing takes as long as before. [`render_time.sh`](scripts/render_time.sh) drew four views of each trail six times with either map, which includes starting the renderer and reading the map: about 2.0 s for Utah ([times](results/utah/render-times.txt)) and 2.2 s for New Hampshire ([times](results/new-hampshire/render-times.txt)), with medians at most 0.02 s apart, less than the spread of either.
 
@@ -116,7 +125,7 @@ The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The ma
 
 - **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists. Below zoom 13 OsmAnd joins touching ways with equal tags into one line, and a way that gets route tags no longer joins its neighbours. This part is a heuristic, and the comparison with separate relations is the stricter one. Such lines must be covered completely by lines of the other map with the same main tags and zooms, within the 3 pixels that OsmAnd simplifies lines by. Their other tags may only differ in that one of the lines has fewer, because joined lines keep only the names they have in common, or those of the first way if they share a name in one language. A line may also run along a way of a relation with lists: a line of the patch only if that way has all its tags. Nodes that are members get the tags of the route too, as in any route relation, and OsmAnd stores the tags of a node with the roads through it.
 - **patch and separate**: nothing may differ, apart from relation ids and the ids generated for route objects.
-- **upstream and patch without lists**: [`ordinary.yml`](.github/workflows/ordinary.yml) makes a map from the separate relations with upstream's code too. It must be the same as that of the patch, including all ids. It is for the five regions tried: New Hampshire, Utah, Michigan, New South Wales and Slovakia (`without-lists.txt` in their results).
+- **upstream and patch without lists**: [`ordinary.yml`](.github/workflows/ordinary.yml) makes a map from the separate relations with upstream's code too. Every object must be the same as in the map of the patch, including all ids. That is so in the seven regions tried: New Hampshire, Utah, Michigan, New York, New South Wales, Slovakia and Niedersachsen (`without-lists.txt` in their results). The files still differ in some bytes, as the last line of each result says.
 
 `split_relations.py` was written from the tagging rules and doesn't use the code under test. It splits relations with `type=route` that have several modes, or several networks of which OsmAnd ranks at least one. Superroutes with lists stay as they are in all three maps, because the change doesn't cover them. The unit test has cases that real data may not have, such as empty and repeated values.
 

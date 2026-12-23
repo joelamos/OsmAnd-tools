@@ -1,14 +1,14 @@
-2216:
+2189:
  num     #instances         #bytes  class name (module)
 -------------------------------------------------------
    1:          1195     1765643744  [J (java.base@17.0.21.1)
    2:      57592519     1382220456  java.lang.Long (java.base@17.0.21.1)
    3:       2653717     1022675232  [Ljava.lang.Object; (java.base@17.0.21.1)
-   4:       2868178      330535440  [B (java.base@17.0.21.1)
+   4:       2868276      330534720  [B (java.base@17.0.21.1)
    5:       2014681      167089568  [Ljava.util.HashMap$Node; (java.base@17.0.21.1)
-   6:       2705602       86579264  rtree.Rect
+   6:       2721522       87088704  rtree.Rect
    7:       1707390       81954720  java.util.HashMap (java.base@17.0.21.1)
-   8:       3116456       74794944  java.lang.String (java.base@17.0.21.1)
+   8:       3116555       74797320  java.lang.String (java.base@17.0.21.1)
    9:       1701281       68051240  net.osmand.obf.preparation.PropagateToNodes$PropagateRuleFromWayToNode
   10:       2750032       66000768  java.util.ArrayList (java.base@17.0.21.1)
   11:       1993873       63803936  java.util.HashMap$Node (java.base@17.0.21.1)
@@ -40,7 +40,7 @@
   37:         13393         428576  java.util.RegularEnumSet (java.base@17.0.21.1)
   38:          4847         426536  net.osmand.osm.MapRenderingTypes$MapRulType
   39:         12875         370720  [Lnet.osmand.render.RenderingRuleProperty;
-  40:          2854         351176  java.lang.Class (java.base@17.0.21.1)
+  40:          2852         350952  java.lang.Class (java.base@17.0.21.1)
   41:          9852         315264  java.util.concurrent.ConcurrentHashMap$Node (java.base@17.0.21.1)
   42:           282         225872  [D (java.base@17.0.21.1)
   43:          2587         165568  gnu.trove.map.hash.TIntObjectHashMap

@@ -1,6 +1,7 @@
 name: Compare the largest maps
 # with a larger heap and a second swap file: these two states need more memory than the 16 GB of a runner. Java runs out of
-# memory with a heap of 10 GB, as for the other maps, and for Niedersachsen also with 13 GB, in the last step.
+# memory with the heap of 10 GB that the other maps have. With 13 GB, Niedersachsen just fits with upstream, but not with
+# the patch (results/memory/niedersachsen-13g.txt).
 # The times of these runs mean nothing, only the maps count.
 on:
   push:

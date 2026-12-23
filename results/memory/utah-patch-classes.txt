@@ -1,14 +1,14 @@
-2803:
+2323:
  num     #instances         #bytes  class name (module)
 -------------------------------------------------------
    1:          1195     1765643744  [J (java.base@17.0.21.1)
    2:      57593423     1382242152  java.lang.Long (java.base@17.0.21.1)
    3:       2661220     1023095456  [Ljava.lang.Object; (java.base@17.0.21.1)
-   4:       2890301      331641032  [B (java.base@17.0.21.1)
+   4:       2890287      331640032  [B (java.base@17.0.21.1)
    5:       2021143      167869760  [Ljava.util.HashMap$Node; (java.base@17.0.21.1)
-   6:       2694452       86222464  rtree.Rect
+   6:       2714476       86863232  rtree.Rect
    7:       1707390       81954720  java.util.HashMap (java.base@17.0.21.1)
-   8:       3154801       75715224  java.lang.String (java.base@17.0.21.1)
+   8:       3154787       75714888  java.lang.String (java.base@17.0.21.1)
    9:       1701281       68051240  net.osmand.obf.preparation.PropagateToNodes$PropagateRuleFromWayToNode
   10:       2757568       66181632  java.util.ArrayList (java.base@17.0.21.1)
   11:       1644231       65769240  java.util.LinkedHashMap$Entry (java.base@17.0.21.1)

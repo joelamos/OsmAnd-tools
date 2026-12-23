@@ -1,0 +1,32 @@
+Niedersachsen with a heap of 13 GB (run 51129543095): what generation.txt and the generator's logs say. swap_mb is what the runner had swapped after the run.
+
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 13g
+1 base Niedersachsen.obf seconds=6357.0 rss_mb=14137 heap_mb=13306 bytes=1245600404 swap_mb=212
+2 patch  swap_mb=244
+    Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+    	at rtree.NonLeafElement.simpleMerge(NonLeafElement.java:117)
+    	at rtree.NonLeafElement.twoWayMerge(NonLeafElement.java:101)
+    	at rtree.Pack.packRec(Pack.java:167)
+    	at rtree.Pack.packTree(Pack.java:105)
+    	at rtree.Pack.packTree(Pack.java:77)
+    	at net.osmand.obf.preparation.AbstractIndexPartCreator.packRtreeFile(AbstractIndexPartCreator.java:108)
+
+runner 2: Neoverse-V3, 4 cores, 15941 MB, heap 13g
+1 patch  swap_mb=188
+    Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+    	at rtree.Pack.packTree(Pack.java:77)
+    	at net.osmand.obf.preparation.AbstractIndexPartCreator.packRtreeFile(AbstractIndexPartCreator.java:108)
+    	at net.osmand.obf.preparation.IndexVectorMapCreator.packRtreeFiles(IndexVectorMapCreator.java:1482)
+    	at net.osmand.obf.preparation.IndexCreator.generateIndexes(IndexCreator.java:634)
+    	at net.osmand.obf.preparation.IndexCreator.generateIndexes(IndexCreator.java:516)
+    	at net.osmand.MainUtilities.generateObf(MainUtilities.java:455)
+
+runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 13g
+1 separate  swap_mb=165
+    Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+    	at rtree.NonLeafElement.simpleMerge(NonLeafElement.java:117)
+    	at rtree.NonLeafElement.twoWayMerge(NonLeafElement.java:101)
+    	at rtree.Pack.packRec(Pack.java:167)
+    	at rtree.Pack.packTree(Pack.java:105)
+    	at rtree.Pack.packTree(Pack.java:77)
+    	at net.osmand.obf.preparation.AbstractIndexPartCreator.packRtreeFile(AbstractIndexPartCreator.java:108)

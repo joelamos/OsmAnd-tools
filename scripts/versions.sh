@@ -1,7 +1,7 @@
-# the commits compared here
-BASE=5c5826f47561f573d3b4d8a67d408ef520a6d0cf      # osmandapp/OsmAnd-tools master
-PATCH=f408179b346ffc4b7e1e243b396459202f5d549f      # the results were made with 8be9388, which has the same code and another commit message
-ANDROID=270c468e1dfb461a752533d226dd10446fb1b314   # osmandapp/OsmAnd master
-RESOURCES=ea843b98e2c27edf4a2d69383871e95afa90eb79 # osmandapp/OsmAnd-resources master
+# the commits compared in results/rebased; the 16 regions were compared with those in results/versions-16-regions.txt
+BASE=1932099a6b348c5681d3a8c0ef54d0bc83b82734      # osmandapp/OsmAnd-tools master
+PATCH=85e1cad608959a93c91151f138fcaeba9b2652c3
+ANDROID=75ec77fbbff103a8586c585d6dd891d630bbd1f7   # osmandapp/OsmAnd master
+RESOURCES=494d6507e1126132c76c9416eef81af999af9f93 # osmandapp/OsmAnd-resources master
 MISC=3fa7f2334740b3de68cd604725ebd02dc114d205      # osmandapp/OsmAnd-misc master, for the boundaries of its maps of England
 EXTRACTS=261221                                    # date of the Geofabrik extracts

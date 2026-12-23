@@ -2,7 +2,7 @@
 
 This branch holds the scripts, workflows and results behind the pull request that makes OsmAndMapCreator read lists in route relations, such as `route=bicycle;foot` + `network=rcn;rwn`. It shares no history with OsmAnd-tools and isn't meant to be merged.
 
-Everything ran on GitHub's hosted runners. The commits are pinned in [`scripts/versions.sh`](scripts/versions.sh): upstream `master`, the branch based on it, and the OsmAnd and OsmAnd-resources commits that both were built with. The extracts are Geofabrik's, dated 2026-12-21.
+Everything ran on GitHub's hosted runners. The 16 regions were compared with the commits in [`versions-16-regions.txt`](results/versions-16-regions.txt): upstream `master`, the branch based on it, and the OsmAnd and OsmAnd-resources commits that both were built with. The branch was rebased later, and [some checks were repeated](#after-the-rebase) with the commits in [`scripts/versions.sh`](scripts/versions.sh). The extracts are Geofabrik's, dated 2026-12-21.
 
 ## What users see
 
@@ -159,6 +159,17 @@ Drawing takes as long as before. [`render_time.sh`](scripts/render_time.sh) drew
 [`tests.txt`](results/tests.txt): the test suites of the four Java modules pass with and without the change (23 of their tests are skipped in both). On upstream's code, 66 of the 252 new test results fail.
 
 Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need different `route_id`s, because the apps join all geometry with the same `route_id` and `route_type`. [`two_modes.sh`](scripts/two_modes.sh) makes small maps with such routes and opens them ([results](results/two-modes/opened.txt)). A route with a name and `ref` opens at twice its length there, with one relation and with two: the apps also join routes that share both. This only happens to lines of a few points, because the apps remove most repeated points.
+
+## After the rebase
+
+The branch was rebased onto a newer upstream `master` after the 16 regions had been compared. The only conflict was in `RelationTagsPropagation`: upstream now also writes the names of areas along their borders, with the tags of the relation, which the change had moved into a loop. The rest of the change is the same.
+
+These checks were repeated with the rebased branch, and with the OsmAnd and OsmAnd-resources of that day ([`rebased.yml`](.github/workflows/rebased.yml), [`tests.yml`](.github/workflows/tests.yml)):
+
+- The test suites of the four modules pass with and without the change, and the same 66 results of the new test fail on upstream's code ([`tests.txt`](results/rebased/tests.txt)).
+- New Hampshire, Utah, North-east England and Unterfranken, with 108 of the 332 relations: again no difference between the maps with lists and with separate relations, none that is unexplained against upstream, and the same map, including all ids, from upstream's code on separate relations ([results](results/rebased)).
+
+The other 12 regions, the times and the memory weren't repeated.
 
 ## How the comparison works
 

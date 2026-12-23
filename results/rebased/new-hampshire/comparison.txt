@@ -1,0 +1,183 @@
+== Upstream and patch, same extract
+map objects: 1763549, 1763811
+poi objects: 156328, 156393
+road objects: 399570, 399570
+only in first (-) or second (+): {+map=595, +poi=86, +road=138, -map=333, -poi=21, -road=138}
+address bytes equal: true AddressRegion 10968057 c559c60645cec30c
+transport bytes equal: true TransportIndex 196107 71998e72fda4c6d2
+{'-map way': 321, '-map route': 12, '-poi way': 17, '-poi route': 4, '-road way': 138, '+map route': 264, '+map way': 331, '+poi route': 69, '+poi way': 17, '+road way': 138}
+ways and nodes with a changed object: 298 | objects without a counterpart of the same geometry: 26
+    13 map +bicycle_colour=*
+   222 map +bicycle_mtb:name=*
+   103 map +bicycle_name=*
+    25 map +bicycle_operator=*
+   277 map +bicycle_osmc_text=*
+   278 map +bicycle_osmc_textcolor=*
+     3 map -color_yellow=*
+    55 map +hiking_network=rwn
+   233 map +hiking_network=lwn
+   271 map +hiking_osmc_background=*
+     7 map +hiking_osmc_foreground=*
+    51 map +hiking_osmc_waycolor=*
+    13 map +hiking_route_colour=*
+   325 map +hiking_route_name=*
+    25 map +hiking_route_operator=*
+   222 map +hiking_route_osmc_text=*
+   223 map +hiking_route_osmc_textcolor=*
+     7 map +main:highway=*
+     5 map -main:highway=*
+   225 map +main:network_lwn=*
+     5 map +main:osmand_highway=*
+     3 map -main:osmand_highway=*
+   102 map +main:route_bicycle=*
+   317 map +main:route_hiking=*
+   215 map +main:route_mtb=*
+     3 map +main:route_railway=*
+     1 map -main:route_railway=*
+    12 map +name=*
+     4 map -name=*
+    54 map +network=rcn
+   243 map +network=lcn
+     9 map +osmand_highway_integrity=*
+     5 map -osmand_highway_integrity=*
+   326 map +osmc_background=*
+     7 map +osmc_foreground=*
+   280 map +osmc_stub_name=*
+     1 map -osmc_stub_name=*
+    48 map +osmc_waycolor=*
+   103 map +route_bicycle_1=*
+   103 map +route_bicycle_1_name=*
+    54 map +route_bicycle_1_network=rcn
+    38 map +route_bicycle_1_network=lcn
+    25 map +route_bicycle_1_operator=*
+   103 map +route_bicycle_1_osmc_background=*
+     7 map +route_bicycle_1_osmc_foreground=*
+   103 map +route_bicycle_1_osmc_stub_name=*
+    48 map +route_bicycle_1_osmc_stub_name_v2=*
+    55 map +route_bicycle_1_osmc_text=*
+    55 map +route_bicycle_1_osmc_textcolor=*
+    48 map +route_bicycle_1_osmc_waycolor=*
+   326 map +route_hiking_1=*
+    13 map +route_hiking_1_colour=*
+   325 map +route_hiking_1_name=*
+    55 map +route_hiking_1_network=rwn
+   233 map +route_hiking_1_network=lwn
+    25 map +route_hiking_1_operator=*
+   271 map +route_hiking_1_osmc_background=*
+     7 map +route_hiking_1_osmc_foreground=*
+   271 map +route_hiking_1_osmc_stub_name=*
+    48 map +route_hiking_1_osmc_stub_name_v2=*
+   222 map +route_hiking_1_osmc_text=*
+   223 map +route_hiking_1_osmc_textcolor=*
+    48 map +route_hiking_1_osmc_waycolor=*
+     5 map +route_hiking_2=*
+     5 map +route_hiking_2_name=*
+     5 map +route_hiking_2_network=lwn
+     5 map +route_hiking_2_osmc_background=*
+     5 map +route_hiking_2_osmc_stub_name=*
+     5 map +route_hiking_2_osmc_text=*
+     5 map +route_hiking_2_osmc_textcolor=*
+   223 map +route_mtb_1=*
+   222 map +route_mtb_1_mtb:name=*
+   222 map +route_mtb_1_name=*
+   205 map +route_mtb_1_network=lcn
+   223 map +route_mtb_1_osmc_background=*
+   223 map +route_mtb_1_osmc_stub_name=*
+   222 map +route_mtb_1_osmc_text=*
+   223 map +route_mtb_1_osmc_textcolor=*
+     5 map +route_mtb_2=*
+     5 map +route_mtb_2_mtb:name=*
+     5 map +route_mtb_2_name=*
+     5 map +route_mtb_2_network=lcn
+     5 map +route_mtb_2_osmc_background=*
+     5 map +route_mtb_2_osmc_stub_name=*
+     5 map +route_mtb_2_osmc_text=*
+     5 map +route_mtb_2_osmc_textcolor=*
+     5 map +shield_bg=*
+     3 map -shield_bg=*
+     5 map +shield_fg=*
+     3 map -shield_fg=*
+     5 map +shield_stub_name=*
+     3 map -shield_stub_name=*
+     5 map +snowmobile=*
+     3 map -snowmobile=*
+    14 poi +network_lcn=*
+     3 poi +network_rcn=*
+    21 road +network=rcn
+   109 road +network=lcn
+    46 road +route_bicycle=*
+    46 road +route_bicycle_1=*
+    46 road +route_bicycle_1_name=*
+    21 road +route_bicycle_1_network=rcn
+    21 road +route_bicycle_1_network=lcn
+    25 road +route_bicycle_1_operator=*
+    46 road +route_bicycle_1_osmc_background=*
+     3 road +route_bicycle_1_osmc_foreground=*
+    46 road +route_bicycle_1_osmc_stub_name=*
+    21 road +route_bicycle_1_osmc_text=*
+    21 road +route_bicycle_1_osmc_textcolor=*
+    25 road +route_bicycle_1_osmc_waycolor=*
+    46 road +route_bicycle_1_relation_id=*
+    25 road +route_bicycle_1_symbol=*
+     4 road +route_bicycle_1_website=*
+    21 road +route_bicycle_1_wikipedia=*
+   138 road +route_hiking=*
+   138 road +route_hiking_1=*
+     5 road +route_hiking_1_colour=*
+   138 road +route_hiking_1_name=*
+    21 road +route_hiking_1_network=rwn
+    96 road +route_hiking_1_network=lwn
+    25 road +route_hiking_1_operator=*
+   117 road +route_hiking_1_osmc_background=*
+     3 road +route_hiking_1_osmc_foreground=*
+   117 road +route_hiking_1_osmc_stub_name=*
+    92 road +route_hiking_1_osmc_text=*
+    92 road +route_hiking_1_osmc_textcolor=*
+    25 road +route_hiking_1_osmc_waycolor=*
+   138 road +route_hiking_1_relation_id=*
+    25 road +route_hiking_1_symbol=*
+     4 road +route_hiking_1_website=*
+    21 road +route_hiking_1_wikipedia=*
+     3 road +route_hiking_2=*
+     3 road +route_hiking_2_name=*
+     3 road +route_hiking_2_network=lwn
+     3 road +route_hiking_2_osmc_background=*
+     3 road +route_hiking_2_osmc_stub_name=*
+     3 road +route_hiking_2_osmc_text=*
+     3 road +route_hiking_2_osmc_textcolor=*
+     3 road +route_hiking_2_relation_id=*
+    92 road +route_mtb=*
+    92 road +route_mtb_1=*
+    92 road +route_mtb_1_name=*
+    88 road +route_mtb_1_network=lcn
+    92 road +route_mtb_1_osmc_background=*
+    92 road +route_mtb_1_osmc_stub_name=*
+    92 road +route_mtb_1_osmc_text=*
+    92 road +route_mtb_1_osmc_textcolor=*
+    92 road +route_mtb_1_relation_id=*
+     3 road +route_mtb_2=*
+     3 road +route_mtb_2_name=*
+     3 road +route_mtb_2_network=lcn
+     3 road +route_mtb_2_osmc_background=*
+     3 road +route_mtb_2_osmc_stub_name=*
+     3 road +route_mtb_2_osmc_text=*
+     3 road +route_mtb_2_osmc_textcolor=*
+     3 road +route_mtb_2_relation_id=*
+low-zoom lines divided in another way, of the same kind in the same places: 8
+POIs with another street: 0
+ways of other relations with a colour that upstream leaves out: 0 []
+NOT EXPLAINED: 0
+
+== Patch, extract with lists and extract with separate relations
+map objects: 1763811, 1763811
+poi objects: 156393, 156393
+road objects: 399570, 399570
+only in first (-) or second (+): {}
+address bytes equal: true AddressRegion 10968057 c559c60645cec30c
+transport bytes equal: true TransportIndex 196107 71998e72fda4c6d2
+
+== Routes opened with TravelObfGpxBuilder
+base: 24 of 29 relations with lists not found, 5 routes opened
+patch: 0 of 29 relations with lists not found, 58 routes opened
+patch and separate: same routes, networks and lengths
+Exit status: 0

@@ -343,6 +343,7 @@ low-zoom lines divided in another way, of the same kind in the same places: 32
 POIs with another street: 1
    -poi	1422168823	addr_street=44th Street Southwest|bicycle_designated=designated|bridge_bicycle=yes|foot_designated=designated|name=Kent Trails|network_lcn=lcn|surface_asphalt=asphalt|type=man_made/bridge|width=3	42.8832835587032,-85.734423995018
    +poi	1422168823	bicycle_designated=designated|bridge_bicycle=yes|foot_designated=designated|name=Kent Trails|network_lcn=lcn|surface_asphalt=asphalt|type=man_made/bridge|width=3	42.8832835587032,-85.734423995018
+ways of other relations with a colour that upstream leaves out: 0 []
 NOT EXPLAINED: 0
 
 == Patch, extract with lists and extract with separate relations

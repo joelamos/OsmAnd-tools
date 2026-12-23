@@ -1,0 +1,15 @@
+O3308031 | Kiessee-Rundkurs 2a | routes_cycling road_cycling | no network | 2.2 km, 1 segments, 98 points | tap: road_cycling, walking
+O3308034 | Kiessee-Rundkurs 2a | routes_foot walking | no network | 2.2 km, 1 segments, 98 points | tap: road_cycling, walking
+O3308032 | Kiessee-Rundkurs 2b | routes_cycling road_cycling | no network | 2.2 km, 1 segments, 117 points | tap: road_cycling, walking
+O3308035 | Kiessee-Rundkurs 2b | routes_foot walking | no network | 2.2 km, 1 segments, 117 points | tap: road_cycling, walking
+O3758323 | Bornhorst pur | routes_cycling road_cycling | lcn | 14.9 km, 1 segments, 281 points | tap: hiking, road_cycling
+O3758324 | Bornhorst pur | routes_foot hiking | no network | 14.9 km, 1 segments, 281 points | tap: hiking, road_cycling
+O3758325 | not found
+O8503195 | Nordic-Walking-Runde 7 | routes_foot hiking | Nordic-Walking-Park Dammer Berge | 6.2 km, 2 segments, 124 points | tap: , hiking
+O8503196 | Nordic-Walking-Runde 7 | routes_other  | Nordic-Walking-Park Dammer Berge | 6.2 km, 2 segments, 124 points | tap: , hiking
+O8503214 | Nordic-Walking-Runde 8 | routes_foot hiking | Nordic-Walking-Park Dammer Berge | 8.7 km, 1 segments, 119 points | tap: , hiking
+O8503215 | Nordic-Walking-Runde 8 | routes_other  | Nordic-Walking-Park Dammer Berge | 8.7 km, 1 segments, 119 points | tap: , hiking
+O8503225 | Nordic-Walking-Runde 9 | routes_foot hiking | Nordic-Walking-Park Dammer Berge | 7.9 km, 1 segments, 99 points | tap: , hiking
+O8503226 | Nordic-Walking-Runde 9 | routes_other  | Nordic-Walking-Park Dammer Berge | 7.9 km, 1 segments, 99 points | tap: , hiking
+O16174190 | Borkumer Meilenlauf | routes_foot hiking | lwn | 11.0 km, 1 segments, 304 points | tap: hiking, road_running
+O16174191 | Borkumer Meilenlauf | routes_foot road_running | no network | 11.0 km, 1 segments, 304 points | tap: hiking, road_running

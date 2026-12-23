@@ -1,0 +1,94 @@
+O1502196 | South County Trailway | routes_foot hiking | rcn | 23.2 km, 1 segments, 367 points | tap: hiking
+O6062261 | not found
+O6362938 | Old Croton Aqueduct Trail | routes_foot hiking | no network | 45.5 km, 2 segments, 1024 points | tap: hiking
+O7112178 | Sterling Lake Loop | routes_foot hiking | no network | 6.5 km, 1 segments, 220 points | tap: hiking
+O7117067 | Hutchinson Trail | routes_foot hiking | lwn | 3.0 km, 1 segments, 143 points | tap: hiking
+O7726727 | Sterling Valley Loop | routes_foot hiking | lwn | 9.5 km, 1 segments, 190 points | tap: hiking
+O7726824 | Hogback Mountain Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 43 points | tap: hiking
+O7743312 | Lakeville Trail | routes_foot hiking | lwn | 0.8 km, 1 segments, 39 points | tap: hiking
+O9767000 | not found
+O9973413 | not found
+O9979694 | not found
+O9996805 | not found
+O11126038 | not found
+O11126062 | not found
+O11134030 | not found
+O11592924 | not found
+O11654296 | not found
+O11654337 | not found
+O11693643 | not found
+O11704374 | not found
+O11784832 | Pharaoh Lake Trail | routes_foot hiking | lwn, lwn;lhn | 3.9 km, 1 segments, 62 points | tap: hiking
+O11963158 | not found
+O12036571 | not found
+O12210408 | not found
+O14345271 | not found
+O19652371 | not found
+O19652372 | not found
+O19652373 | not found
+O19652374 | not found
+O19652375 | not found
+O19731933 | not found
+O19731934 | not found
+O19731935 | not found
+O19732090 | Meadow Trail | routes_foot hiking | no network | 0.5 km, 1 segments, 33 points | tap: hiking
+O19779723 | not found
+O19878833 | Christopher Barry Orange Loop | routes_foot hiking | no network | 0.5 km, 1 segments, 30 points | tap: hiking
+O19878834 | Blue Loop | routes_foot hiking | no network | 2.3 km, 1 segments, 148 points | tap: hiking
+O19879761 | Purple Loop | routes_foot hiking | no network | 1.2 km, 1 segments, 92 points | tap: hiking
+O19888933 | Yellow Loop | routes_foot hiking | no network | 1.6 km, 1 segments, 123 points | tap: hiking
+O19888942 | Red Loop | routes_foot hiking | no network | 1.7 km, 1 segments, 131 points | tap: hiking
+O19931834 | Red Loop | routes_foot hiking | no network | 1.1 km, 1 segments, 96 points | tap: hiking
+O19931930 | Parkway Trail | routes_foot hiking | no network | 1.6 km, 1 segments, 134 points | tap: hiking
+O19932005 | Legacy Trail | routes_foot hiking | no network | 0.5 km, 1 segments, 46 points | tap: hiking
+O19932006 | Manor Street Trail | routes_foot hiking | no network | 0.4 km, 1 segments, 36 points | tap: hiking
+O19932007 | Strang Trail | routes_foot hiking | no network | 0.9 km, 1 segments, 77 points | tap: hiking
+O19933842 | Woodlands Trail | routes_foot hiking | no network | 1.2 km, 1 segments, 106 points | tap: hiking
+O19933843 | Hunter Brook Trail | routes_foot hiking | no network | 1.0 km, 1 segments, 95 points | tap: hiking
+O19980670 | Yellow Trail | routes_foot hiking | no network | 1.5 km, 1 segments, 83 points | tap: hiking
+O20041583 | White Trail | routes_foot hiking | no network | 4.7 km, 1 segments, 274 points | tap: hiking
+O20048193 | not found
+O20048194 | not found
+O20048195 | not found
+O20048196 | not found
+O20048197 | not found
+O20048218 | not found
+O20048219 | not found
+O20048220 | not found
+O20235671 | not found
+O20258187 | not found
+O20599916 | Yellow Trail | routes_foot hiking | no network | 4.7 km, 1 segments, 286 points | tap: hiking
+O20726503 | not found
+O20726795 | not found
+O20726796 | not found
+O20726932 | not found
+O20726933 | not found
+O20726940 | not found
+O20726952 | not found
+O20726953 | not found
+O20726967 | not found
+O20732022 | not found
+O20732026 | not found
+O20732068 | not found
+O20732069 | not found
+O20732070 | not found
+O20732090 | not found
+O20732103 | not found
+O20809876 | not found
+O20809877 | not found
+O20809878 | not found
+O20809887 | not found
+O20809888 | not found
+O20809889 | not found
+O20809892 | not found
+O20809893 | not found
+O20809894 | not found
+O20809901 | not found
+O20809902 | not found
+O21119729 | not found
+O21119730 | not found
+O21119731 | not found
+O21119738 | not found
+O21119741 | not found
+O21185431 | Kate Kennard Trail | routes_foot hiking | no network | 1.4 km, 1 segments, 65 points | tap: hiking
+O21690484 | not found

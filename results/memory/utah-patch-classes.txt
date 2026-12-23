@@ -1,0 +1,60 @@
+2803:
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:          1195     1765643744  [J (java.base@17.0.21.1)
+   2:      57593423     1382242152  java.lang.Long (java.base@17.0.21.1)
+   3:       2661220     1023095456  [Ljava.lang.Object; (java.base@17.0.21.1)
+   4:       2890301      331641032  [B (java.base@17.0.21.1)
+   5:       2021143      167869760  [Ljava.util.HashMap$Node; (java.base@17.0.21.1)
+   6:       2694452       86222464  rtree.Rect
+   7:       1707390       81954720  java.util.HashMap (java.base@17.0.21.1)
+   8:       3154801       75715224  java.lang.String (java.base@17.0.21.1)
+   9:       1701281       68051240  net.osmand.obf.preparation.PropagateToNodes$PropagateRuleFromWayToNode
+  10:       2757568       66181632  java.util.ArrayList (java.base@17.0.21.1)
+  11:       1644231       65769240  java.util.LinkedHashMap$Entry (java.base@17.0.21.1)
+  12:       1993873       63803936  java.util.HashMap$Node (java.base@17.0.21.1)
+  13:       2542897       61029528  rtree.LeafElement
+  14:        816284       45711904  net.osmand.obf.preparation.PropagateToNodes$PropagateFromWayToNode
+  15:       1704629       27274064  java.util.HashMap$EntrySet (java.base@17.0.21.1)
+  16:        395284       22135904  java.util.LinkedHashMap (java.base@17.0.21.1)
+  17:         99999       17599824  [Lrtree.Element;
+  18:        410558       13137856  net.osmand.obf.preparation.IndexRouteCreator$WayNodeId
+  19:         55178       11530536  [I (java.base@17.0.21.1)
+  20:        201062       11259472  net.osmand.osm.edit.Node
+  21:         15457        7525672  [F (java.base@17.0.21.1)
+  22:        124267        6958952  net.osmand.obf.preparation.DBStreetDAO$SimpleStreet
+  23:         99999        6399936  rtree.Node
+  24:        193727        4649448  net.osmand.osm.RelationTagsPropagation$PropagateEntityTags
+  25:        123510        3952320  net.osmand.data.LatLon
+  26:         99999        3199968  rtree.NodeValue
+  27:        117826        2827824  rtree.NonLeafElement
+  28:        106798        2563152  net.osmand.osm.edit.Entity$EntityId
+  29:        132995        2127920  java.util.LinkedHashMap$LinkedEntrySet (java.base@17.0.21.1)
+  30:        128599        2057584  java.util.LinkedHashMap$LinkedValues (java.base@17.0.21.1)
+  31:         13646        1965024  net.osmand.osm.PoiType
+  32:         38677        1237664  net.osmand.osm.MapRenderingTypes$TagValuePattern
+  33:         38734         929616  net.osmand.osm.edit.Relation$RelationMember
+  34:          8048         772608  net.osmand.osm.MapRenderingTypesEncoder$EntityConvert
+  35:         29003         696072  gnu.trove.list.array.TIntArrayList
+  36:         12874         617952  net.osmand.render.RenderingRule
+  37:          4880         429440  net.osmand.osm.MapRenderingTypes$MapRulType
+  38:         13393         428576  java.util.RegularEnumSet (java.base@17.0.21.1)
+  39:         12875         370720  [Lnet.osmand.render.RenderingRuleProperty;
+  40:          2860         351848  java.lang.Class (java.base@17.0.21.1)
+  41:          9857         315424  java.util.concurrent.ConcurrentHashMap$Node (java.base@17.0.21.1)
+  42:           282         225872  [D (java.base@17.0.21.1)
+  43:          2587         165568  gnu.trove.map.hash.TIntObjectHashMap
+  44:          2579         165056  net.osmand.binary.BinaryMapDataObject
+  45:          3081         147888  net.osmand.data.QuadRect
+  46:          2912         139776  java.util.TreeMap (java.base@17.0.21.1)
+  47:          2872         137856  net.osmand.obf.preparation.IndexPoiCreator$PoiAdditionalType
+  48:          3435         137400  net.osmand.binary.RouteDataObject$RestrictionInfo
+  49:          4192         134144  net.osmand.obf.preparation.PlaceNodeIndex$PlaceNode
+  50:          1734         124848  net.osmand.map.WorldRegion
+  51:          3036         121440  java.util.TreeMap$Entry (java.base@17.0.21.1)
+  52:          7502         120032  java.lang.Integer (java.base@17.0.21.1)
+  53:          4843         116232  java.util.LinkedList$Node (java.base@17.0.21.1)
+  54:          3615         115680  java.util.LinkedList (java.base@17.0.21.1)
+  55:           278         114880  [Ljava.util.List; (java.base@17.0.21.1)
+  56:          1542         111024  net.osmand.data.City
+  57:           274          91200  [C (java.base@17.0.21.1)

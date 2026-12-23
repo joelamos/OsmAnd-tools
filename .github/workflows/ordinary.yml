@@ -15,6 +15,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - {run: 51104503435, heap: 10g, region: north-america/us/new-hampshire}
+          - {run: 51104503435, heap: 10g, region: north-america/us/utah}
+          - {run: 51104503435, heap: 10g, region: north-america/us/michigan}
+          - {run: 51104503435, heap: 10g, region: australia-oceania/australia/new-south-wales}
+          - {run: 51104503435, heap: 10g, region: europe/slovakia}
           - {run: 51183050935, heap: 18g, region: north-america/us/new-york}
           - {run: 51183050935, heap: 18g, region: europe/germany/niedersachsen}
     steps:

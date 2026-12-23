@@ -1,0 +1,204 @@
+O1502196 | South County Trailway | routes_cycling road_cycling | rcn | 23.2 km, 1 segments, 367 points | tap: hiking, road_cycling
+O1502197 | South County Trailway | routes_foot hiking | no network | 23.2 km, 1 segments, 367 points | tap: hiking, road_cycling
+O6062261 | Putnam Greenway | routes_cycling road_cycling | lcn | 2.7 km, 1 segments, 32 points | tap: fitness, hiking, road_cycling, road_running
+O6062262 | Putnam Greenway | routes_other fitness | no network | 2.7 km, 1 segments, 32 points | tap: fitness, hiking, road_cycling, road_running
+O6062263 | Putnam Greenway | routes_foot hiking | no network | 2.7 km, 1 segments, 32 points | tap: fitness, hiking, road_cycling, road_running
+O6062264 | Putnam Greenway | routes_foot road_running | no network | 2.7 km, 1 segments, 32 points | tap: fitness, hiking, road_cycling, road_running
+O6362938 | Old Croton Aqueduct Trail | routes_foot hiking | no network | 45.5 km, 2 segments, 1024 points | tap: hiking, horse_riding, mountain_biking
+O6362939 | Old Croton Aqueduct Trail | routes_other horse_riding | no network | 45.5 km, 2 segments, 1024 points | tap: hiking, horse_riding, mountain_biking
+O6362940 | Old Croton Aqueduct Trail | routes_cycling mountain_biking | no network | 45.5 km, 2 segments, 1024 points | tap: hiking, horse_riding, mountain_biking
+O7112178 | Sterling Lake Loop | routes_foot hiking | no network | 6.5 km, 1 segments, 220 points | tap: hiking, mountain_biking, skiing
+O7112179 | Sterling Lake Loop | routes_cycling mountain_biking | no network | 6.5 km, 1 segments, 220 points | tap: hiking, mountain_biking, skiing
+O7112180 | Sterling Lake Loop | routes_winter_sport skiing | no network | 6.5 km, 1 segments, 220 points | tap: hiking, mountain_biking, skiing
+O7117067 | Hutchinson Trail | routes_foot hiking | lwn | 3.0 km, 1 segments, 143 points | tap: hiking, horse_riding, mountain_biking
+O7117068 | Hutchinson Trail | routes_other horse_riding | no network | 3.0 km, 1 segments, 143 points | tap: hiking, horse_riding, mountain_biking
+O7117069 | Hutchinson Trail | routes_cycling mountain_biking | no network | 3.0 km, 1 segments, 143 points | tap: hiking, horse_riding, mountain_biking
+O7726727 | Sterling Valley Loop | routes_foot hiking | lwn | 9.5 km, 1 segments, 190 points | tap: hiking, mountain_biking, skiing
+O7726728 | Sterling Valley Loop | routes_cycling mountain_biking | no network | 9.5 km, 1 segments, 190 points | tap: hiking, mountain_biking, skiing
+O7726729 | Sterling Valley Loop | routes_winter_sport skiing | no network | 9.5 km, 1 segments, 190 points | tap: hiking, mountain_biking, skiing
+O7726824 | Hogback Mountain Trail | routes_foot hiking | lwn | 2.3 km, 1 segments, 43 points | tap: , hiking, mountain_biking
+O7726825 | Hogback Mountain Trail | routes_cycling mountain_biking | no network | 2.3 km, 1 segments, 43 points | tap: , hiking, mountain_biking
+O7726826 | Hogback Mountain Trail | routes_other  | no network | 2.3 km, 1 segments, 43 points | tap: , hiking, mountain_biking
+O7743312 | Lakeville Trail | routes_foot hiking | lwn | 0.8 km, 1 segments, 39 points | tap: hiking, mountain_biking, skiing
+O7743313 | Lakeville Trail | routes_cycling mountain_biking | no network | 0.8 km, 1 segments, 39 points | tap: hiking, mountain_biking, skiing
+O7743314 | Lakeville Trail | routes_winter_sport skiing | no network | 0.8 km, 1 segments, 39 points | tap: hiking, mountain_biking, skiing
+O9767000 | Nyack River Trail | routes_cycling road_cycling | no network | 2.4 km, 1 segments, 84 points | tap: hiking, mountain_biking, road_cycling, road_running
+O9767001 | Nyack River Trail | routes_foot hiking | no network | 2.4 km, 1 segments, 84 points | tap: hiking, mountain_biking, road_cycling, road_running
+O9767002 | Nyack River Trail | routes_cycling mountain_biking | no network | 2.4 km, 1 segments, 84 points | tap: hiking, mountain_biking, road_cycling, road_running
+O9767003 | Nyack River Trail | routes_foot road_running | no network | 2.4 km, 1 segments, 84 points | tap: hiking, mountain_biking, road_cycling, road_running
+O9973413 | not found
+O9973414 | not found
+O9973415 | not found
+O9979694 | North County Trailway [EST] [cycling] | routes_cycling road_cycling | lcn | 33.1 km, 2 segments, 506 points | tap: road_cycling
+O9979695 | not found
+O9996805 | Crane Mountain Path | routes_foot hiking | no network | 5.1 km, 1 segments, 147 points | tap: hiking, road_running
+O9996806 | Crane Mountain Path | routes_foot road_running | no network | 5.1 km, 1 segments, 147 points | tap: hiking, road_running
+O11126038 | Horn Hill Loop | routes_foot hiking | no network | 7.5 km, 2 segments, 224 points | tap: hiking, mountain_biking
+O11126039 | Horn Hill Loop | routes_cycling mountain_biking | no network | 7.5 km, 2 segments, 224 points | tap: hiking, mountain_biking
+O11126062 | Munsee Eagle | routes_foot hiking | no network | 7.0 km, 1 segments, 388 points | tap: hiking, mountain_biking
+O11126063 | Munsee Eagle | routes_cycling mountain_biking | no network | 7.0 km, 1 segments, 388 points | tap: hiking, mountain_biking
+O11134030 | Haverstaw River Trail | routes_cycling road_cycling | no network | 5.5 km, 1 segments, 231 points | tap: hiking, road_cycling
+O11134031 | Haverstaw River Trail | routes_foot hiking | no network | 5.5 km, 1 segments, 231 points | tap: hiking, road_cycling
+O11592924 | Hudson River Brickyard Trail | routes_cycling road_cycling | no network | 2.3 km, 1 segments, 86 points | tap: hiking, road_cycling, road_running
+O11592925 | Hudson River Brickyard Trail | routes_foot hiking | no network | 2.3 km, 1 segments, 86 points | tap: hiking, road_cycling, road_running
+O11592926 | Hudson River Brickyard Trail | routes_foot road_running | no network | 2.3 km, 1 segments, 86 points | tap: hiking, road_cycling, road_running
+O11654296 | Wallkill Valley Rail Trail (Denniston Rd - Mulberry St) | routes_cycling road_cycling | lcn | 14.0 km, 1 segments, 97 points | tap: horse_riding, road_cycling
+O11654297 | Wallkill Valley Rail Trail (Denniston Rd - Mulberry St) | routes_other horse_riding | lhn | 14.0 km, 1 segments, 97 points | tap: horse_riding, road_cycling
+O11654337 | not found
+O11654338 | not found
+O11654339 | not found
+O11693643 | Loop the Lake Trail | routes_cycling road_cycling | lcn | 16.7 km, 1 segments, 352 points | tap: hiking, road_cycling
+O11693644 | Loop the Lake Trail | routes_foot hiking | lwn | 16.7 km, 1 segments, 352 points | tap: hiking, road_cycling
+O11693645 | not found
+O11704374 | Shoreline Trail | routes_cycling road_cycling | lcn | 21.0 km, 1 segments, 466 points | tap: hiking, road_cycling
+O11704375 | Shoreline Trail | routes_foot hiking | lwn | 21.0 km, 1 segments, 466 points | tap: hiking, road_cycling
+O11704376 | not found
+O11784832 | Pharaoh Lake Trail | routes_foot hiking | lwn | 3.9 km, 1 segments, 62 points | tap: hiking, horse_riding
+O11784833 | Pharaoh Lake Trail | routes_other horse_riding | lhn | 3.9 km, 1 segments, 62 points | tap: hiking, horse_riding
+O11963158 | Graham Hills Park Trails | routes_foot hiking | lwn | 19.3 km, 10 segments, 1621 points | tap: hiking, mountain_biking
+O11963159 | Graham Hills Park Trails | routes_cycling mountain_biking | lcn | 19.3 km, 10 segments, 1621 points | tap: hiking, mountain_biking
+O12036571 | Bronx River Pathway | routes_cycling road_cycling | lcn | 22.7 km, 5 segments, 1184 points | tap: hiking, road_cycling
+O12036572 | Bronx River Pathway | routes_foot hiking | lwn | 22.7 km, 5 segments, 1184 points | tap: hiking, road_cycling
+O12210408 | Westchester RiverWalk | routes_cycling road_cycling | lcn | 12.4 km, 4 segments, 534 points | tap: hiking, road_cycling
+O12210409 | Westchester RiverWalk | routes_foot hiking | lwn | 12.4 km, 4 segments, 534 points | tap: hiking, road_cycling
+O14345271 | not found
+O14345272 | not found
+O19652371 | Lower Loop | routes_foot hiking | no network | 1.6 km, 3 segments, 80 points | tap: hiking, horse_riding
+O19652376 | Lower Loop | routes_other horse_riding | no network | 1.6 km, 3 segments, 80 points | tap: hiking, horse_riding
+O19652372 | Middle Trail | routes_foot hiking | lhn | 0.4 km, 1 segments, 22 points | tap: hiking, horse_riding
+O19652377 | Middle Trail | routes_other horse_riding | lhn | 0.4 km, 1 segments, 22 points | tap: hiking, horse_riding
+O19652373 | Rockwood Hall Brook Trail | routes_foot hiking | no network | 0.7 km, 2 segments, 45 points | tap: hiking, horse_riding
+O19652378 | Rockwood Hall Brook Trail | routes_other horse_riding | no network | 0.7 km, 2 segments, 45 points | tap: hiking, horse_riding
+O19652374 | Upper Trail | routes_foot hiking | no network | 0.8 km, 1 segments, 36 points | tap: hiking, horse_riding
+O19652379 | Upper Trail | routes_other horse_riding | no network | 0.8 km, 1 segments, 36 points | tap: hiking, horse_riding
+O19652375 | Foundation Loop | routes_foot hiking | lhn | 1.0 km, 1 segments, 48 points | tap: hiking, horse_riding
+O19652380 | Foundation Loop | routes_other horse_riding | lhn | 1.0 km, 1 segments, 48 points | tap: hiking, horse_riding
+O19731933 | Sprain Slick Rock Trail | routes_foot hiking | no network | 0.9 km, 1 segments, 84 points | tap: hiking, mountain_biking
+O19731936 | Sprain Slick Rock Trail | routes_cycling mountain_biking | lcn | 0.9 km, 1 segments, 84 points | tap: hiking, mountain_biking
+O19731934 | North Brothers Loop | routes_foot hiking | no network | 2.4 km, 2 segments, 315 points | tap: hiking, mountain_biking
+O19731937 | North Brothers Loop | routes_cycling mountain_biking | no network | 2.4 km, 2 segments, 315 points | tap: hiking, mountain_biking
+O19731935 | Boyce Thompson Lane | routes_foot hiking | no network | 1.9 km, 1 segments, 45 points | tap: hiking, mountain_biking
+O19731938 | Boyce Thompson Lane | routes_cycling mountain_biking | no network | 1.9 km, 1 segments, 45 points | tap: hiking, mountain_biking
+O19732090 | Meadow Trail | routes_foot hiking | no network | 0.5 km, 1 segments, 33 points | tap: hiking, mountain_biking
+O19732091 | Meadow Trail | routes_cycling mountain_biking | no network | 0.5 km, 1 segments, 33 points | tap: hiking, mountain_biking
+O19779723 | Hutchinson River Pathway | routes_foot walking | lhn | 5.8 km, 1 segments, 236 points | tap: horse_riding, walking
+O19779724 | Hutchinson River Pathway | routes_other horse_riding | lhn | 5.8 km, 1 segments, 236 points | tap: horse_riding, walking
+O19878833 | not found
+O19878835 | Christopher Barry Orange Loop | routes_foot hiking | no network | 0.5 km, 1 segments, 30 points | tap: hiking
+O19878834 | not found
+O19878836 | Blue Loop | routes_foot hiking | no network | 2.3 km, 1 segments, 148 points | tap: hiking
+O19879761 | not found
+O19879762 | Purple Loop | routes_foot hiking | no network | 1.2 km, 1 segments, 92 points | tap: hiking
+O19888933 | not found
+O19888934 | Yellow Loop | routes_foot hiking | no network | 1.6 km, 1 segments, 123 points | tap: hiking
+O19888942 | not found
+O19888943 | Red Loop | routes_foot hiking | no network | 1.7 km, 1 segments, 131 points | tap: hiking
+O19931834 | not found
+O19931835 | Red Loop | routes_foot hiking | no network | 1.1 km, 1 segments, 96 points | tap: hiking
+O19931930 | not found
+O19931931 | Parkway Trail | routes_foot hiking | no network | 1.6 km, 1 segments, 134 points | tap: hiking
+O19932005 | not found
+O19932008 | Legacy Trail | routes_foot hiking | no network | 0.5 km, 1 segments, 46 points | tap: hiking
+O19932006 | not found
+O19932009 | Manor Street Trail | routes_foot hiking | no network | 0.4 km, 1 segments, 36 points | tap: hiking
+O19932007 | not found
+O19932010 | Strang Trail | routes_foot hiking | no network | 0.9 km, 1 segments, 77 points | tap: hiking
+O19933842 | not found
+O19933844 | Woodlands Trail | routes_foot hiking | no network | 1.2 km, 1 segments, 106 points | tap: hiking
+O19933843 | not found
+O19933845 | Hunter Brook Trail | routes_foot hiking | no network | 1.0 km, 1 segments, 95 points | tap: hiking
+O19980670 | Yellow Trail | routes_foot hiking | no network | 1.5 km, 1 segments, 83 points | tap: hiking, horse_riding
+O19980671 | Yellow Trail | routes_other horse_riding | no network | 1.5 km, 1 segments, 83 points | tap: hiking, horse_riding
+O20041583 | White Trail | routes_foot hiking | no network | 4.7 km, 1 segments, 274 points | tap: hiking, horse_riding
+O20041584 | White Trail | routes_other horse_riding | no network | 4.7 km, 1 segments, 274 points | tap: hiking, horse_riding
+O20048193 | Hillside Trail | routes_foot hiking | no network | 1.0 km, 1 segments, 34 points | tap: hiking, horse_riding
+O20048198 | Hillside Trail | routes_other horse_riding | no network | 1.0 km, 1 segments, 34 points | tap: hiking, horse_riding
+O20048194 | Farm Meadow Trail | routes_foot hiking | no network | 1.2 km, 1 segments, 30 points | tap: hiking, horse_riding
+O20048199 | Farm Meadow Trail | routes_other horse_riding | no network | 1.2 km, 1 segments, 30 points | tap: hiking, horse_riding
+O20048195 | Spring Trail | routes_foot hiking | no network | 1.0 km, 1 segments, 45 points | tap: hiking, horse_riding
+O20048200 | Spring Trail | routes_other horse_riding | no network | 1.0 km, 1 segments, 45 points | tap: hiking, horse_riding
+O20048196 | Old Sleepy Hollow Road Trail | routes_foot hiking | no network | 1.1 km, 1 segments, 27 points | tap: hiking, horse_riding
+O20048201 | Old Sleepy Hollow Road Trail | routes_other horse_riding | no network | 1.1 km, 1 segments, 27 points | tap: hiking, horse_riding
+O20048197 | Canter Alley | routes_foot hiking | no network | 0.5 km, 1 segments, 14 points | tap: hiking, horse_riding
+O20048202 | Canter Alley | routes_other horse_riding | no network | 0.5 km, 1 segments, 14 points | tap: hiking, horse_riding
+O20048218 | Turkey Run | routes_foot hiking | no network | 0.3 km, 1 segments, 11 points | tap: hiking, horse_riding
+O20048221 | Turkey Run | routes_other horse_riding | no network | 0.3 km, 1 segments, 11 points | tap: hiking, horse_riding
+O20048219 | Horseshoe Bend Trail | routes_foot hiking | no network | 0.5 km, 1 segments, 21 points | tap: hiking, horse_riding
+O20048222 | Horseshoe Bend Trail | routes_other horse_riding | no network | 0.5 km, 1 segments, 21 points | tap: hiking, horse_riding
+O20048220 | Eagle Hill | routes_foot hiking | no network | 1.4 km, 2 segments, 76 points | tap: hiking, horse_riding
+O20048223 | Eagle Hill | routes_other horse_riding | no network | 1.4 km, 2 segments, 76 points | tap: hiking, horse_riding
+O20235671 | not found
+O20235672 | not found
+O20235673 | not found
+O20258187 | Fawn Lake Trail | routes_foot hiking | lwn | 6.3 km, 1 segments, 110 points | tap: hiking, mountain_biking
+O20258189 | Fawn Lake Trail | routes_cycling mountain_biking | lcn | 6.3 km, 1 segments, 110 points | tap: hiking, mountain_biking
+O20599916 | Yellow Trail | routes_foot hiking | no network | 4.7 km, 1 segments, 286 points | tap: hiking, horse_riding
+O20599917 | Yellow Trail | routes_other horse_riding | no network | 4.7 km, 1 segments, 286 points | tap: hiking, horse_riding
+O20726503 | Overlook Trail | routes_foot hiking | no network | 1.1 km, 1 segments, 60 points | tap: hiking, horse_riding
+O20726504 | Overlook Trail | routes_other horse_riding | no network | 1.1 km, 1 segments, 60 points | tap: hiking, horse_riding
+O20726795 | Glacial Erratic Trail | routes_foot hiking | no network | 0.1 km, 1 segments, 10 points | tap: hiking, horse_riding
+O20726797 | Glacial Erratic Trail | routes_other horse_riding | no network | 0.1 km, 1 segments, 10 points | tap: hiking, horse_riding
+O20726796 | Nature's Way Trail | routes_foot hiking | no network | 0.7 km, 1 segments, 37 points | tap: hiking, horse_riding
+O20726798 | Nature's Way Trail | routes_other horse_riding | no network | 0.7 km, 1 segments, 37 points | tap: hiking, horse_riding
+O20726932 | Deer Run Trail | routes_foot hiking | no network | 0.7 km, 2 segments, 41 points | tap: hiking, horse_riding
+O20726934 | Deer Run Trail | routes_other horse_riding | no network | 0.7 km, 2 segments, 41 points | tap: hiking, horse_riding
+O20726933 | Brook Trail | routes_foot hiking | no network | 1.3 km, 1 segments, 75 points | tap: hiking, horse_riding
+O20726935 | Brook Trail | routes_other horse_riding | no network | 1.3 km, 1 segments, 75 points | tap: hiking, horse_riding
+O20726940 | Ridge Trail | routes_foot hiking | no network | 1.5 km, 1 segments, 79 points | tap: hiking, horse_riding
+O20726941 | Ridge Trail | routes_other horse_riding | no network | 1.5 km, 1 segments, 79 points | tap: hiking, horse_riding
+O20726952 | Rock Wall Loop | routes_foot hiking | no network | 0.5 km, 1 segments, 24 points | tap: hiking, horse_riding
+O20726954 | Rock Wall Loop | routes_other horse_riding | no network | 0.5 km, 1 segments, 24 points | tap: hiking, horse_riding
+O20726953 | Simental Trail | routes_foot hiking | no network | 0.6 km, 1 segments, 33 points | tap: hiking, horse_riding
+O20726955 | Simental Trail | routes_other horse_riding | no network | 0.6 km, 1 segments, 33 points | tap: hiking, horse_riding
+O20726967 | Brothers' Path | routes_foot hiking | no network | 1.8 km, 1 segments, 65 points | tap: hiking, horse_riding
+O20726968 | Brothers' Path | routes_other horse_riding | no network | 1.8 km, 1 segments, 65 points | tap: hiking, horse_riding
+O20732022 | not found
+O20732023 | Old Railroad Bed Trail | routes_foot hiking | no network | 0.5 km, 1 segments, 13 points | tap: hiking
+O20732026 | County Lane | routes_foot hiking | no network | 1.2 km, 1 segments, 52 points | tap: hiking, horse_riding
+O20732027 | County Lane | routes_other horse_riding | no network | 1.2 km, 1 segments, 52 points | tap: hiking, horse_riding
+O20732068 | David's Loop | routes_foot hiking | no network | 1.5 km, 1 segments, 85 points | tap: hiking, horse_riding
+O20732071 | David's Loop | routes_other horse_riding | no network | 1.5 km, 1 segments, 85 points | tap: hiking, horse_riding
+O20732069 | Buttermilk Hill Trail | routes_foot hiking | no network | 0.4 km, 1 segments, 25 points | tap: hiking, horse_riding
+O20732072 | Buttermilk Hill Trail | routes_other horse_riding | no network | 0.4 km, 1 segments, 25 points | tap: hiking, horse_riding
+O20732070 | Doc's Trail | routes_foot hiking | no network | 1.5 km, 1 segments, 74 points | tap: hiking, horse_riding
+O20732073 | Doc's Trail | routes_other horse_riding | no network | 1.5 km, 1 segments, 74 points | tap: hiking, horse_riding
+O20732090 | Lucy's Loop | routes_foot hiking | no network | 1.4 km, 1 segments, 66 points | tap: hiking, horse_riding
+O20732091 | Lucy's Loop | routes_other horse_riding | no network | 1.4 km, 1 segments, 66 points | tap: hiking, horse_riding
+O20732103 | Peaceful Path | routes_foot hiking | no network | 0.6 km, 1 segments, 33 points | tap: hiking, horse_riding
+O20732104 | Peaceful Path | routes_other horse_riding | no network | 0.6 km, 1 segments, 33 points | tap: hiking, horse_riding
+O20809876 | Barnyard Hill Trail | routes_foot hiking | no network | 0.4 km, 1 segments, 17 points | tap: hiking, horse_riding
+O20809879 | Barnyard Hill Trail | routes_other horse_riding | no network | 0.4 km, 1 segments, 17 points | tap: hiking, horse_riding
+O20809877 | Carl's Brook Path | routes_foot hiking | no network | 0.4 km, 1 segments, 24 points | tap: hiking, horse_riding
+O20809880 | Carl's Brook Path | routes_other horse_riding | no network | 0.4 km, 1 segments, 24 points | tap: hiking, horse_riding
+O20809878 | Ash Tree Loop | routes_foot hiking | no network | 1.2 km, 1 segments, 61 points | tap: hiking, horse_riding
+O20809881 | Ash Tree Loop | routes_other horse_riding | no network | 1.2 km, 1 segments, 61 points | tap: hiking, horse_riding
+O20809887 | Winter Quarters Trail | routes_foot hiking | no network | 0.3 km, 1 segments, 5 points | tap: hiking, horse_riding
+O20809890 | Winter Quarters Trail | routes_other horse_riding | no network | 0.3 km, 1 segments, 5 points | tap: hiking, horse_riding
+O20809888 | Headwater Trail | routes_foot hiking | no network | 0.4 km, 1 segments, 14 points | tap: hiking, horse_riding
+O20809891 | Headwater Trail | routes_other horse_riding | no network | 0.4 km, 1 segments, 14 points | tap: hiking, horse_riding
+O20809889 | Hadad's Way | routes_foot hiking | no network | 0.3 km, 1 segments, 11 points | tap: hiking, horse_riding
+O20809896 | Hadad's Way | routes_other horse_riding | no network | 0.3 km, 1 segments, 11 points | tap: hiking, horse_riding
+O20809892 | Greenrock Road | routes_foot hiking | no network | 1.3 km, 1 segments, 31 points | tap: hiking, horse_riding
+O20809897 | Greenrock Road | routes_other horse_riding | no network | 1.3 km, 1 segments, 31 points | tap: hiking, horse_riding
+O20809893 | Stone Barns Path | routes_foot hiking | no network | 0.8 km, 1 segments, 25 points | tap: hiking, horse_riding
+O20809898 | Stone Barns Path | routes_other horse_riding | no network | 0.8 km, 1 segments, 25 points | tap: hiking, horse_riding
+O20809894 | Maple Loop | routes_foot hiking | no network | 1.0 km, 1 segments, 40 points | tap: hiking, horse_riding
+O20809899 | Maple Loop | routes_other horse_riding | no network | 1.0 km, 1 segments, 40 points | tap: hiking, horse_riding
+O20809901 | Pocantico Gate Trail | routes_foot hiking | no network | 0.7 km, 1 segments, 38 points | tap: hiking, horse_riding
+O20809903 | Pocantico Gate Trail | routes_other horse_riding | no network | 0.7 km, 1 segments, 38 points | tap: hiking, horse_riding
+O20809902 | Hudson Pines Road | routes_foot hiking | no network | 1.6 km, 1 segments, 58 points | tap: hiking, horse_riding
+O20809904 | Hudson Pines Road | routes_other horse_riding | no network | 1.6 km, 1 segments, 58 points | tap: hiking, horse_riding
+O21119729 | Pocantico River Trail | routes_foot hiking | no network | 3.1 km, 1 segments, 123 points | tap: hiking, horse_riding
+O21119732 | Pocantico River Trail | routes_other horse_riding | no network | 3.1 km, 1 segments, 123 points | tap: hiking, horse_riding
+O21119730 | Douglass Hill Loop | routes_foot hiking | no network | 1.5 km, 1 segments, 74 points | tap: hiking, horse_riding
+O21119733 | Douglass Hill Loop | routes_other horse_riding | no network | 1.5 km, 1 segments, 74 points | tap: hiking, horse_riding
+O21119731 | Gory Brook Road | routes_foot hiking | no network | 0.6 km, 1 segments, 17 points | tap: hiking, horse_riding
+O21119734 | Gory Brook Road | routes_other horse_riding | no network | 0.6 km, 1 segments, 17 points | tap: hiking, horse_riding
+O21119738 | 13 Bridges Loop | routes_foot hiking | no network | 3.3 km, 1 segments, 160 points | tap: hiking, horse_riding
+O21119739 | 13 Bridges Loop | routes_other horse_riding | no network | 3.3 km, 1 segments, 160 points | tap: hiking, horse_riding
+O21119741 | Witch's Spring Trail | routes_foot hiking | no network | 0.7 km, 1 segments, 29 points | tap: hiking, horse_riding
+O21119742 | Witch's Spring Trail | routes_other horse_riding | no network | 0.7 km, 1 segments, 29 points | tap: hiking, horse_riding
+O21185431 | Kate Kennard Trail | routes_cycling road_cycling | no network | 1.4 km, 1 segments, 65 points | tap: hiking, road_cycling
+O21185432 | Kate Kennard Trail | routes_foot hiking | no network | 1.4 km, 1 segments, 65 points | tap: hiking, road_cycling
+O21690484 | Raven's Rock Trail | routes_foot hiking | no network | 0.7 km, 1 segments, 34 points | tap: hiking, horse_riding
+O21690485 | Raven's Rock Trail | routes_other horse_riding | no network | 0.7 km, 1 segments, 34 points | tap: hiking, horse_riding

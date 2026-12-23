@@ -39,6 +39,8 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 | Region | Map objects | POIs | Roads | Lists | Not in upstream | Not in patch | Differ from upstream | Unexplained | Differ from separate relations |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| niedersachsen | 15,552,175 | 1,392,555 | 2,034,608 | 7 | 3 | 0 | 1,754 | 0 | 0 |
+| new-york | 14,424,001 | 1,163,059 | 2,161,456 | 94 | 69 | 4 | 9,538 | 0 | 0 |
 | michigan | 9,669,751 | 824,820 | 2,288,988 | 99 | 18 | 0 | 5,987 | 0 | 0 |
 | slovakia | 8,291,126 | 819,447 | 1,241,064 | 0 | 0 | 0 | 0 | 0 | 0 |
 | oberbayern | 7,117,106 | 739,958 | 1,126,978 | 3 | 3 | 0 | 2,916 | 0 | 0 |
@@ -84,7 +86,11 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 <!-- /cost -->
 
+The maps of New York and Niedersachsen, made with a swap file, grow from 1,212.5 to 1,213.1 MB (+0.05%) and from 1,245.6 to 1,245.7 MB (+0.01%).
+
 Seconds and memory are medians with the range. Each runner made the maps of both versions one after the other, and half of the runners started with the patch. Peak memory is that of the whole process with a 10 GB heap limit, which Java fills before it collects garbage, so it says little about small differences.
+
+The memory that the objects really need is measured by [`memory.yml`](.github/workflows/memory.yml), which makes Java collect all garbage over and over during the step that needs the most. In Utah, with 59 relations with lists, that is 5,436 MB for upstream and 5,443 MB for the patch when the step begins (+0.1%), and at most 5,685 and 5,688 MB ([results](results/memory)).
 
 Drawing takes as long as before. [`render_time.sh`](scripts/render_time.sh) drew four views of each trail six times with either map: about 2.0 s for Utah ([times](results/utah/render-times.txt)) and 2.2 s for New Hampshire ([times](results/new-hampshire/render-times.txt)), with medians at most 0.02 s apart, less than the spread of either.
 

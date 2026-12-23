@@ -388,6 +388,7 @@ ways and nodes with a changed object: 790 | objects without a counterpart of the
    114 road +route_horse_1_roundtrip=*
 low-zoom lines divided in another way, of the same kind in the same places: 6
 POIs with another street: 0
+ways of other relations with a colour that upstream leaves out: 0 []
 NOT EXPLAINED: 0
 
 == Patch, extract with lists and extract with separate relations

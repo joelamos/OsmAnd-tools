@@ -49,6 +49,7 @@ ways and nodes with a changed object: 5 | objects without a counterpart of the s
      1 road +route_hiking_2_roundtrip=*
 low-zoom lines divided in another way, of the same kind in the same places: 0
 POIs with another street: 0
+ways of other relations with a colour that upstream leaves out: 0 []
 NOT EXPLAINED: 0
 
 == Patch, extract with lists and extract with separate relations

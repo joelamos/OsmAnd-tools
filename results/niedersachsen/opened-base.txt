@@ -1,0 +1,7 @@
+O3308031 | not found
+O3308032 | not found
+O3758323 | not found
+O8503195 | Nordic-Walking-Runde 7 | routes_foot hiking | Nordic-Walking-Park Dammer Berge | 6.2 km, 2 segments, 124 points | tap: hiking
+O8503214 | Nordic-Walking-Runde 8 | routes_foot hiking | Nordic-Walking-Park Dammer Berge | 8.7 km, 1 segments, 119 points | tap: hiking
+O8503225 | Nordic-Walking-Runde 9 | routes_foot hiking | Nordic-Walking-Park Dammer Berge | 7.9 km, 1 segments, 99 points | tap: hiking
+O16174190 | Borkumer Meilenlauf | routes_foot hiking | lwn | 11.0 km, 1 segments, 304 points | tap: hiking

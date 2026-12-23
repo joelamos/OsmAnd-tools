@@ -1,0 +1,6 @@
+runner 1: Neoverse-N2, 4 cores, 15941 MB, heap 18g
+1 base New-york.obf seconds=5810.0 rss_mb=15152 heap_mb=16311 bytes=1212460989 swap_mb=264
+runner 2: Neoverse-N2, 4 cores, 15941 MB, heap 18g
+1 patch New-york.obf seconds=5963.0 rss_mb=15146 heap_mb=16357 bytes=1213126012 swap_mb=11610
+runner 3: Neoverse-N2, 4 cores, 15941 MB, heap 18g
+1 separate New-york.obf seconds=6233.0 rss_mb=15112 heap_mb=16342 bytes=1213129169 swap_mb=266

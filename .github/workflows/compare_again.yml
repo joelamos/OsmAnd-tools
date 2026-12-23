@@ -15,6 +15,21 @@ jobs:
       max-parallel: 6
       matrix:
         include:
+          - {run: 51104503435, region: north-america/us/new-hampshire}
+          - {run: 51104503435, region: north-america/us/utah}
+          - {run: 51104503435, region: north-america/us/michigan}
+          - {run: 51104503435, region: australia-oceania/australia/new-south-wales}
+          - {run: 51104503435, region: europe/slovakia}
+          - {run: 51183050935, region: north-america/us/new-york}
+          - {run: 51183050935, region: europe/germany/niedersachsen}
+          - {run: 51104503360, region: europe/germany/bayern/oberbayern}
+          - {run: 51104503360, region: europe/germany/bayern/schwaben}
+          - {run: 51104503360, region: europe/germany/bayern/unterfranken}
+          - {run: 51104503360, region: europe/germany/bayern/mittelfranken}
+          - {run: 51104503360, region: europe/germany/bayern/niederbayern}
+          - {run: 51104503360, region: europe/germany/bayern/oberfranken}
+          - {run: 51104503360, region: europe/germany/bayern/oberpfalz}
+          - {run: 51104503360, region: europe/united-kingdom/england/north-east-england}
           - {run: 51104503360, region: europe/united-kingdom/england/east-midlands}
     env:
       HEAP: 13g

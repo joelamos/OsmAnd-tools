@@ -96,7 +96,7 @@ Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need di
 
 ## How the comparison works
 
-[`compare.yml`](.github/workflows/compare.yml), [`large.yml`](.github/workflows/large.yml) and [`districts.yml`](.github/workflows/districts.yml) make three complete maps (map, address, POI, transport and routing) of each region:
+[`compare.yml`](.github/workflows/compare.yml), [`large.yml`](.github/workflows/large.yml) and [`districts.yml`](.github/workflows/districts.yml) make three complete maps (map, address, POI, transport and routing) of each region. [`compare_again.yml`](.github/workflows/compare_again.yml) then compared all of them with the final scripts:
 
 | Map | Code | Extract |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The ma
 
 [`ObfCompare.java`](scripts/ObfCompare.java) decodes every map object at every zoom level, every POI and every road, with all tags, names and coordinates, and lists those that aren't in both files. Address and transport sections are compared byte for byte.
 
-- **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists. Below zoom 13 OsmAnd joins touching ways with equal tags into one line, and a way that gets route tags no longer joins its neighbours. Such lines must be covered completely by lines of the other map with the same main tags and zooms, within the 3 pixels that OsmAnd simplifies lines by. Their other tags may only differ in that one of the lines has fewer, because joined lines keep only the names they have in common. Only an upstream line may have uncovered parts, and only along a way of a relation with lists. Nodes that are members get the tags of the route too, as in any route relation, and OsmAnd stores the tags of a node with the roads through it.
+- **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists. Below zoom 13 OsmAnd joins touching ways with equal tags into one line, and a way that gets route tags no longer joins its neighbours. Such lines must be covered completely by lines of the other map with the same main tags and zooms, within the 3 pixels that OsmAnd simplifies lines by. Their other tags may only differ in that one of the lines has fewer, because joined lines keep only the names they have in common, or those of the first way if they share a name in one language. A line may also run along a way of a relation with lists: a line of the patch only if that way has all its tags. Nodes that are members get the tags of the route too, as in any route relation, and OsmAnd stores the tags of a node with the roads through it.
 - **patch and separate**: nothing may differ, apart from relation ids and the ids generated for route objects.
 - **upstream and patch without lists**: [`ordinary.yml`](.github/workflows/ordinary.yml) makes a map from the separate relations with upstream's code too. It must be the same as that of the patch, including all ids. It is for the five regions tried: New Hampshire, Utah, Michigan, New South Wales and Slovakia (`without-lists.txt` in their results).
 
@@ -133,7 +133,7 @@ Four things in upstream needed care, in both versions alike:
 - Java shuffles `Set.of(...)` at every start, and upstream uses the first match in `ClickableWayTags.CLICKABLE_TAGS` for the shield of a way. Two maps from the same code therefore differ on ways with both `mtb:scale` and `piste:type`. [`fixed_order.sh`](scripts/fixed_order.sh) gives Java a fixed order.
 - In a clean checkout, `collectMdpiIcons` deletes the `activities.json` that `collectActivities` has just copied, and all routes get `route_type=other`. [`build.sh`](scripts/build.sh) runs the two tasks in the order that keeps it.
 - The street in a POI's address can depend on the POIs before it: `IndexPoiCreator` looks up all streets with one `RoutingContext`, which unloads roads when it reaches its memory limit. The change adds POIs for routes, so another POI can get another street.
-- A way of a hiking route without a color gets that of a `colour` tag of its routes, but only if the map also has a hiking relation with an `osmc:symbol` of that color. With this change, a relation with lists can be the first such relation. In New South Wales it is the Great Blue Mountains Trail (`bicycle;foot`): 30 ways of other routes are now blue.
+- OsmAnd writes some route colors only if another relation in the same map has made them known. A blue `colour` colors a hiking route only if there is also a hiking relation with a blue `osmc:symbol`, and `colour=Purple` counts only if another relation has `colour=purple`. With this change, a relation with lists can be the first such relation. In New South Wales it is the Great Blue Mountains Trail (`bicycle;foot`), which makes 30 ways of other routes blue. In New York, six ways of another trail become purple.
 
 `explain.py` counts the last two apart. They are effects of the separate relations too, and upstream's own code makes the same ones from those (see `ordinary.yml` above).
 

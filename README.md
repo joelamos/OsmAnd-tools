@@ -63,6 +63,8 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 - *Not in patch*: these relations can't be opened as separate relations either. Four have no ways as members. For the other six the generator logs that they are incomplete, and OsmAnd leaves out such relations, with lists or without ([`missing.txt`](results/missing.txt)).
 - *Differ from separate relations*: differences between the map of this extract and the map of the same extract with one relation per mode.
 
+Of these 332 relations, 305 give at least two routes when they are split into one relation per mode. The other 27 are the ten that are *not in patch* and 17 with fewer than two modes that OsmAnd supports, such as `hiking;biking`. Of the 305, upstream has no route for 167 and only one mode for 138. The patch has every route of all 305 ([`count_routes.py`](scripts/count_routes.py), [result](results/routes.txt)).
+
 ## Cost
 
 <!-- cost -->

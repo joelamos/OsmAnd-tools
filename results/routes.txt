@@ -1,0 +1,7 @@
+ 332 relations with lists
+  10 left out here: no route as separate relations
+ 305 at least two routes as separate relations
+ 167     upstream: no route
+ 305     patch: all routes
+ 138     upstream: only 1 route
+  17 left out here: one route as separate relations

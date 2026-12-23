@@ -15,8 +15,7 @@ new-south-wales)
 	v river-descent-16 -35.2245:148.9695 16 hikingRoutesOSMC=walkingRoutesOSMC
 	v doyle-loop-17 -33.8153:151.1325 17 hikingRoutesOSMC=walkingRoutesOSMC
 	v barlow-street-18 -33.880895:151.205183 18
-	v gwydir-10 -29.58375:152.19241 10
-	v edith-12 -33.81312:149.94534 12 ;;
+	v gwydir-10 -29.58375:152.19241 10 ;;
 new-york)
 	v history-loop-15 41.0775:-73.7555 15 hikingRoutesOSMC=walkingRoutesOSMC
 	v history-loop-16 41.0775:-73.7555 16 hikingRoutesOSMC=walkingRoutesOSMC ;;

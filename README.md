@@ -67,23 +67,52 @@ Of these 332 relations, 305 give at least two routes when they are split into on
 
 ## Effects on other objects
 
-Adding a route to OpenStreetMap can change a few other objects in OsmAnd's map. This change adds routes, so it has the same effects, and so do separate relations with upstream's own code. [Limits](#limits) explains the first two.
+Adding a route to OpenStreetMap can change a few other objects in OsmAnd's map. This change adds routes, so it has the same effects, and so do separate relations with upstream's own code. These are the kinds found in the 16 regions. [Limits](#limits) explains the first and the last.
 
-- **Street in the address of a POI**: eight POIs in 16 regions.
+### Eight POIs get another street in their address
 
-  | POI | Before | After |
-  | --- | --- | --- |
-  | Barlow Street Forest, Sydney | Parker Lane | Barlow Street |
-  | Halvorsen Park, Sydney | Zanana Street | Bundarra Street |
-  | The Illawarra Grammar School, New South Wales | St Johns Avenue | Western Avenue |
-  | Caltex Newcastle Terminal, New South Wales | Arthur Street | Mary Street |
-  | Goodwill Donation Express, New York | Mohawk Avenue | Hoosick Road |
-  | Bet Yaakov Ateret Torah High School, New York | East 9th Street | Coney Island Avenue |
-  | Cycling node "Worth Avenue", New York | Vapor Trail | Worth Avenue |
-  | Kent Trails bridge, Michigan | 44th Street Southwest | none |
+OsmAnd finds the street of a POI from the roads around it, and the result can depend on the POIs before it. The map itself looks the same.
 
-- **Color of a route**: 36 ways get a color that OsmAnd left out before. In New South Wales these are 14 ways of the New England Highway hiking relation, nine of River Descent Tracks, four of Dairy Farmers Hill Circuit and three of Doyle Loop and Kunzea Track. In New York they are six ways of History Loop and Red Loop.
-- **Lines on overview zooms**: below zoom 13, OsmAnd joins touching ways with equal tags into one line. A way that is now part of a route no longer joins its neighbours, so some lines start and end elsewhere. They cover the same ways, but a name along them can be shown in another place or left out.
+| Before: Parker Lane. After: Barlow Street | Before: 44th Street Southwest. After: none |
+| --- | --- |
+| <img src="images/effect-street-barlow.png" width="400" alt="A garden at the corner of Parker Lane and Barlow Street"> | <img src="images/effect-street-kent.png" width="400" alt="A small bridge on a trail, a block away from 44th Street Southwest"> |
+
+<sub>Barlow Street Forest in Sydney, and a bridge of the Kent Trails in Michigan, which is about 150 m from that street. The circles were added.</sub>
+
+| POI | Before | After |
+| --- | --- | --- |
+| Barlow Street Forest, Sydney | Parker Lane | Barlow Street |
+| Halvorsen Park, Sydney | Zanana Street | Bundarra Street |
+| The Illawarra Grammar School, New South Wales | St Johns Avenue | Western Avenue |
+| Caltex Newcastle Terminal, New South Wales | Arthur Street | Mary Street |
+| Goodwill Donation Express, New York | Mohawk Avenue | Hoosick Road |
+| Bet Yaakov Ateret Torah High School, New York | East 9th Street | Coney Island Avenue |
+| Cycling node "Worth Avenue", New York | Vapor Trail | Worth Avenue |
+| Kent Trails bridge, Michigan | 44th Street Southwest | none |
+
+### Some lines on overview zooms are divided differently
+
+Below zoom 13, OsmAnd joins touching ways with equal tags into one line. A way that is now part of a route no longer joins its neighbours, so some lines start and end elsewhere. The roads look the same, but a number or name along them can move, appear or disappear.
+
+| Before | After |
+| --- | --- |
+| <img src="images/effect-lines-before.png" width="400" alt="Gwydir Highway with its number B76 in the middle"> | <img src="images/effect-lines-after.png" width="400" alt="The same road with the number B76 further west"> |
+
+<sub>Gwydir Highway in New South Wales at zoom 10. The Bicentennial National Trail follows a short part of it, so the highway is now three lines, and its number B76 moves.</sub>
+
+### 36 ways get a color tag that isn't drawn
+
+OsmAnd leaves out some color tags until a route in the same map makes the color known. No rendering style of OsmAnd uses the tags in question, `hiking_osmc_waycolor` and `route_hiking_2_colour`, so the trails look the same.
+
+| Before | After |
+| --- | --- |
+| <img src="images/effect-color-before.png" width="400" alt="River Descent Tracks in blue"> | <img src="images/effect-color-after.png" width="400" alt="The same trails in the same blue"> |
+
+<sub>River Descent Tracks near Canberra with hiking routes on. The two pictures are identical.</sub>
+
+In New South Wales these are 14 ways of the New England Highway hiking relation, nine of River Descent Tracks, four of Dairy Farmers Hill Circuit and three of Doyle Loop and Kunzea Track. In New York they are six ways of History Loop and Red Loop.
+
+[`effects.yml`](.github/workflows/effects.yml) drew each view three times with each map ([hashes](results/effects-pictures.txt)), because the renderer places some labels differently each time. Map data © OpenStreetMap contributors.
 
 ## Cost
 
@@ -170,7 +199,7 @@ Four things in upstream needed care, in both versions alike:
 - Java shuffles `Set.of(...)` at every start, and upstream uses the first match in `ClickableWayTags.CLICKABLE_TAGS` for the shield of a way. Two maps from the same code therefore differ on ways with both `mtb:scale` and `piste:type`. [`fixed_order.sh`](scripts/fixed_order.sh) gives Java a fixed order.
 - In a clean checkout, `collectMdpiIcons` deletes the `activities.json` that `collectActivities` has just copied, and all routes get `route_type=other`. [`build.sh`](scripts/build.sh) runs the two tasks in the order that keeps it.
 - The street in a POI's address can depend on the POIs before it, probably because `IndexPoiCreator` looks up all streets with one `RoutingContext`, which unloads roads when it reaches its memory limit. The change adds POIs for routes, so another POI can get another street or none. This happened to eight POIs in Michigan, New South Wales and New York, one of which has no street now.
-- OsmAnd writes some route colors only if another relation in the same map has made them known. A blue `colour` colors a hiking route only if there is also a hiking relation with a blue `osmc:symbol`, and `colour=Purple` counts only if another relation has `colour=purple`. With this change, a relation with lists can be the first such relation. In New South Wales it is the Great Blue Mountains Trail (`bicycle;foot`), which makes 30 ways of other routes blue. In New York, six ways of another trail become purple.
+- OsmAnd writes some route colors only if another relation in the same map has made them known. A blue `colour` colors a hiking route only if there is also a hiking relation with a blue `osmc:symbol`, and `colour=Purple` counts only if another relation has `colour=purple`. With this change, a relation with lists can be the first such relation. In New South Wales it is the Great Blue Mountains Trail (`bicycle;foot`), which gives 30 ways of other routes the tag for blue. In New York, six ways of other trails get the one for purple. [Neither is drawn](#36-ways-get-a-color-tag-that-isnt-drawn).
 
 `explain.py` counts the last two apart. They are effects of the separate relations too, and upstream's own code makes the same ones from those (see `ordinary.yml` above).
 

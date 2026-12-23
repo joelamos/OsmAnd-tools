@@ -1,5 +1,5 @@
 name: Test suites
-# The project's own tests, in clean checkouts of upstream and of the branch
+# The project's own tests, in clean checkouts of upstream and of the branch, with the commits in versions.sh
 on:
   push:
     branches: [multi-value-routes-evidence]

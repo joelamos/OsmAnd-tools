@@ -1,0 +1,95 @@
+name: Compare maps after the rebase
+# The branch was rebased after the 16 regions had been compared. This repeats the comparisons for four of them.
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [.github/workflows/rebased.yml]
+permissions: {}
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - &evidence
+        run: |
+          git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
+          echo "JAVA_HOME=$(ls -d /usr/lib/jvm/temurin-17-jdk-*)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/wrapper
+            ~/.gradle/caches/modules-2
+          key: gradle-build
+      - run: evidence/scripts/setup.sh work && evidence/scripts/build.sh work && tar -C work -cf builds.tar dist-base dist-patch fixed-order
+      - uses: actions/upload-artifact@v4
+        with: {name: builds, path: builds.tar, retention-days: 7}
+
+  region:
+    needs: build
+    name: ${{ matrix.region }}
+    strategy:
+      fail-fast: false
+      matrix:
+        region: &regions
+          - north-america/us/new-hampshire
+          - north-america/us/utah
+          - europe/united-kingdom/england/north-east-england
+          - europe/germany/bayern/unterfranken
+    uses: ./.github/workflows/region.yml
+    with:
+      region: ${{ matrix.region }}
+      runs: '["base", "patch", "separate"]'
+
+  ordinary: # as in ordinary.yml: upstream's code on separate relations must make the same map as the patch
+    needs: build
+    name: Upstream on separate relations, ${{ matrix.region }}
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        region: *regions
+    steps:
+      - *evidence
+      - uses: actions/cache/restore@v4
+        with:
+          path: extracts
+          key: extract-261221-${{ matrix.region }}
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with: {name: builds}
+      - run: |
+          tar -xf builds.tar && rm builds.tar
+          evidence/scripts/extract.sh ${{ matrix.region }}
+          pip install -q --break-system-packages osmium==4.4.0
+          HEAP=10g evidence/scripts/maps.sh . extracts/$(basename ${{ matrix.region }}).osm.pbf out "separate-upstream"
+      - run: echo "R=$(basename ${{ matrix.region }})" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with: {name: "ordinary-map-${{ env.R }}", path: out/separate-upstream.obf, retention-days: 3, compression-level: 0}
+
+  same:
+    needs: [region, ordinary]
+    if: always() && needs.ordinary.result == 'success'
+    name: Same map, ${{ matrix.region }}
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        region: *regions
+    steps:
+      - *evidence
+      - run: echo "R=$(basename ${{ matrix.region }})" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v4
+        with: {name: builds}
+      - uses: actions/download-artifact@v4
+        with: {name: "ordinary-map-${{ env.R }}", path: out}
+      - uses: actions/download-artifact@v4
+        with: {name: "maps-${{ env.R }}-2", path: maps}
+      - shell: bash # with pipefail
+        run: |
+          tar -xf builds.tar && rm builds.tar
+          mkdir -p results/$R; cd results/$R; a=../../out/separate-upstream.obf; b=../../maps/separate.obf; ls -la $a $b
+          HEAP=13g ../../evidence/scripts/run.sh ../../dist-patch ObfCompare.java $a $b differences.gz | tee without-lists.txt
+          echo "different bytes in the files: $(cmp -l $a $b | wc -l)" | tee -a without-lists.txt
+          [ "$(gzip -dc differences.gz | tee >(head -20 >&2) | wc -l)" = 0 ]
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: "ordinary-${{ env.R }}", path: results, retention-days: 30}

@@ -65,6 +65,26 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 
 Of these 332 relations, 305 give at least two routes when they are split into one relation per mode. The other 27 are the ten that are *not in patch* and 17 with fewer than two modes that OsmAnd supports, such as `hiking;biking`. Of the 305, upstream has no route for 167 and only one mode for 138. The patch has every route of all 305 ([`count_routes.py`](scripts/count_routes.py), [result](results/routes.txt)).
 
+## Effects on other objects
+
+Adding a route to OpenStreetMap can change a few other objects in OsmAnd's map. This change adds routes, so it has the same effects, and so do separate relations with upstream's own code. [Limits](#limits) explains the first two.
+
+- **Street in the address of a POI**: eight POIs in 16 regions.
+
+  | POI | Before | After |
+  | --- | --- | --- |
+  | Barlow Street Forest, Sydney | Parker Lane | Barlow Street |
+  | Halvorsen Park, Sydney | Zanana Street | Bundarra Street |
+  | The Illawarra Grammar School, New South Wales | St Johns Avenue | Western Avenue |
+  | Caltex Newcastle Terminal, New South Wales | Arthur Street | Mary Street |
+  | Goodwill Donation Express, New York | Mohawk Avenue | Hoosick Road |
+  | Bet Yaakov Ateret Torah High School, New York | East 9th Street | Coney Island Avenue |
+  | Cycling node "Worth Avenue", New York | Vapor Trail | Worth Avenue |
+  | Kent Trails bridge, Michigan | 44th Street Southwest | none |
+
+- **Color of a route**: 36 ways get a color that OsmAnd left out before. In New South Wales these are 14 ways of the New England Highway hiking relation, nine of River Descent Tracks, four of Dairy Farmers Hill Circuit and three of Doyle Loop and Kunzea Track. In New York they are six ways of History Loop and Red Loop.
+- **Lines on overview zooms**: below zoom 13, OsmAnd joins touching ways with equal tags into one line. A way that is now part of a route no longer joins its neighbours, so some lines start and end elsewhere. They cover the same ways, but a name along them can be shown in another place or left out.
+
 ## Cost
 
 <!-- cost -->

@@ -1,0 +1,58 @@
+east-midlands 50288 Pennine Bridleway, route=horse;mtb;hiking: 1117 ways as members
+    base     50288 horse;mtb;hiking: SEVERE: Route relation 50288 is incomplete
+    patch    50288 horse;mtb;hiking: SEVERE: Route relation 50288 is incomplete
+    separate 50288 hiking: SEVERE: Route relation 50288 is incomplete
+    separate 50289 horse: SEVERE: Route relation 50289 is incomplete
+    separate 50290 mtb: SEVERE: Route relation 50290 is incomplete
+east-midlands 7336638 Kinder Loop, route=horse;mtb: 251 ways as members
+    base     7336638 horse;mtb: nothing logged
+    patch    7336638 horse;mtb: SEVERE: Route relation 7336638 is incomplete
+    separate 7336638 horse: SEVERE: Route relation 7336638 is incomplete
+    separate 7336639 mtb: SEVERE: Route relation 7336639 is incomplete
+east-midlands 7779651 Phoenix Greenways, route=foot;bicycle;horse: 0 ways as members
+    base     7779651 foot;bicycle;horse: nothing logged
+    patch    7779651 foot;bicycle;horse: nothing logged
+    separate 7779651 bicycle: nothing logged
+    separate 7779652 foot: nothing logged
+    separate 7779653 horse: nothing logged
+new-south-wales 2347837 Bicentennial National Trail - VIC section, route=mtb;hiking;horse: 246 ways as members
+    base     2347837 mtb;hiking;horse: SEVERE: Route relation 2347837 is incomplete
+    patch    2347837 mtb;hiking;horse: SEVERE: Route relation 2347837 is incomplete
+    separate 2347837 hiking: SEVERE: Route relation 2347837 is incomplete
+    separate 2347840 horse: SEVERE: Route relation 2347840 is incomplete
+    separate 2347841 mtb: SEVERE: Route relation 2347841 is incomplete
+new-south-wales 2347839 Bicentennial National Trail - QLD section, route=mtb;hiking;horse: 404 ways as members
+    base     2347839 mtb;hiking;horse: SEVERE: Route relation 2347839 is incomplete
+    patch    2347839 mtb;hiking;horse: SEVERE: Route relation 2347839 is incomplete
+    separate 2347839 hiking: SEVERE: Route relation 2347839 is incomplete
+    separate 2347844 horse: SEVERE: Route relation 2347844 is incomplete
+    separate 2347845 mtb: SEVERE: Route relation 2347845 is incomplete
+new-south-wales 3391145 Bicentennial National Trail - Alternate routes, route=mtb;hiking;horse: 92 ways as members
+    base     3391145 mtb;hiking;horse: nothing logged
+    patch    3391145 mtb;hiking;horse: SEVERE: Route relation 3391145 is incomplete
+    separate 3391145 hiking: SEVERE: Route relation 3391145 is incomplete
+    separate 3391146 horse: SEVERE: Route relation 3391146 is incomplete
+    separate 3391147 mtb: SEVERE: Route relation 3391147 is incomplete
+new-york 9973413 Wallkill Valley Rail Trail (super), route=hiking;bicycle;horse: 0 ways as members
+    base     9973413 hiking;bicycle;horse: nothing logged
+    patch    9973413 hiking;bicycle;horse: nothing logged
+    separate 9973413 bicycle: nothing logged
+    separate 9973414 hiking: nothing logged
+    separate 9973415 horse: nothing logged
+new-york 11654337 Maybrook Trailway (super), route=hiking;bicycle;inline_skates: 0 ways as members
+    base     11654337 hiking;bicycle;inline_skates: nothing logged
+    patch    11654337 hiking;bicycle;inline_skates: nothing logged
+    separate 11654337 bicycle: nothing logged
+    separate 11654338 hiking: nothing logged
+    separate 11654339 inline_skates: nothing logged
+new-york 14345271 Sucker Brook Trail, route=hiking;horse: 0 ways as members
+    base     14345271 hiking;horse: nothing logged
+    patch    14345271 hiking;horse: nothing logged
+    separate 14345271 hiking: nothing logged
+    separate 14345272 horse: nothing logged
+new-york 20235671 Iron Mountain Trail, route=hiking;horse;bicycle: 10 ways as members
+    base     20235671 hiking;horse;bicycle: SEVERE: Route relation 20235671 is incomplete
+    patch    20235671 hiking;horse;bicycle: SEVERE: Route relation 20235671 is incomplete
+    separate 20235671 bicycle: SEVERE: Route relation 20235671 is incomplete
+    separate 20235672 hiking: SEVERE: Route relation 20235672 is incomplete
+    separate 20235673 horse: SEVERE: Route relation 20235673 is incomplete

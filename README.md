@@ -29,7 +29,7 @@ The maps that OsmAnd publishes for these states don't have the two trails either
 
 A tap on such a trail lists both routes, as for two relations.
 
-[`render.yml`](.github/workflows/render.yml) also drew the maps with separate relations. Six of eight pictures are identical to those with lists, byte for byte. In the other two, both of Utah, only names and shields that compete for the same place differ. The renderer places those of one view differently each time, even with the same map.
+[`render.yml`](.github/workflows/render.yml) also drew the maps with separate relations. Six of eight pictures are identical to those with lists, byte for byte ([hashes](results/pictures.txt)). In the other two, both of Utah, only names and shields that compete for the same place differ. The renderer places those of one view differently each time, even with the same map.
 
 Upstream writes a relation with several modes only if it also has a tag such as `operator`, `colour` or `osmc:symbol`: a rule for that tag then loads its members. It gets one route object, with the first mode in the list.
 
@@ -59,8 +59,8 @@ Upstream writes a relation with several modes only if it also has a tag such as 
 <!-- /maps -->
 
 - *Lists*: route relations with several modes, or with several networks for their mode. *Not in upstream* and *not in patch*: those for which the apps find no route.
-- *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't a member way or node or a route object of a relation with lists, or a low-zoom line that is only divided in another way (see below).
-- *Not in patch*: these are incomplete in the extract, or have no ways as members. OsmAnd leaves out any such route relation, with lists or without.
+- *Differ from upstream*: objects that are only in one of the two maps, so a changed object counts twice. *Unexplained*: those that aren't one of these: a member way or node or a route object of a relation with lists, a road through a member node, a low-zoom line that is only divided in another way, or a street or color that upstream's code changes too when the relations are separate (see below).
+- *Not in patch*: these relations can't be opened as separate relations either. Four have no ways as members. For the other six the generator logs that they are incomplete, and OsmAnd leaves out such relations, with lists or without ([`missing.txt`](results/missing.txt)).
 - *Differ from separate relations*: differences between the map of this extract and the map of the same extract with one relation per mode.
 
 ## Cost
@@ -92,11 +92,11 @@ Seconds and memory are medians with the range. Each runner made the maps of both
 
 The memory that the objects really need is measured by [`memory.yml`](.github/workflows/memory.yml), which makes Java collect all garbage over and over during the step that needs the most. In Utah, with 59 relations with lists, that is 5,436 MB for upstream and 5,443 MB for the patch when the step begins (+0.1%), and at most 5,685 and 5,688 MB ([results](results/memory)).
 
-Drawing takes as long as before. [`render_time.sh`](scripts/render_time.sh) drew four views of each trail six times with either map: about 2.0 s for Utah ([times](results/utah/render-times.txt)) and 2.2 s for New Hampshire ([times](results/new-hampshire/render-times.txt)), with medians at most 0.02 s apart, less than the spread of either.
+Drawing takes as long as before. [`render_time.sh`](scripts/render_time.sh) drew four views of each trail six times with either map, which includes starting the renderer and reading the map: about 2.0 s for Utah ([times](results/utah/render-times.txt)) and 2.2 s for New Hampshire ([times](results/new-hampshire/render-times.txt)), with medians at most 0.02 s apart, less than the spread of either.
 
 ## Tests
 
-[`tests.txt`](results/tests.txt): all tests of the four Java modules pass with and without the change. On upstream's code, 66 of the 252 new test results fail.
+[`tests.txt`](results/tests.txt): the test suites of the four Java modules pass with and without the change (23 of their tests are skipped in both). On upstream's code, 66 of the 252 new test results fail.
 
 Two modes of one route type, such as `bicycle;mtb` and `hiking;running`, need different `route_id`s, because the apps join all geometry with the same `route_id` and `route_type`. [`two_modes.sh`](scripts/two_modes.sh) makes small maps with such routes and opens them ([results](results/two-modes/opened.txt)). A route with a name and `ref` opens at twice its length there, with one relation and with two: the apps also join routes that share both. This only happens to lines of a few points, because the apps remove most repeated points.
 
@@ -114,7 +114,7 @@ The regions are divided like OsmAnd's own maps, so Bavaria is seven maps. The ma
 
 [`ObfCompare.java`](scripts/ObfCompare.java) decodes every map object at every zoom level, every POI and every road, with all tags, names and coordinates, and lists those that aren't in both files. Address and transport sections are compared byte for byte.
 
-- **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists. Below zoom 13 OsmAnd joins touching ways with equal tags into one line, and a way that gets route tags no longer joins its neighbours. Such lines must be covered completely by lines of the other map with the same main tags and zooms, within the 3 pixels that OsmAnd simplifies lines by. Their other tags may only differ in that one of the lines has fewer, because joined lines keep only the names they have in common, or those of the first way if they share a name in one language. A line may also run along a way of a relation with lists: a line of the patch only if that way has all its tags. Nodes that are members get the tags of the route too, as in any route relation, and OsmAnd stores the tags of a node with the roads through it.
+- **base and patch**: [`explain.py`](scripts/explain.py) checks that every difference comes from a relation with lists. Below zoom 13 OsmAnd joins touching ways with equal tags into one line, and a way that gets route tags no longer joins its neighbours. This part is a heuristic, and the comparison with separate relations is the stricter one. Such lines must be covered completely by lines of the other map with the same main tags and zooms, within the 3 pixels that OsmAnd simplifies lines by. Their other tags may only differ in that one of the lines has fewer, because joined lines keep only the names they have in common, or those of the first way if they share a name in one language. A line may also run along a way of a relation with lists: a line of the patch only if that way has all its tags. Nodes that are members get the tags of the route too, as in any route relation, and OsmAnd stores the tags of a node with the roads through it.
 - **patch and separate**: nothing may differ, apart from relation ids and the ids generated for route objects.
 - **upstream and patch without lists**: [`ordinary.yml`](.github/workflows/ordinary.yml) makes a map from the separate relations with upstream's code too. It must be the same as that of the patch, including all ids. It is for the five regions tried: New Hampshire, Utah, Michigan, New South Wales and Slovakia (`without-lists.txt` in their results).
 
@@ -138,7 +138,7 @@ Four things in upstream needed care, in both versions alike:
 
 - Java shuffles `Set.of(...)` at every start, and upstream uses the first match in `ClickableWayTags.CLICKABLE_TAGS` for the shield of a way. Two maps from the same code therefore differ on ways with both `mtb:scale` and `piste:type`. [`fixed_order.sh`](scripts/fixed_order.sh) gives Java a fixed order.
 - In a clean checkout, `collectMdpiIcons` deletes the `activities.json` that `collectActivities` has just copied, and all routes get `route_type=other`. [`build.sh`](scripts/build.sh) runs the two tasks in the order that keeps it.
-- The street in a POI's address can depend on the POIs before it: `IndexPoiCreator` looks up all streets with one `RoutingContext`, which unloads roads when it reaches its memory limit. The change adds POIs for routes, so another POI can get another street.
+- The street in a POI's address can depend on the POIs before it, probably because `IndexPoiCreator` looks up all streets with one `RoutingContext`, which unloads roads when it reaches its memory limit. The change adds POIs for routes, so another POI can get another street or none. This happened to eight POIs in Michigan, New South Wales and New York, one of which has no street now.
 - OsmAnd writes some route colors only if another relation in the same map has made them known. A blue `colour` colors a hiking route only if there is also a hiking relation with a blue `osmc:symbol`, and `colour=Purple` counts only if another relation has `colour=purple`. With this change, a relation with lists can be the first such relation. In New South Wales it is the Great Blue Mountains Trail (`bicycle;foot`), which makes 30 ways of other routes blue. In New York, six ways of another trail become purple.
 
 `explain.py` counts the last two apart. They are effects of the separate relations too, and upstream's own code makes the same ones from those (see `ordinary.yml` above).

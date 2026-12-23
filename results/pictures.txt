@@ -1,0 +1,43 @@
+SHA-256 of the pictures that render.yml drew, with upstream (base), the patch, and the patch on separate relations
+
+cadfee65d34d0d4098fd6ae6296b6e376907356f38eb25a472df7d3fd10972fc  new-hampshire-base-both
+99d65ad012b0ad06078acc802a4e00bfdd03d6c9756677c9814880141922bb83  new-hampshire-patch-both
+99d65ad012b0ad06078acc802a4e00bfdd03d6c9756677c9814880141922bb83  new-hampshire-separate-both
+    patch and separate: identical
+
+47e8a7cf841186294039eedf4bed7e4fba8bb376db493411e77affc9b2a4a811  new-hampshire-base-cycling
+fe302a44e922833b4ed574ee877d446d894884453c1c2d649bfa61b796332c26  new-hampshire-patch-cycling
+fe302a44e922833b4ed574ee877d446d894884453c1c2d649bfa61b796332c26  new-hampshire-separate-cycling
+    patch and separate: identical
+
+2a438785d626d886a459ad52cb68f6d47e5c82abd44a843e7d2ff0dab14222aa  new-hampshire-base-detail
+66c44903e867df37d7a4daf1472bbe00b33b8fbb408fb74223ca27e6fef9932f  new-hampshire-patch-detail
+66c44903e867df37d7a4daf1472bbe00b33b8fbb408fb74223ca27e6fef9932f  new-hampshire-separate-detail
+    patch and separate: identical
+
+e3fd2a7636a81cf170b496e3ca6136270c5425ec7e91058ad4b134c9228b71c2  new-hampshire-base-hiking
+cc9ba27bd39b5ee0b95ebe1aedc06f04f39ee983f9f972664d98aaaf4af971bd  new-hampshire-patch-hiking
+cc9ba27bd39b5ee0b95ebe1aedc06f04f39ee983f9f972664d98aaaf4af971bd  new-hampshire-separate-hiking
+    patch and separate: identical
+
+53d287a652a82405df12391447b599ac41ec49b597966d0c8fc6271e5b110e33  utah-base-both
+30596437fca934d038df8f09eb98a42f69de3c513dd19b060b8c8bf8f46bf0ae  utah-patch-both
+289108519bb859141e26cb8804217eb191d5edf232c70d0acba283dfd3ba756d  utah-separate-both
+    patch and separate: different
+
+775e50b049ce803ba91d53ca8a7ea3dc2e2329797f8edf30ee6d71023239e5b9  utah-base-cycling
+bc302221563d901b2bc4f047e60bf3b5d76563e7c470ce7e6f9e4b366e963d9d  utah-patch-cycling
+bc302221563d901b2bc4f047e60bf3b5d76563e7c470ce7e6f9e4b366e963d9d  utah-separate-cycling
+    patch and separate: identical
+
+1aae9f732af21faa409d82639d7ad229161189d841af148dbda9e68e03a763d7  utah-base-detail
+75c43788f9ca6898c4310dbfbc38b3694bc11995f5fb20a3d3c9661378394065  utah-patch-detail
+f7c7ff694008e666ca9b51e400e8c3f2b4646e3af165b5b046e7bafb8df9e295  utah-separate-detail
+    patch and separate: different
+
+6087ec95865909caa58686b519bc88a89fd678f88c8e975cdf82a901dc897b81  utah-base-hiking
+9f65fc49c64bc7fb8f4bd656e9a21010df8f89483c8ce01728c399f483c96796  utah-patch-hiking
+9f65fc49c64bc7fb8f4bd656e9a21010df8f89483c8ce01728c399f483c96796  utah-separate-hiking
+    patch and separate: identical
+
+6 of 8 identical

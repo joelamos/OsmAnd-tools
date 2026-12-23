@@ -40,12 +40,17 @@ places = {(x // CELL_NODE + i, y // CELL_NODE + j) for x, y in (tile31(*p) for p
 
 
 def without_node_tags(line):
-    """A road without the tags of the nodes that are members, or a POI without its street."""
+    """A road without the route and network tags of the nodes that are members, or a POI without its street."""
     kind, id_, t, geo = line[1:].rstrip('\n').split('\t')
     if kind == 'road':
-        geo = re.sub(r'(\d+),(\d+)\[[^\]]*\]', lambda m: '%s,%s' % m.groups() if (int(m[1]) // CELL_NODE, int(m[2]) // CELL_NODE) in places else m[0], geo)
+        def point(m):
+            if (int(m[1]) // CELL_NODE, int(m[2]) // CELL_NODE) not in places:
+                return m[0]
+            rest = ', '.join(x for x in m[3].split(', ') if not x.startswith(('route_', 'network')))
+            return '%s,%s' % (m[1], m[2]) + (rest and '[%s]' % rest)
+        geo = re.sub(r'(\d+),(\d+)\[([^\]]*)\]', point, geo)
     elif kind == 'poi':
-        t = '|'.join(x for x in t.split('|') if not x.startswith(('addr_street=', 'addr_housenumber=')))
+        t = '|'.join(x for x in t.split('|') if not x.startswith('addr_street='))
     return kind, id_, t, geo
 
 

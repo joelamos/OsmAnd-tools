@@ -1,5 +1,6 @@
 name: Compare again
-# Repeats only the comparisons, with the maps of earlier runs: the scripts were corrected after those runs had started
+# Repeats only the comparisons, with the maps of earlier runs: all with the final scripts, which were corrected after
+# those runs had started
 on:
   push:
     branches: [multi-value-routes-evidence]

@@ -5,14 +5,16 @@ Two other kinds of difference are counted separately. ordinary.yml checks that u
 the extract with separate relations.
 - OsmAnd looks up the nearest street of a POI that has a name but no address. All these searches share a cache of limited
   size, so a few results depend on the POIs before them.
-- OsmAnd derives hiking_osmc_waycolor=blue from the colour of a route, but writes it only if the map also has a hiking
-  relation with a blue osmc:symbol. A relation with lists can be the first one.
+- OsmAnd writes some colours of a route only if another relation has made them known: hiking_osmc_waycolor=blue, which it
+  derives from the colour, needs a hiking relation with a blue osmc:symbol, and colour=Purple needs one with
+  colour=purple. A relation with lists can be the first one.
 
 Below zoom 13 OsmAnd joins touching ways with equal tags into one line. A way that gets the tags of a route no longer
 joins its neighbours, so their line is cut there, and the pieces can join in another order. Such a line counts as explained
 if lines with the same main tags and zooms in the other file cover it completely. Of all other tags, one of the two lines
-may have fewer, because joined lines keep only the names they have in common. Only a line of the first file may have parts that are not covered, and only along a way
-that belongs to a relation with lists.
+may have fewer, because joined lines keep only the names they have in common, or all names of the first one if they have
+the same name in one language. Parts of a line may also run along a way that belongs to a relation with lists: for a line
+of the second file only if it has no tag that the way itself doesn't have there.
 
 explain.py relations.json differences.gz [-show relation_id]
 """
@@ -78,17 +80,19 @@ for line in unexplained[:]:
             count[line[0] + 'road through a node'] += 1
             count[line[0] + 'road way'] -= 1
 # ways that only get a colour, if no changed object of the first file has it
-WAYCOLOR = 'hiking_osmc_waycolor='
-known = {x for line in gzip.open(sys.argv[2], 'rt', encoding='utf8') if line[0] == '-' for x in line.split('\t')[2].split('|') if x.startswith(WAYCOLOR)}
-first = {line[1:] for line in unexplained if line[0] == '-' and WAYCOLOR not in line}
+COLOUR = re.compile(r'(?:hiking_osmc_waycolor|route_[a-z]+_\d+_colour)=[^|\t]+')
+known = {x for line in gzip.open(sys.argv[2], 'rt', encoding='utf8') if line[0] == '-' for x in COLOUR.findall(line)}
+new = set()
 for line in unexplained[:]:
-    colour = re.search(r'\b' + WAYCOLOR + r'\w+\|', line)
-    if line[0] == '+' and line[1:4] == 'map' and colour and colour[0][:-1] not in known:
-        without = line.replace(colour[0], '')
-        if without[1:] in first:
+    colours_here = [x for x in COLOUR.findall(line) if x not in known]
+    if line[0] == '+' and line[1:4] == 'map' and colours_here:
+        kind, id_, t, geo = line.split('\t')
+        without = '\t'.join(['-' + kind[1:], id_, '|'.join(x for x in t.split('|') if x not in colours_here), geo])
+        if without in unexplained:
             unexplained.remove(line)
-            unexplained.remove('-' + without[1:])
+            unexplained.remove(without)
             colours.append(line)
+            new.update(colours_here)
 for (kind, id_, geo), c in changed.items():
     for sign, other in ('-', '+'), ('+', '-'):
         for x in c.get(sign, set()) - c.get(other, set()):
@@ -130,12 +134,25 @@ def main_tags(t):
     return '|'.join(x for x in t.split('|') if x.startswith('main:'))
 
 
-drawn, others = Lines(), collections.defaultdict(lambda: collections.defaultdict(Lines))
+def plain(t):
+    return {x.removeprefix('main:') for x in t.split('|')}
+
+
+def can_join(a, b):
+    """Can these be the tags of two lines that share a way?"""
+    if any(x.startswith('name') for x in a & b): # the names can be those of the first way
+        a, b = ({x for x in y if not x.startswith('name')} for y in (a, b))
+    return a <= b or a >= b
+
+
+drawn, others, members = Lines(), collections.defaultdict(lambda: collections.defaultdict(Lines)), collections.defaultdict(Lines)
 wanted = {(main_tags(t), geo.split(' ')[0]) for _, _, t, geo in (line.rstrip('\n').split('\t') for line in unexplained)}
 for line in gzip.open(sys.argv[2], 'rt', encoding='utf8'):
     kind, id_, t, geo = line[1:].rstrip('\n').split('\t')
     if kind == 'map' and id_ != 'route' and int(id_) % 2 and int(id_) >> 7 in ways and ' area' not in geo:
         drawn.add(points(geo))
+        if line[0] == '+' and not low_zoom_line(kind, geo):
+            members[t].add(points(geo))
     if low_zoom_line(kind, geo) and (main_tags(t), geo.split(' ')[0]) in wanted:
         others[line[0], main_tags(t), geo.split(' ')[0]][t].add(points(geo))
 cut, rest = [], []
@@ -148,9 +165,8 @@ for line in unexplained:
         limit = (3 << 24 - int(zooms.split('-')[1])) + 64
         # joined lines keep only the names they have in common; names and other tags can't be told apart here
         cover = [v for k, v in others['+' if line[0] == '-' else '-', main_tags(t), zooms].items()
-                 if tagset <= set(k.split('|')) or tagset >= set(k.split('|'))]
-        if line[0] == '-':
-            cover.append(drawn)
+                 if can_join(tagset, set(k.split('|')))]
+        cover += [drawn] if line[0] == '-' else [v for k, v in members.items() if plain(t) <= plain(k)]
         for (ax, ay), (bx, by) in zip(pts, pts[1:]):
             n = max(abs(bx - ax), abs(by - ay)) // limit + 1
             for i in range(n + 1):
@@ -168,8 +184,7 @@ print('low-zoom lines divided in another way, of the same kind in the same place
 print('POIs with another street:', len({line.split('\t')[1] for line in streets}))
 for line in streets:
     print('  ', line[:400].rstrip())
-print('ways of other relations with a colour that upstream leaves out:', len({line.split('\t')[1] for line in colours}),
-      sorted({x for line in colours for x in line.split('\t')[2].split('|') if x.startswith(WAYCOLOR)}))
+print('ways of other relations with a colour that upstream leaves out:', len({line.split('\t')[1] for line in colours}), sorted(new))
 print('NOT EXPLAINED:', len(unexplained))
 for u in unexplained[:20]:
     print('  ', u[:400].rstrip())

@@ -1,0 +1,7 @@
+map objects: 8291126, 8291126
+poi objects: 819447, 819447
+road objects: 1241064, 1241064
+only in first (-) or second (+): {}
+address bytes equal: true AddressRegion 85068824 8e8f87baae436691
+transport bytes equal: true TransportIndex 5116635 232253ff93e5ae54
+different bytes in the files: 32113002

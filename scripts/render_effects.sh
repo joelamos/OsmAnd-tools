@@ -1,33 +1,27 @@
 #!/bin/bash
-# render_effects.sh <region>: draw places where other objects differ, with the maps in base/ and patch/
+# render_effects.sh <region>: draw places where other objects differ, three times with each of the maps in base/, patch/
+# and separate/, and say which pictures are the same
 set -euo pipefail
 . "$(dirname "$0")/render.sh" /dev/null none
-hiking=hikingRoutesOSMC=walkingRoutesOSMC
 v() { # <name> <lat:lon> <zoom> <style settings...>
 	n=$1; p=$2; z=$3; shift 3
-	for m in base patch; do eyepiece $m "$n-$z-$m.png" "$p" "$z" 1000 700 "$@"; done
+	for m in base patch separate; do
+		for round in 1 2 3; do eyepiece $m "$n-$m-$round" "$p" "$z" 1000 700 "$@"; done
+	done
 }
 case $1 in
 new-south-wales)
-	for z in 16 17; do v doyle-loop -33.8153:151.1325 $z $hiking; done
-	for z in 15 16; do v river-descent -35.2245:148.9695 $z $hiking; done
-	for z in 15 16; do v dairy-farmers -35.2900:149.0655 $z $hiking; done
-	v uralla -30.6460:151.4955 15 $hiking
-	for z in 18 19; do v barlow-street -33.880895:151.205183 $z; done
-	for z in 9 10; do
-		v gwydir -29.58375:152.19241 $z
-		v jenolan -33.79438:150.02959 $z
-		v taralga -34.36265:149.8164 $z
-		v sutton -35.03953:149.25857 $z
-	done
-	for z in 11 12; do
-		v taralga -34.33113:149.807 $z
-		v edith -33.81312:149.94534 $z
-		v goulburn -34.48515:149.52504 $z
-		v laggan -34.41407:149.78732 $z
-	done ;;
+	v river-descent-15 -35.2245:148.9695 15 hikingRoutesOSMC=walkingRoutesOSMC
+	v river-descent-16 -35.2245:148.9695 16 hikingRoutesOSMC=walkingRoutesOSMC
+	v doyle-loop-17 -33.8153:151.1325 17 hikingRoutesOSMC=walkingRoutesOSMC
+	v barlow-street-18 -33.880895:151.205183 18
+	v gwydir-10 -29.58375:152.19241 10
+	v edith-12 -33.81312:149.94534 12 ;;
 new-york)
-	for z in 15 16; do v history-loop 41.0775:-73.7555 $z $hiking; done
-	for z in 9 10; do v broadway 41.05404:-73.86146 $z; done
-	for z in 11 12; do v munsee 41.20176:-74.22382 $z; v putnam 41.34688:-73.75336 $z; done ;;
+	v history-loop-15 41.0775:-73.7555 15 hikingRoutesOSMC=walkingRoutesOSMC
+	v history-loop-16 41.0775:-73.7555 16 hikingRoutesOSMC=walkingRoutesOSMC ;;
+michigan)
+	v kent-trails-17 42.883284:-85.734424 17
+	v kent-trails-18 42.883284:-85.734424 18 ;;
 esac
+(cd images && sha256sum *.png | sort -k2 | awk '{split($2, a, /\.png/); print substr($1, 1, 16), a[1]}') | tee effects.txt

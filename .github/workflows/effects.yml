@@ -15,6 +15,7 @@ jobs:
         include:
           - {region: new-south-wales, run: 51104503435}
           - {region: new-york, run: 51183050935}
+          - {region: michigan, run: 51104503435}
     steps:
       - run: git init -q evidence && git -C evidence fetch -q --depth 1 https://github.com/joelamos/OsmAnd-tools.git $GITHUB_SHA && git -C evidence checkout -q FETCH_HEAD
       - uses: actions/download-artifact@v4
@@ -31,9 +32,9 @@ jobs:
           chmod +x eyepiece; sha256sum eyepiece; ls -la maps
       - run: |
           export LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe EGL_PLATFORM=surfaceless
-          for v in base patch; do mkdir $v; mv maps/$v.obf $v/; done
+          for v in base patch separate; do mkdir $v; mv maps/$v.obf $v/; done
           evidence/scripts/render_effects.sh ${{ matrix.region }} || { tail -60 eyepiece.log; exit 1; }
-          for i in images/*-base.png; do cmp -s "$i" "${i/-base/-patch}" && echo "$i: same as with the patch"; done; ls images | wc -l
+          mv effects.txt images/
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "effects-${{ matrix.region }}", path: images, retention-days: 30}
